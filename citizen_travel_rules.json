@@ -1,0 +1,2127 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "1.0.0",
+  "datasetId": "mabar_citizen_travel_rules",
+  "generatedAt": "2026-11-29",
+  "app": {
+    "nameAr": "مَعبَر",
+    "taglineAr": "اعرف قبل أن تعبر"
+  },
+  "principleAr": "لا توجد معلومة قانونية دائمة؛ توجد معلومة صحيحة حتى آخر تحقق.",
+  "purposeAr": "قواعد تفرضها دولة جنسية المسافر على سفر مواطنيها قبل فحص دخول دولة الوجهة.",
+  "safetyPolicy": {
+    "whenNoMatchingVerifiedRule": "needs_official_confirmation",
+    "neverAssumeAllowedFromSilence": true,
+    "neverAssumeNoTravelBanBecauseNoBanWasFound": true,
+    "greenDecisionRequiresCurrentOfficialSupport": true,
+    "conflictResolution": "competent_primary_authority_then_newest_effective_rule_otherwise_needs_official_confirmation"
+  },
+  "coverage": {
+    "mode": "global_safe_fallback_with_verified_rules",
+    "noteAr": "الملف آمن تشغيليًا لكل الدول: الدول غير المراجعة لا تحصل على موافقة تلقائية. القواعد المثبتة تفصيليًا في الإصدار الحالي تركز على السعودية والتنقل الخليجي الإقليمي.",
+    "countriesIndexed": 250,
+    "verifiedSpecificJurisdictions": [
+      "SA"
+    ],
+    "verifiedRegionalScopes": [
+      "GCC"
+    ],
+    "countryCoverage": [
+      {
+        "countryCode": "IS",
+        "nameAr": "آيسلندا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AZ",
+        "nameAr": "أذربيجان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AM",
+        "nameAr": "أرمينيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AW",
+        "nameAr": "أروبا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AU",
+        "nameAr": "أستراليا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AF",
+        "nameAr": "أفغانستان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AL",
+        "nameAr": "ألبانيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "DE",
+        "nameAr": "ألمانيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AQ",
+        "nameAr": "أنتاركتيكا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AG",
+        "nameAr": "أنتيغوا وبربودا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AD",
+        "nameAr": "أندورا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AO",
+        "nameAr": "أنغولا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AI",
+        "nameAr": "أنغويلا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "UY",
+        "nameAr": "أورغواي",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "UZ",
+        "nameAr": "أوزبكستان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "UG",
+        "nameAr": "أوغندا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "UA",
+        "nameAr": "أوكرانيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IE",
+        "nameAr": "أيرلندا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ET",
+        "nameAr": "إثيوبيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ER",
+        "nameAr": "إريتريا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ES",
+        "nameAr": "إسبانيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "EE",
+        "nameAr": "إستونيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IL",
+        "nameAr": "إسرائيل",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SZ",
+        "nameAr": "إسواتيني",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ID",
+        "nameAr": "إندونيسيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IR",
+        "nameAr": "إيران",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IT",
+        "nameAr": "إيطاليا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AR",
+        "nameAr": "الأرجنتين",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "JO",
+        "nameAr": "الأردن",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TF",
+        "nameAr": "الأقاليم الجنوبية الفرنسية",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IO",
+        "nameAr": "الإقليم البريطاني في المحيط الهندي",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "EC",
+        "nameAr": "الإكوادور",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AE",
+        "nameAr": "الإمارات العربية المتحدة",
+        "status": "regional_gcc_mobility_rule_verified_national_overlay_pending",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BH",
+        "nameAr": "البحرين",
+        "status": "regional_gcc_mobility_rule_verified_national_overlay_pending",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BR",
+        "nameAr": "البرازيل",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PT",
+        "nameAr": "البرتغال",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BA",
+        "nameAr": "البوسنة والهرسك",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CZ",
+        "nameAr": "التشيك",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ME",
+        "nameAr": "الجبل الأسود",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "DZ",
+        "nameAr": "الجزائر",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "DK",
+        "nameAr": "الدانمرك",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CV",
+        "nameAr": "الرأس الأخضر",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SV",
+        "nameAr": "السلفادور",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SN",
+        "nameAr": "السنغال",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SD",
+        "nameAr": "السودان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SE",
+        "nameAr": "السويد",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "EH",
+        "nameAr": "الصحراء الغربية",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SO",
+        "nameAr": "الصومال",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CN",
+        "nameAr": "الصين",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IQ",
+        "nameAr": "العراق",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GA",
+        "nameAr": "الغابون",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VA",
+        "nameAr": "الفاتيكان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PH",
+        "nameAr": "الفلبين",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CM",
+        "nameAr": "الكاميرون",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KW",
+        "nameAr": "الكويت",
+        "status": "regional_gcc_mobility_rule_verified_national_overlay_pending",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MA",
+        "nameAr": "المغرب",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MX",
+        "nameAr": "المكسيك",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SA",
+        "nameAr": "المملكة العربية السعودية",
+        "status": "verified_specific_rules",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GB",
+        "nameAr": "المملكة المتحدة",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NO",
+        "nameAr": "النرويج",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AT",
+        "nameAr": "النمسا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NE",
+        "nameAr": "النيجر",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IN",
+        "nameAr": "الهند",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "US",
+        "nameAr": "الولايات المتحدة",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "JP",
+        "nameAr": "اليابان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "YE",
+        "nameAr": "اليمن",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GR",
+        "nameAr": "اليونان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PG",
+        "nameAr": "بابوا غينيا الجديدة",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PY",
+        "nameAr": "باراغواي",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PK",
+        "nameAr": "باكستان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PW",
+        "nameAr": "بالاو",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BB",
+        "nameAr": "بربادوس",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BM",
+        "nameAr": "برمودا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BN",
+        "nameAr": "بروناي",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BE",
+        "nameAr": "بلجيكا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BG",
+        "nameAr": "بلغاريا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BZ",
+        "nameAr": "بليز",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BD",
+        "nameAr": "بنغلاديش",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PA",
+        "nameAr": "بنما",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BJ",
+        "nameAr": "بنين",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BT",
+        "nameAr": "بوتان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BW",
+        "nameAr": "بوتسوانا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PR",
+        "nameAr": "بورتوريكو",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BF",
+        "nameAr": "بوركينا فاسو",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BI",
+        "nameAr": "بوروندي",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PL",
+        "nameAr": "بولندا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BO",
+        "nameAr": "بوليفيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PF",
+        "nameAr": "بولينيزيا الفرنسية",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PE",
+        "nameAr": "بيرو",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BY",
+        "nameAr": "بيلاروس",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TH",
+        "nameAr": "تايلاند",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TW",
+        "nameAr": "تايوان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TM",
+        "nameAr": "تركمانستان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TR",
+        "nameAr": "تركيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TT",
+        "nameAr": "ترينيداد وتوباغو",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TD",
+        "nameAr": "تشاد",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CL",
+        "nameAr": "تشيلي",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TZ",
+        "nameAr": "تنزانيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TG",
+        "nameAr": "توغو",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TV",
+        "nameAr": "توفالو",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TK",
+        "nameAr": "توكيلاو",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TN",
+        "nameAr": "تونس",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TO",
+        "nameAr": "تونغا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TL",
+        "nameAr": "تيمور الشرقية",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "JM",
+        "nameAr": "جامايكا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GI",
+        "nameAr": "جبل طارق",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AX",
+        "nameAr": "جزر آلاند",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BS",
+        "nameAr": "جزر البهاما",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KM",
+        "nameAr": "جزر القمر",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MQ",
+        "nameAr": "جزر المارتينيك",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MV",
+        "nameAr": "جزر المالديف",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "UM",
+        "nameAr": "جزر الولايات المتحدة النائية",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PN",
+        "nameAr": "جزر بيتكيرن",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TC",
+        "nameAr": "جزر توركس وكايكوس",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SB",
+        "nameAr": "جزر سليمان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "FO",
+        "nameAr": "جزر فارو",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "FK",
+        "nameAr": "جزر فوكلاند",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VI",
+        "nameAr": "جزر فيرجن الأمريكية",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VG",
+        "nameAr": "جزر فيرجن البريطانية",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KY",
+        "nameAr": "جزر كايمان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CK",
+        "nameAr": "جزر كوك",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CC",
+        "nameAr": "جزر كوكوس (كيلينغ)",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MH",
+        "nameAr": "جزر مارشال",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MP",
+        "nameAr": "جزر ماريانا الشمالية",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "WF",
+        "nameAr": "جزر والس وفوتونا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BV",
+        "nameAr": "جزيرة بوفيه",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CX",
+        "nameAr": "جزيرة كريسماس",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IM",
+        "nameAr": "جزيرة مان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NF",
+        "nameAr": "جزيرة نورفولك",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "HM",
+        "nameAr": "جزيرة هيرد وجزر ماكدونالد",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CF",
+        "nameAr": "جمهورية أفريقيا الوسطى",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "DO",
+        "nameAr": "جمهورية الدومينيكان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CG",
+        "nameAr": "جمهورية الكونغو",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CD",
+        "nameAr": "جمهورية الكونغو الديمقراطية",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ZA",
+        "nameAr": "جنوب أفريقيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SS",
+        "nameAr": "جنوب السودان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GE",
+        "nameAr": "جورجيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GS",
+        "nameAr": "جورجيا الجنوبية وجزر ساندويتش الجنوبية",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "DJ",
+        "nameAr": "جيبوتي",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "JE",
+        "nameAr": "جيرسي",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "DM",
+        "nameAr": "دومينيكا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "RW",
+        "nameAr": "رواندا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "RU",
+        "nameAr": "روسيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "RO",
+        "nameAr": "رومانيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "RE",
+        "nameAr": "روينيون",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ZM",
+        "nameAr": "زامبيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ZW",
+        "nameAr": "زيمبابوي",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CI",
+        "nameAr": "ساحل العاج",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "WS",
+        "nameAr": "ساموا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AS",
+        "nameAr": "ساموا الأمريكية",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BL",
+        "nameAr": "سان بارتليمي",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PM",
+        "nameAr": "سان بيير ومكويلون",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MF",
+        "nameAr": "سان مارتن",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SM",
+        "nameAr": "سان مارينو",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VC",
+        "nameAr": "سانت فنسنت وجزر غرينادين",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KN",
+        "nameAr": "سانت كيتس ونيفيس",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LC",
+        "nameAr": "سانت لوسيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SX",
+        "nameAr": "سانت مارتن",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SH",
+        "nameAr": "سانت هيلينا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ST",
+        "nameAr": "ساو تومي وبرينسيبي",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LK",
+        "nameAr": "سريلانكا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SJ",
+        "nameAr": "سفالبارد وجان ماين",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SK",
+        "nameAr": "سلوفاكيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SI",
+        "nameAr": "سلوفينيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SG",
+        "nameAr": "سنغافورة",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SY",
+        "nameAr": "سوريا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SR",
+        "nameAr": "سورينام",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CH",
+        "nameAr": "سويسرا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SL",
+        "nameAr": "سيراليون",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SC",
+        "nameAr": "سيشل",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "RS",
+        "nameAr": "صربيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TJ",
+        "nameAr": "طاجيكستان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "OM",
+        "nameAr": "عُمان",
+        "status": "regional_gcc_mobility_rule_verified_national_overlay_pending",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GM",
+        "nameAr": "غامبيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GH",
+        "nameAr": "غانا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GD",
+        "nameAr": "غرينادا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GL",
+        "nameAr": "غرينلاند",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GT",
+        "nameAr": "غواتيمالا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GP",
+        "nameAr": "غوادلوب",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GU",
+        "nameAr": "غوام",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GF",
+        "nameAr": "غويانا الفرنسية",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GY",
+        "nameAr": "غيانا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GG",
+        "nameAr": "غيرنزي",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GN",
+        "nameAr": "غينيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GQ",
+        "nameAr": "غينيا الاستوائية",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GW",
+        "nameAr": "غينيا بيساو",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VU",
+        "nameAr": "فانواتو",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "FR",
+        "nameAr": "فرنسا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PS",
+        "nameAr": "فلسطين",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VE",
+        "nameAr": "فنزويلا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "FI",
+        "nameAr": "فنلندا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VN",
+        "nameAr": "فيتنام",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "FJ",
+        "nameAr": "فيجي",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CY",
+        "nameAr": "قبرص",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "QA",
+        "nameAr": "قطر",
+        "status": "regional_gcc_mobility_rule_verified_national_overlay_pending",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KG",
+        "nameAr": "قيرغيزستان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KZ",
+        "nameAr": "كازاخستان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NC",
+        "nameAr": "كاليدونيا الجديدة",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "HR",
+        "nameAr": "كرواتيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KH",
+        "nameAr": "كمبوديا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CA",
+        "nameAr": "كندا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CU",
+        "nameAr": "كوبا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CW",
+        "nameAr": "كوراساو",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KR",
+        "nameAr": "كوريا الجنوبية",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KP",
+        "nameAr": "كوريا الشمالية",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CR",
+        "nameAr": "كوستاريكا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "XK",
+        "nameAr": "كوسوفو",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CO",
+        "nameAr": "كولومبيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KI",
+        "nameAr": "كيريباتي",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KE",
+        "nameAr": "كينيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LV",
+        "nameAr": "لاتفيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LA",
+        "nameAr": "لاوس",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LB",
+        "nameAr": "لبنان",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LU",
+        "nameAr": "لوكسمبورغ",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LY",
+        "nameAr": "ليبيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LR",
+        "nameAr": "ليبيريا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LT",
+        "nameAr": "ليتوانيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LI",
+        "nameAr": "ليختنشتاين",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LS",
+        "nameAr": "ليسوتو",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MT",
+        "nameAr": "مالطا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ML",
+        "nameAr": "مالي",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MY",
+        "nameAr": "ماليزيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "YT",
+        "nameAr": "مايوت",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MG",
+        "nameAr": "مدغشقر",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "EG",
+        "nameAr": "مصر",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MK",
+        "nameAr": "مقدونيا الشمالية",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MW",
+        "nameAr": "ملاوي",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MO",
+        "nameAr": "منطقة ماكاو الإدارية الخاصة",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MN",
+        "nameAr": "منغوليا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MR",
+        "nameAr": "موريتانيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MU",
+        "nameAr": "موريشيوس",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MZ",
+        "nameAr": "موزمبيق",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MD",
+        "nameAr": "مولدوفا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MC",
+        "nameAr": "موناكو",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MS",
+        "nameAr": "مونتسرات",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MM",
+        "nameAr": "ميانمار",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "FM",
+        "nameAr": "ميكرونيزيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NA",
+        "nameAr": "ناميبيا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NR",
+        "nameAr": "ناورو",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NP",
+        "nameAr": "نيبال",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NG",
+        "nameAr": "نيجيريا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NI",
+        "nameAr": "نيكاراغوا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NZ",
+        "nameAr": "نيوزيلندا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NU",
+        "nameAr": "نيوي",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "HT",
+        "nameAr": "هايتي",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "HN",
+        "nameAr": "هندوراس",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "HU",
+        "nameAr": "هنغاريا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NL",
+        "nameAr": "هولندا",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BQ",
+        "nameAr": "هولندا الكاريبية",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "HK",
+        "nameAr": "هونغ كونغ الصينية (منطقة إدارية خاصة)",
+        "status": "safe_fallback_only_country_specific_citizen_exit_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      }
+    ]
+  },
+  "ruleEvaluation": {
+    "sortBy": [
+      "priority_desc",
+      "specificity_desc",
+      "effectiveFrom_desc"
+    ],
+    "blockingStatuses": [
+      "not_allowed"
+    ],
+    "conditionalStatuses": [
+      "conditional",
+      "dynamic_check_required"
+    ],
+    "fallbackStatus": "needs_official_confirmation"
+  },
+  "rules": [
+    {
+      "id": "ctr_sa_valid_travel_document_required",
+      "authorityScope": "SA",
+      "ruleType": "departure_document_requirement",
+      "priority": 100,
+      "appliesTo": {
+        "citizenships": [
+          "SA"
+        ],
+        "destinationScope": "ALL_FOREIGN_DESTINATIONS",
+        "transportModes": [
+          "air",
+          "land",
+          "sea",
+          "rail"
+        ],
+        "documentTypes": [
+          "passport",
+          "national_id_when_legally_accepted",
+          "temporary_travel_document"
+        ]
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VALID_TRAVEL_DOCUMENT_REQUIRED",
+        "messageAr": "تحتاج جواز سفر ساري المفعول، ويكون الخروج والعودة من المنافذ الرسمية فقط."
+      },
+      "effectiveFrom": "2002-03-15",
+      "effectiveTo": null,
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_sa_boe_travel_document_law"
+      ]
+    },
+    {
+      "id": "ctr_sa_passport_validity_arab_states",
+      "authorityScope": "SA",
+      "ruleType": "passport_minimum_validity_for_departure",
+      "priority": 120,
+      "appliesTo": {
+        "citizenships": [
+          "SA"
+        ],
+        "destinationCountries": [
+          "AE",
+          "BH",
+          "DJ",
+          "DZ",
+          "EG",
+          "IQ",
+          "JO",
+          "KM",
+          "KW",
+          "LB",
+          "LY",
+          "MA",
+          "MR",
+          "OM",
+          "PS",
+          "QA",
+          "SD",
+          "SO",
+          "SY",
+          "TN",
+          "YE"
+        ],
+        "documentTypes": [
+          "passport"
+        ],
+        "transportModes": [
+          "air",
+          "land",
+          "sea",
+          "rail"
+        ]
+      },
+      "requirements": {
+        "minimumRemainingValidityMonths": 3
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "PASSPORT_MIN_3_MONTHS_ARAB_DESTINATION",
+        "messageAr": "عند السفر بالجواز إلى دولة عربية، تشترط الجوازات السعودية ألا تقل مدة صلاحية الجواز قبل مغادرة المملكة عن 3 أشهر."
+      },
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_sa_spa_passport_validity_20260108"
+      ]
+    },
+    {
+      "id": "ctr_sa_passport_validity_non_arab_states",
+      "authorityScope": "SA",
+      "ruleType": "passport_minimum_validity_for_departure",
+      "priority": 110,
+      "appliesTo": {
+        "citizenships": [
+          "SA"
+        ],
+        "destinationCountries": [
+          "AD",
+          "AF",
+          "AG",
+          "AI",
+          "AL",
+          "AM",
+          "AO",
+          "AQ",
+          "AR",
+          "AS",
+          "AT",
+          "AU",
+          "AW",
+          "AX",
+          "AZ",
+          "BA",
+          "BB",
+          "BD",
+          "BE",
+          "BF",
+          "BG",
+          "BI",
+          "BJ",
+          "BL",
+          "BM",
+          "BN",
+          "BO",
+          "BQ",
+          "BR",
+          "BS",
+          "BT",
+          "BV",
+          "BW",
+          "BY",
+          "BZ",
+          "CA",
+          "CC",
+          "CD",
+          "CF",
+          "CG",
+          "CH",
+          "CI",
+          "CK",
+          "CL",
+          "CM",
+          "CN",
+          "CO",
+          "CR",
+          "CU",
+          "CV",
+          "CW",
+          "CX",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "DM",
+          "DO",
+          "EC",
+          "EE",
+          "EH",
+          "ER",
+          "ES",
+          "ET",
+          "FI",
+          "FJ",
+          "FK",
+          "FM",
+          "FO",
+          "FR",
+          "GA",
+          "GB",
+          "GD",
+          "GE",
+          "GF",
+          "GG",
+          "GH",
+          "GI",
+          "GL",
+          "GM",
+          "GN",
+          "GP",
+          "GQ",
+          "GR",
+          "GS",
+          "GT",
+          "GU",
+          "GW",
+          "GY",
+          "HK",
+          "HM",
+          "HN",
+          "HR",
+          "HT",
+          "HU",
+          "ID",
+          "IE",
+          "IL",
+          "IM",
+          "IN",
+          "IO",
+          "IR",
+          "IS",
+          "IT",
+          "JE",
+          "JM",
+          "JP",
+          "KE",
+          "KG",
+          "KH",
+          "KI",
+          "KN",
+          "KP",
+          "KR",
+          "KY",
+          "KZ",
+          "LA",
+          "LC",
+          "LI",
+          "LK",
+          "LR",
+          "LS",
+          "LT",
+          "LU",
+          "LV",
+          "MC",
+          "MD",
+          "ME",
+          "MF",
+          "MG",
+          "MH",
+          "MK",
+          "ML",
+          "MM",
+          "MN",
+          "MO",
+          "MP",
+          "MQ",
+          "MS",
+          "MT",
+          "MU",
+          "MV",
+          "MW",
+          "MX",
+          "MY",
+          "MZ",
+          "NA",
+          "NC",
+          "NE",
+          "NF",
+          "NG",
+          "NI",
+          "NL",
+          "NO",
+          "NP",
+          "NR",
+          "NU",
+          "NZ",
+          "PA",
+          "PE",
+          "PF",
+          "PG",
+          "PH",
+          "PK",
+          "PL",
+          "PM",
+          "PN",
+          "PR",
+          "PT",
+          "PW",
+          "PY",
+          "RE",
+          "RO",
+          "RS",
+          "RU",
+          "RW",
+          "SB",
+          "SC",
+          "SE",
+          "SG",
+          "SH",
+          "SI",
+          "SJ",
+          "SK",
+          "SL",
+          "SM",
+          "SN",
+          "SR",
+          "SS",
+          "ST",
+          "SV",
+          "SX",
+          "SZ",
+          "TC",
+          "TD",
+          "TF",
+          "TG",
+          "TH",
+          "TJ",
+          "TK",
+          "TL",
+          "TM",
+          "TO",
+          "TR",
+          "TT",
+          "TV",
+          "TW",
+          "TZ",
+          "UA",
+          "UG",
+          "UM",
+          "US",
+          "UY",
+          "UZ",
+          "VA",
+          "VC",
+          "VE",
+          "VG",
+          "VI",
+          "VN",
+          "VU",
+          "WF",
+          "WS",
+          "XK",
+          "YT",
+          "ZA",
+          "ZM",
+          "ZW"
+        ],
+        "documentTypes": [
+          "passport"
+        ],
+        "transportModes": [
+          "air",
+          "land",
+          "sea",
+          "rail"
+        ]
+      },
+      "requirements": {
+        "minimumRemainingValidityMonths": 6
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "PASSPORT_MIN_6_MONTHS_NON_ARAB_DESTINATION",
+        "messageAr": "عند السفر بالجواز إلى دولة غير عربية، تشترط الجوازات السعودية ألا تقل مدة صلاحية الجواز قبل مغادرة المملكة عن 6 أشهر."
+      },
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_sa_spa_passport_validity_20260108"
+      ]
+    },
+    {
+      "id": "ctr_gcc_citizen_smart_id_mobility",
+      "authorityScope": "GCC",
+      "ruleType": "regional_national_id_travel",
+      "priority": 80,
+      "appliesTo": {
+        "citizenshipGroup": "GCC",
+        "destinationGroup": "GCC",
+        "excludeSameCountry": true,
+        "documentTypes": [
+          "physical_smart_national_id"
+        ]
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "GCC_SMART_ID_ACCEPTED_IN_PRINCIPLE",
+        "messageAr": "يتنقل مواطنو دول مجلس التعاون بين الدول الأعضاء بالبطاقة الشخصية/الذكية، مع وجوب تطبيق شروط الصلاحية والتصاريح الوطنية الخاصة بدولة جنسية المسافر والوجهة."
+      },
+      "engineBehavior": {
+        "requiresNationalitySpecificOverlay": true,
+        "requiresDestinationSpecificOverlay": true,
+        "mayReturnGreenWithoutOverlays": false
+      },
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_gcc_security_mobility"
+      ]
+    },
+    {
+      "id": "ctr_sa_gcc_physical_id_validity",
+      "authorityScope": "SA",
+      "ruleType": "national_id_minimum_validity",
+      "priority": 150,
+      "appliesTo": {
+        "citizenships": [
+          "SA"
+        ],
+        "destinationCountries": [
+          "AE",
+          "BH",
+          "KW",
+          "OM",
+          "QA"
+        ],
+        "documentTypes": [
+          "physical_national_id"
+        ]
+      },
+      "requirements": {
+        "minimumRemainingValidityMonths": 3,
+        "digitalIdentityAcceptedForInternationalTravel": false,
+        "familyRegistryAcceptedForInternationalTravel": false
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "SA_GCC_PHYSICAL_ID_MIN_3_MONTHS",
+        "messageAr": "يمكن للمواطن السعودي استخدام الهوية الوطنية الأصلية للسفر إلى دول مجلس التعاون عند استيفاء الشروط، ويجب ألا تقل صلاحيتها عن 3 أشهر. الهوية الرقمية وسجل الأسرة لا يعدان وثيقة سفر للخارج."
+      },
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_sa_spa_gcc_id_20251207",
+        "src_sa_spa_passport_validity_20260108"
+      ]
+    },
+    {
+      "id": "ctr_sa_gcc_id_after_passport_renewal_activation",
+      "authorityScope": "SA",
+      "ruleType": "passport_activation_dependency_for_gcc_id_travel",
+      "priority": 160,
+      "appliesTo": {
+        "citizenships": [
+          "SA"
+        ],
+        "destinationCountries": [
+          "AE",
+          "BH",
+          "KW",
+          "OM",
+          "QA"
+        ],
+        "documentTypes": [
+          "physical_national_id"
+        ],
+        "condition": "passport_recently_renewed"
+      },
+      "requirements": {
+        "passportActivationRequiredAfterRenewal": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "PASSPORT_ACTIVATION_REQUIRED_AFTER_RENEWAL_FOR_GCC_ID_TRAVEL",
+        "messageAr": "بعد تجديد جواز السفر، يجب تفعيله قبل أن يتمكن المواطن من السفر إلى دول مجلس التعاون باستخدام الهوية الوطنية."
+      },
+      "effectiveFrom": "2025-12-07",
+      "effectiveTo": null,
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_sa_spa_gcc_id_20251207"
+      ]
+    },
+    {
+      "id": "ctr_sa_under21_travel_permit",
+      "authorityScope": "SA",
+      "ruleType": "citizen_minor_young_adult_travel_permit",
+      "priority": 170,
+      "appliesTo": {
+        "citizenships": [
+          "SA"
+        ],
+        "ageCondition": "under_21_according_to_current_official_service_calculation",
+        "destinationScope": "ALL_FOREIGN_DESTINATIONS"
+      },
+      "requirements": {
+        "travelPermitRequired": true,
+        "permitMayBeIssuedOn": [
+          "passport",
+          "national_id_for_gcc_only"
+        ],
+        "gccNationalIdPermitScope": "GCC_ONLY"
+      },
+      "engineBehavior": {
+        "ageBoundaryNeedsOfficialServiceResolution": true,
+        "reasonAr": "طريقة احتساب بلوغ 21 سنة يجب أن تتبع القاعدة الحالية في خدمة الجوازات/أبشر وقت الرحلة، لذلك لا يثبت التطبيق تقويمًا دائمًا دون مصدر أولي حديث."
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "UNDER_21_TRAVEL_PERMIT_REQUIRED",
+        "messageAr": "من هم دون 21 عامًا ممن تنطبق عليهم خدمة التصريح يحتاجون تصريح سفر، ويكون التصريح الصادر على الهوية الوطنية مخصصًا لدول مجلس التعاون فقط."
+      },
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified_with_boundary_guard",
+      "sourceIds": [
+        "src_sa_moi_minor_travel_permit"
+      ]
+    },
+    {
+      "id": "ctr_sa_destination_restriction_framework",
+      "authorityScope": "SA",
+      "ruleType": "citizen_destination_restriction_framework",
+      "priority": 200,
+      "appliesTo": {
+        "citizenships": [
+          "SA"
+        ],
+        "destinationScope": "ALL_FOREIGN_DESTINATIONS"
+      },
+      "decision": {
+        "status": "informational",
+        "code": "CHECK_CURRENT_MINISTERIAL_DESTINATION_RESTRICTIONS",
+        "messageAr": "النظام السعودي يجيز فرض قيود على السفر إلى دول محددة بقرارات رسمية. هذه قاعدة إطار عام وليست منعًا قائمًا على كل وجهة؛ القيود الفعلية تُطبق من قواعد محددة ونافذة عند وجودها."
+      },
+      "engineBehavior": {
+        "frameworkOnly": true,
+        "doNotBlockTripWithoutSpecificActiveRestriction": true
+      },
+      "effectiveFrom": "2002-03-15",
+      "effectiveTo": null,
+      "lastVerified": "2026-09-13",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_sa_boe_travel_document_law"
+      ]
+    },
+    {
+      "id": "ctr_sa_ebola_2026_drc_uganda_south_sudan",
+      "authorityScope": "SA",
+      "ruleType": "temporary_citizen_travel_suspension",
+      "priority": 1000,
+      "appliesTo": {
+        "citizenships": [
+          "SA"
+        ],
+        "destinationCountries": [
+          "CD",
+          "UG",
+          "SS"
+        ],
+        "transportModes": [
+          "air",
+          "land",
+          "sea",
+          "rail"
+        ]
+      },
+      "decision": {
+        "status": "not_allowed",
+        "code": "TEMPORARY_TRAVEL_SUSPENSION_EBOLA_2026",
+        "messageAr": "علّقت المملكة سفر المواطنين إلى جمهورية الكونغو الديمقراطية وأوغندا وجنوب السودان كإجراء احترازي مرتبط بإيبولا وفق الإعلان الرسمي الصادر في 25 يونيو 2026."
+      },
+      "engineBehavior": {
+        "mustReverifyImmediatelyBeforeTrip": true,
+        "autoExpireWithoutOfficialLift": false,
+        "reasonAr": "الإعلان لم يحدد تاريخ انتهاء؛ يبقى الحكم مرتبطًا بأحدث إعلان رسمي ويجب فحص أي قرار رفع أو تعديل."
+      },
+      "effectiveFrom": "2026-06-25",
+      "effectiveTo": null,
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current_no_lift_found_in_targeted_official_search",
+      "confidence": "official_notice_requires_live_recheck",
+      "sourceIds": [
+        "src_sa_spa_ebola_suspension_20260625"
+      ]
+    }
+  ]
+}

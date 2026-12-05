@@ -1,0 +1,6048 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "1.0.0",
+  "datasetId": "mabar_countries",
+  "generatedAt": "2026-09-10",
+  "languageDefaults": {
+    "primary": "ar",
+    "fallback": "en"
+  },
+  "scope": {
+    "iso3166_1Entities": 249,
+    "customEntities": 1,
+    "totalEntities": 250,
+    "noteAr": "يشمل جميع كيانات ISO 3166-1 البالغ عددها 249، مع إضافة كوسوفو ككيان تطبيقي غير ISO لتغطية الاستخدام الفعلي في السفر."
+  },
+  "dynamicMembershipVerification": {
+    "verifiedAt": "2026-09-10",
+    "gccMembers": 6,
+    "euMembers": 27,
+    "schengenMembers": 29,
+    "eeaMembers": 30,
+    "noteAr": "العضويات الإقليمية قابلة للتغير ويجب إعادة التحقق منها عند تحديث حزمة البيانات."
+  },
+  "entities": [
+    {
+      "id": "country_is",
+      "alpha2": "IS",
+      "alpha3": "ISL",
+      "numeric": "352",
+      "nameAr": "آيسلندا",
+      "nameEn": "Iceland",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Iceland"
+      ],
+      "flagEmoji": "🇮🇸",
+      "currencyCodes": [
+        "ISK"
+      ],
+      "timeZones": [
+        "Atlantic/Reykjavik"
+      ],
+      "groups": [
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_az",
+      "alpha2": "AZ",
+      "alpha3": "AZE",
+      "numeric": "031",
+      "nameAr": "أذربيجان",
+      "nameEn": "Azerbaijan",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Azerbaijan"
+      ],
+      "flagEmoji": "🇦🇿",
+      "currencyCodes": [
+        "AZN"
+      ],
+      "timeZones": [
+        "Asia/Baku"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_am",
+      "alpha2": "AM",
+      "alpha3": "ARM",
+      "numeric": "051",
+      "nameAr": "أرمينيا",
+      "nameEn": "Armenia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Armenia"
+      ],
+      "flagEmoji": "🇦🇲",
+      "currencyCodes": [
+        "AMD"
+      ],
+      "timeZones": [
+        "Asia/Yerevan"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_aw",
+      "alpha2": "AW",
+      "alpha3": "ABW",
+      "numeric": "533",
+      "nameAr": "أروبا",
+      "nameEn": "Aruba",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇦🇼",
+      "currencyCodes": [
+        "AWG"
+      ],
+      "timeZones": [
+        "America/Aruba"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_au",
+      "alpha2": "AU",
+      "alpha3": "AUS",
+      "numeric": "036",
+      "nameAr": "أستراليا",
+      "nameEn": "Australia",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇦🇺",
+      "currencyCodes": [
+        "AUD"
+      ],
+      "timeZones": [
+        "Australia/Lord_Howe",
+        "Antarctica/Macquarie",
+        "Australia/Hobart",
+        "Australia/Melbourne",
+        "Australia/Sydney",
+        "Australia/Broken_Hill",
+        "Australia/Brisbane",
+        "Australia/Lindeman",
+        "Australia/Adelaide",
+        "Australia/Darwin",
+        "Australia/Perth",
+        "Australia/Eucla"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_af",
+      "alpha2": "AF",
+      "alpha3": "AFG",
+      "numeric": "004",
+      "nameAr": "أفغانستان",
+      "nameEn": "Afghanistan",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Islamic Republic of Afghanistan"
+      ],
+      "flagEmoji": "🇦🇫",
+      "currencyCodes": [
+        "AFN"
+      ],
+      "timeZones": [
+        "Asia/Kabul"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_al",
+      "alpha2": "AL",
+      "alpha3": "ALB",
+      "numeric": "008",
+      "nameAr": "ألبانيا",
+      "nameEn": "Albania",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Albania"
+      ],
+      "flagEmoji": "🇦🇱",
+      "currencyCodes": [
+        "ALL"
+      ],
+      "timeZones": [
+        "Europe/Tirane"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_de",
+      "alpha2": "DE",
+      "alpha3": "DEU",
+      "numeric": "276",
+      "nameAr": "ألمانيا",
+      "nameEn": "Germany",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Federal Republic of Germany"
+      ],
+      "flagEmoji": "🇩🇪",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Berlin",
+        "Europe/Busingen"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_aq",
+      "alpha2": "AQ",
+      "alpha3": "ATA",
+      "numeric": "010",
+      "nameAr": "أنتاركتيكا",
+      "nameEn": "Antarctica",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇦🇶",
+      "currencyCodes": [],
+      "timeZones": [
+        "Antarctica/McMurdo",
+        "Antarctica/Casey",
+        "Antarctica/Davis",
+        "Antarctica/DumontDUrville",
+        "Antarctica/Mawson",
+        "Antarctica/Palmer",
+        "Antarctica/Rothera",
+        "Antarctica/Syowa",
+        "Antarctica/Troll",
+        "Antarctica/Vostok"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ag",
+      "alpha2": "AG",
+      "alpha3": "ATG",
+      "numeric": "028",
+      "nameAr": "أنتيغوا وبربودا",
+      "nameEn": "Antigua & Barbuda",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Antigua and Barbuda"
+      ],
+      "flagEmoji": "🇦🇬",
+      "currencyCodes": [
+        "XCD"
+      ],
+      "timeZones": [
+        "America/Antigua"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ad",
+      "alpha2": "AD",
+      "alpha3": "AND",
+      "numeric": "020",
+      "nameAr": "أندورا",
+      "nameEn": "Andorra",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Principality of Andorra"
+      ],
+      "flagEmoji": "🇦🇩",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Andorra"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ao",
+      "alpha2": "AO",
+      "alpha3": "AGO",
+      "numeric": "024",
+      "nameAr": "أنغولا",
+      "nameEn": "Angola",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Angola"
+      ],
+      "flagEmoji": "🇦🇴",
+      "currencyCodes": [
+        "AOA"
+      ],
+      "timeZones": [
+        "Africa/Luanda"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ai",
+      "alpha2": "AI",
+      "alpha3": "AIA",
+      "numeric": "660",
+      "nameAr": "أنغويلا",
+      "nameEn": "Anguilla",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇦🇮",
+      "currencyCodes": [
+        "XCD"
+      ],
+      "timeZones": [
+        "America/Anguilla"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_uy",
+      "alpha2": "UY",
+      "alpha3": "URY",
+      "numeric": "858",
+      "nameAr": "أورغواي",
+      "nameEn": "Uruguay",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Eastern Republic of Uruguay"
+      ],
+      "flagEmoji": "🇺🇾",
+      "currencyCodes": [
+        "UYU"
+      ],
+      "timeZones": [
+        "America/Montevideo"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_uz",
+      "alpha2": "UZ",
+      "alpha3": "UZB",
+      "numeric": "860",
+      "nameAr": "أوزبكستان",
+      "nameEn": "Uzbekistan",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Uzbekistan"
+      ],
+      "flagEmoji": "🇺🇿",
+      "currencyCodes": [
+        "UZS"
+      ],
+      "timeZones": [
+        "Asia/Samarkand",
+        "Asia/Tashkent"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ug",
+      "alpha2": "UG",
+      "alpha3": "UGA",
+      "numeric": "800",
+      "nameAr": "أوغندا",
+      "nameEn": "Uganda",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Uganda"
+      ],
+      "flagEmoji": "🇺🇬",
+      "currencyCodes": [
+        "UGX"
+      ],
+      "timeZones": [
+        "Africa/Kampala"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ua",
+      "alpha2": "UA",
+      "alpha3": "UKR",
+      "numeric": "804",
+      "nameAr": "أوكرانيا",
+      "nameEn": "Ukraine",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇺🇦",
+      "currencyCodes": [
+        "UAH"
+      ],
+      "timeZones": [
+        "Europe/Simferopol",
+        "Europe/Kyiv"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ie",
+      "alpha2": "IE",
+      "alpha3": "IRL",
+      "numeric": "372",
+      "nameAr": "أيرلندا",
+      "nameEn": "Ireland",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇮🇪",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Dublin"
+      ],
+      "groups": [
+        "EU",
+        "EEA"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_et",
+      "alpha2": "ET",
+      "alpha3": "ETH",
+      "numeric": "231",
+      "nameAr": "إثيوبيا",
+      "nameEn": "Ethiopia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Federal Democratic Republic of Ethiopia"
+      ],
+      "flagEmoji": "🇪🇹",
+      "currencyCodes": [
+        "ETB"
+      ],
+      "timeZones": [
+        "Africa/Addis_Ababa"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_er",
+      "alpha2": "ER",
+      "alpha3": "ERI",
+      "numeric": "232",
+      "nameAr": "إريتريا",
+      "nameEn": "Eritrea",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "the State of Eritrea"
+      ],
+      "flagEmoji": "🇪🇷",
+      "currencyCodes": [
+        "ERN"
+      ],
+      "timeZones": [
+        "Africa/Asmara"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_es",
+      "alpha2": "ES",
+      "alpha3": "ESP",
+      "numeric": "724",
+      "nameAr": "إسبانيا",
+      "nameEn": "Spain",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Kingdom of Spain"
+      ],
+      "flagEmoji": "🇪🇸",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Madrid",
+        "Africa/Ceuta",
+        "Atlantic/Canary"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ee",
+      "alpha2": "EE",
+      "alpha3": "EST",
+      "numeric": "233",
+      "nameAr": "إستونيا",
+      "nameEn": "Estonia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Estonia"
+      ],
+      "flagEmoji": "🇪🇪",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Tallinn"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_il",
+      "alpha2": "IL",
+      "alpha3": "ISR",
+      "numeric": "376",
+      "nameAr": "إسرائيل",
+      "nameEn": "Israel",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "State of Israel"
+      ],
+      "flagEmoji": "🇮🇱",
+      "currencyCodes": [
+        "ILS"
+      ],
+      "timeZones": [
+        "Asia/Jerusalem"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_sz",
+      "alpha2": "SZ",
+      "alpha3": "SWZ",
+      "numeric": "748",
+      "nameAr": "إسواتيني",
+      "nameEn": "Eswatini",
+      "aliasesAr": [
+        "سوازيلاند"
+      ],
+      "aliasesEn": [
+        "Kingdom of Eswatini"
+      ],
+      "flagEmoji": "🇸🇿",
+      "currencyCodes": [
+        "SZL"
+      ],
+      "timeZones": [
+        "Africa/Mbabane"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_id",
+      "alpha2": "ID",
+      "alpha3": "IDN",
+      "numeric": "360",
+      "nameAr": "إندونيسيا",
+      "nameEn": "Indonesia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Indonesia"
+      ],
+      "flagEmoji": "🇮🇩",
+      "currencyCodes": [
+        "IDR"
+      ],
+      "timeZones": [
+        "Asia/Jakarta",
+        "Asia/Pontianak",
+        "Asia/Makassar",
+        "Asia/Jayapura"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ir",
+      "alpha2": "IR",
+      "alpha3": "IRN",
+      "numeric": "364",
+      "nameAr": "إيران",
+      "nameEn": "Iran",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Iran, Islamic Republic of",
+        "Islamic Republic of Iran"
+      ],
+      "flagEmoji": "🇮🇷",
+      "currencyCodes": [
+        "IRR"
+      ],
+      "timeZones": [
+        "Asia/Tehran"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_it",
+      "alpha2": "IT",
+      "alpha3": "ITA",
+      "numeric": "380",
+      "nameAr": "إيطاليا",
+      "nameEn": "Italy",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Italian Republic"
+      ],
+      "flagEmoji": "🇮🇹",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Rome"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ar",
+      "alpha2": "AR",
+      "alpha3": "ARG",
+      "numeric": "032",
+      "nameAr": "الأرجنتين",
+      "nameEn": "Argentina",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Argentine Republic"
+      ],
+      "flagEmoji": "🇦🇷",
+      "currencyCodes": [
+        "ARS"
+      ],
+      "timeZones": [
+        "America/Argentina/Buenos_Aires",
+        "America/Argentina/Cordoba",
+        "America/Argentina/Salta",
+        "America/Argentina/Jujuy",
+        "America/Argentina/Tucuman",
+        "America/Argentina/Catamarca",
+        "America/Argentina/La_Rioja",
+        "America/Argentina/San_Juan",
+        "America/Argentina/Mendoza",
+        "America/Argentina/San_Luis",
+        "America/Argentina/Rio_Gallegos",
+        "America/Argentina/Ushuaia"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_jo",
+      "alpha2": "JO",
+      "alpha3": "JOR",
+      "numeric": "400",
+      "nameAr": "الأردن",
+      "nameEn": "Jordan",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Hashemite Kingdom of Jordan"
+      ],
+      "flagEmoji": "🇯🇴",
+      "currencyCodes": [
+        "JOD"
+      ],
+      "timeZones": [
+        "Asia/Amman"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_tf",
+      "alpha2": "TF",
+      "alpha3": "ATF",
+      "numeric": "260",
+      "nameAr": "الأقاليم الجنوبية الفرنسية",
+      "nameEn": "French Southern Territories",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇹🇫",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Indian/Kerguelen"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_io",
+      "alpha2": "IO",
+      "alpha3": "IOT",
+      "numeric": "086",
+      "nameAr": "الإقليم البريطاني في المحيط الهندي",
+      "nameEn": "British Indian Ocean Territory",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇮🇴",
+      "currencyCodes": [
+        "USD"
+      ],
+      "timeZones": [
+        "Indian/Chagos"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ec",
+      "alpha2": "EC",
+      "alpha3": "ECU",
+      "numeric": "218",
+      "nameAr": "الإكوادور",
+      "nameEn": "Ecuador",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Ecuador"
+      ],
+      "flagEmoji": "🇪🇨",
+      "currencyCodes": [
+        "USD"
+      ],
+      "timeZones": [
+        "America/Guayaquil",
+        "Pacific/Galapagos"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ae",
+      "alpha2": "AE",
+      "alpha3": "ARE",
+      "numeric": "784",
+      "nameAr": "الإمارات العربية المتحدة",
+      "nameEn": "United Arab Emirates",
+      "aliasesAr": [
+        "الإمارات",
+        "الامارات",
+        "الامارات العربية المتحدة"
+      ],
+      "aliasesEn": [],
+      "flagEmoji": "🇦🇪",
+      "currencyCodes": [
+        "AED"
+      ],
+      "timeZones": [
+        "Asia/Dubai"
+      ],
+      "groups": [
+        "GCC"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_bh",
+      "alpha2": "BH",
+      "alpha3": "BHR",
+      "numeric": "048",
+      "nameAr": "البحرين",
+      "nameEn": "Bahrain",
+      "aliasesAr": [
+        "البحرين",
+        "مملكة البحرين"
+      ],
+      "aliasesEn": [
+        "Kingdom of Bahrain"
+      ],
+      "flagEmoji": "🇧🇭",
+      "currencyCodes": [
+        "BHD"
+      ],
+      "timeZones": [
+        "Asia/Bahrain"
+      ],
+      "groups": [
+        "GCC"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_br",
+      "alpha2": "BR",
+      "alpha3": "BRA",
+      "numeric": "076",
+      "nameAr": "البرازيل",
+      "nameEn": "Brazil",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Federative Republic of Brazil"
+      ],
+      "flagEmoji": "🇧🇷",
+      "currencyCodes": [
+        "BRL"
+      ],
+      "timeZones": [
+        "America/Noronha",
+        "America/Belem",
+        "America/Fortaleza",
+        "America/Recife",
+        "America/Araguaina",
+        "America/Maceio",
+        "America/Bahia",
+        "America/Sao_Paulo",
+        "America/Campo_Grande",
+        "America/Cuiaba",
+        "America/Santarem",
+        "America/Porto_Velho",
+        "America/Boa_Vista",
+        "America/Manaus",
+        "America/Eirunepe",
+        "America/Rio_Branco"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_pt",
+      "alpha2": "PT",
+      "alpha3": "PRT",
+      "numeric": "620",
+      "nameAr": "البرتغال",
+      "nameEn": "Portugal",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Portuguese Republic"
+      ],
+      "flagEmoji": "🇵🇹",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Lisbon",
+        "Atlantic/Madeira",
+        "Atlantic/Azores"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ba",
+      "alpha2": "BA",
+      "alpha3": "BIH",
+      "numeric": "070",
+      "nameAr": "البوسنة والهرسك",
+      "nameEn": "Bosnia & Herzegovina",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Bosnia and Herzegovina",
+        "Republic of Bosnia and Herzegovina"
+      ],
+      "flagEmoji": "🇧🇦",
+      "currencyCodes": [
+        "BAM"
+      ],
+      "timeZones": [
+        "Europe/Sarajevo"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_cz",
+      "alpha2": "CZ",
+      "alpha3": "CZE",
+      "numeric": "203",
+      "nameAr": "التشيك",
+      "nameEn": "Czechia",
+      "aliasesAr": [
+        "جمهورية التشيك"
+      ],
+      "aliasesEn": [
+        "Czech Republic"
+      ],
+      "flagEmoji": "🇨🇿",
+      "currencyCodes": [
+        "CZK"
+      ],
+      "timeZones": [
+        "Europe/Prague"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_me",
+      "alpha2": "ME",
+      "alpha3": "MNE",
+      "numeric": "499",
+      "nameAr": "الجبل الأسود",
+      "nameEn": "Montenegro",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇲🇪",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Podgorica"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_dz",
+      "alpha2": "DZ",
+      "alpha3": "DZA",
+      "numeric": "012",
+      "nameAr": "الجزائر",
+      "nameEn": "Algeria",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "People's Democratic Republic of Algeria"
+      ],
+      "flagEmoji": "🇩🇿",
+      "currencyCodes": [
+        "DZD"
+      ],
+      "timeZones": [
+        "Africa/Algiers"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_dk",
+      "alpha2": "DK",
+      "alpha3": "DNK",
+      "numeric": "208",
+      "nameAr": "الدانمرك",
+      "nameEn": "Denmark",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Kingdom of Denmark"
+      ],
+      "flagEmoji": "🇩🇰",
+      "currencyCodes": [
+        "DKK"
+      ],
+      "timeZones": [
+        "Europe/Copenhagen"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_cv",
+      "alpha2": "CV",
+      "alpha3": "CPV",
+      "numeric": "132",
+      "nameAr": "الرأس الأخضر",
+      "nameEn": "Cabo Verde",
+      "aliasesAr": [
+        "كابو فيردي"
+      ],
+      "aliasesEn": [
+        "Republic of Cabo Verde"
+      ],
+      "flagEmoji": "🇨🇻",
+      "currencyCodes": [
+        "CVE"
+      ],
+      "timeZones": [
+        "Atlantic/Cape_Verde"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_sv",
+      "alpha2": "SV",
+      "alpha3": "SLV",
+      "numeric": "222",
+      "nameAr": "السلفادور",
+      "nameEn": "El Salvador",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of El Salvador"
+      ],
+      "flagEmoji": "🇸🇻",
+      "currencyCodes": [
+        "USD"
+      ],
+      "timeZones": [
+        "America/El_Salvador"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_sn",
+      "alpha2": "SN",
+      "alpha3": "SEN",
+      "numeric": "686",
+      "nameAr": "السنغال",
+      "nameEn": "Senegal",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Senegal"
+      ],
+      "flagEmoji": "🇸🇳",
+      "currencyCodes": [
+        "XOF"
+      ],
+      "timeZones": [
+        "Africa/Dakar"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_sd",
+      "alpha2": "SD",
+      "alpha3": "SDN",
+      "numeric": "729",
+      "nameAr": "السودان",
+      "nameEn": "Sudan",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of the Sudan"
+      ],
+      "flagEmoji": "🇸🇩",
+      "currencyCodes": [
+        "SDG"
+      ],
+      "timeZones": [
+        "Africa/Khartoum"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_se",
+      "alpha2": "SE",
+      "alpha3": "SWE",
+      "numeric": "752",
+      "nameAr": "السويد",
+      "nameEn": "Sweden",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Kingdom of Sweden"
+      ],
+      "flagEmoji": "🇸🇪",
+      "currencyCodes": [
+        "SEK"
+      ],
+      "timeZones": [
+        "Europe/Stockholm"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_eh",
+      "alpha2": "EH",
+      "alpha3": "ESH",
+      "numeric": "732",
+      "nameAr": "الصحراء الغربية",
+      "nameEn": "Western Sahara",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇪🇭",
+      "currencyCodes": [
+        "MAD"
+      ],
+      "timeZones": [
+        "Africa/El_Aaiun"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_so",
+      "alpha2": "SO",
+      "alpha3": "SOM",
+      "numeric": "706",
+      "nameAr": "الصومال",
+      "nameEn": "Somalia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Federal Republic of Somalia"
+      ],
+      "flagEmoji": "🇸🇴",
+      "currencyCodes": [
+        "SOS"
+      ],
+      "timeZones": [
+        "Africa/Mogadishu"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_cn",
+      "alpha2": "CN",
+      "alpha3": "CHN",
+      "numeric": "156",
+      "nameAr": "الصين",
+      "nameEn": "China",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "People's Republic of China"
+      ],
+      "flagEmoji": "🇨🇳",
+      "currencyCodes": [
+        "CNY"
+      ],
+      "timeZones": [
+        "Asia/Shanghai",
+        "Asia/Urumqi"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_iq",
+      "alpha2": "IQ",
+      "alpha3": "IRQ",
+      "numeric": "368",
+      "nameAr": "العراق",
+      "nameEn": "Iraq",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Iraq"
+      ],
+      "flagEmoji": "🇮🇶",
+      "currencyCodes": [
+        "IQD"
+      ],
+      "timeZones": [
+        "Asia/Baghdad"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ga",
+      "alpha2": "GA",
+      "alpha3": "GAB",
+      "numeric": "266",
+      "nameAr": "الغابون",
+      "nameEn": "Gabon",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Gabonese Republic"
+      ],
+      "flagEmoji": "🇬🇦",
+      "currencyCodes": [
+        "XAF"
+      ],
+      "timeZones": [
+        "Africa/Libreville"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_va",
+      "alpha2": "VA",
+      "alpha3": "VAT",
+      "numeric": "336",
+      "nameAr": "الفاتيكان",
+      "nameEn": "Vatican City",
+      "aliasesAr": [
+        "دولة الفاتيكان",
+        "الكرسي الرسولي"
+      ],
+      "aliasesEn": [
+        "Holy See (Vatican City State)"
+      ],
+      "flagEmoji": "🇻🇦",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Vatican"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ph",
+      "alpha2": "PH",
+      "alpha3": "PHL",
+      "numeric": "608",
+      "nameAr": "الفلبين",
+      "nameEn": "Philippines",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of the Philippines"
+      ],
+      "flagEmoji": "🇵🇭",
+      "currencyCodes": [
+        "PHP"
+      ],
+      "timeZones": [
+        "Asia/Manila"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_cm",
+      "alpha2": "CM",
+      "alpha3": "CMR",
+      "numeric": "120",
+      "nameAr": "الكاميرون",
+      "nameEn": "Cameroon",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Cameroon"
+      ],
+      "flagEmoji": "🇨🇲",
+      "currencyCodes": [
+        "XAF"
+      ],
+      "timeZones": [
+        "Africa/Douala"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_kw",
+      "alpha2": "KW",
+      "alpha3": "KWT",
+      "numeric": "414",
+      "nameAr": "الكويت",
+      "nameEn": "Kuwait",
+      "aliasesAr": [
+        "الكويت",
+        "دولة الكويت"
+      ],
+      "aliasesEn": [
+        "State of Kuwait"
+      ],
+      "flagEmoji": "🇰🇼",
+      "currencyCodes": [
+        "KWD"
+      ],
+      "timeZones": [
+        "Asia/Kuwait"
+      ],
+      "groups": [
+        "GCC"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ma",
+      "alpha2": "MA",
+      "alpha3": "MAR",
+      "numeric": "504",
+      "nameAr": "المغرب",
+      "nameEn": "Morocco",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Kingdom of Morocco"
+      ],
+      "flagEmoji": "🇲🇦",
+      "currencyCodes": [
+        "MAD"
+      ],
+      "timeZones": [
+        "Africa/Casablanca"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_mx",
+      "alpha2": "MX",
+      "alpha3": "MEX",
+      "numeric": "484",
+      "nameAr": "المكسيك",
+      "nameEn": "Mexico",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "United Mexican States"
+      ],
+      "flagEmoji": "🇲🇽",
+      "currencyCodes": [
+        "MXN"
+      ],
+      "timeZones": [
+        "America/Mexico_City",
+        "America/Cancun",
+        "America/Merida",
+        "America/Monterrey",
+        "America/Matamoros",
+        "America/Chihuahua",
+        "America/Ciudad_Juarez",
+        "America/Ojinaga",
+        "America/Mazatlan",
+        "America/Bahia_Banderas",
+        "America/Hermosillo",
+        "America/Tijuana"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_sa",
+      "alpha2": "SA",
+      "alpha3": "SAU",
+      "numeric": "682",
+      "nameAr": "المملكة العربية السعودية",
+      "nameEn": "Saudi Arabia",
+      "aliasesAr": [
+        "السعودية",
+        "المملكة العربية السعودية"
+      ],
+      "aliasesEn": [
+        "Kingdom of Saudi Arabia"
+      ],
+      "flagEmoji": "🇸🇦",
+      "currencyCodes": [
+        "SAR"
+      ],
+      "timeZones": [
+        "Asia/Riyadh"
+      ],
+      "groups": [
+        "GCC"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_gb",
+      "alpha2": "GB",
+      "alpha3": "GBR",
+      "numeric": "826",
+      "nameAr": "المملكة المتحدة",
+      "nameEn": "United Kingdom",
+      "aliasesAr": [
+        "بريطانيا",
+        "إنجلترا",
+        "انجلترا",
+        "المملكة المتحدة لبريطانيا العظمى وأيرلندا الشمالية"
+      ],
+      "aliasesEn": [
+        "United Kingdom of Great Britain and Northern Ireland"
+      ],
+      "flagEmoji": "🇬🇧",
+      "currencyCodes": [
+        "GBP"
+      ],
+      "timeZones": [
+        "Europe/London"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_no",
+      "alpha2": "NO",
+      "alpha3": "NOR",
+      "numeric": "578",
+      "nameAr": "النرويج",
+      "nameEn": "Norway",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Kingdom of Norway"
+      ],
+      "flagEmoji": "🇳🇴",
+      "currencyCodes": [
+        "NOK"
+      ],
+      "timeZones": [
+        "Europe/Oslo"
+      ],
+      "groups": [
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_at",
+      "alpha2": "AT",
+      "alpha3": "AUT",
+      "numeric": "040",
+      "nameAr": "النمسا",
+      "nameEn": "Austria",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Austria"
+      ],
+      "flagEmoji": "🇦🇹",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Vienna"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ne",
+      "alpha2": "NE",
+      "alpha3": "NER",
+      "numeric": "562",
+      "nameAr": "النيجر",
+      "nameEn": "Niger",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of the Niger"
+      ],
+      "flagEmoji": "🇳🇪",
+      "currencyCodes": [
+        "XOF"
+      ],
+      "timeZones": [
+        "Africa/Niamey"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_in",
+      "alpha2": "IN",
+      "alpha3": "IND",
+      "numeric": "356",
+      "nameAr": "الهند",
+      "nameEn": "India",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of India"
+      ],
+      "flagEmoji": "🇮🇳",
+      "currencyCodes": [
+        "INR"
+      ],
+      "timeZones": [
+        "Asia/Kolkata"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_us",
+      "alpha2": "US",
+      "alpha3": "USA",
+      "numeric": "840",
+      "nameAr": "الولايات المتحدة",
+      "nameEn": "United States",
+      "aliasesAr": [
+        "أمريكا",
+        "امريكا",
+        "الولايات المتحدة الأمريكية",
+        "الولايات المتحدة الامريكية"
+      ],
+      "aliasesEn": [
+        "United States of America"
+      ],
+      "flagEmoji": "🇺🇸",
+      "currencyCodes": [
+        "USD"
+      ],
+      "timeZones": [
+        "America/New_York",
+        "America/Detroit",
+        "America/Kentucky/Louisville",
+        "America/Kentucky/Monticello",
+        "America/Indiana/Indianapolis",
+        "America/Indiana/Vincennes",
+        "America/Indiana/Winamac",
+        "America/Indiana/Marengo",
+        "America/Indiana/Petersburg",
+        "America/Indiana/Vevay",
+        "America/Chicago",
+        "America/Indiana/Tell_City",
+        "America/Indiana/Knox",
+        "America/Menominee",
+        "America/North_Dakota/Center",
+        "America/North_Dakota/New_Salem",
+        "America/North_Dakota/Beulah",
+        "America/Denver",
+        "America/Boise",
+        "America/Phoenix",
+        "America/Los_Angeles",
+        "America/Anchorage",
+        "America/Juneau",
+        "America/Sitka",
+        "America/Metlakatla",
+        "America/Yakutat",
+        "America/Nome",
+        "America/Adak",
+        "Pacific/Honolulu"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_jp",
+      "alpha2": "JP",
+      "alpha3": "JPN",
+      "numeric": "392",
+      "nameAr": "اليابان",
+      "nameEn": "Japan",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇯🇵",
+      "currencyCodes": [
+        "JPY"
+      ],
+      "timeZones": [
+        "Asia/Tokyo"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ye",
+      "alpha2": "YE",
+      "alpha3": "YEM",
+      "numeric": "887",
+      "nameAr": "اليمن",
+      "nameEn": "Yemen",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Yemen"
+      ],
+      "flagEmoji": "🇾🇪",
+      "currencyCodes": [
+        "YER"
+      ],
+      "timeZones": [
+        "Asia/Aden"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_gr",
+      "alpha2": "GR",
+      "alpha3": "GRC",
+      "numeric": "300",
+      "nameAr": "اليونان",
+      "nameEn": "Greece",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Hellenic Republic"
+      ],
+      "flagEmoji": "🇬🇷",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Athens"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_pg",
+      "alpha2": "PG",
+      "alpha3": "PNG",
+      "numeric": "598",
+      "nameAr": "بابوا غينيا الجديدة",
+      "nameEn": "Papua New Guinea",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Independent State of Papua New Guinea"
+      ],
+      "flagEmoji": "🇵🇬",
+      "currencyCodes": [
+        "PGK"
+      ],
+      "timeZones": [
+        "Pacific/Port_Moresby",
+        "Pacific/Bougainville"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_py",
+      "alpha2": "PY",
+      "alpha3": "PRY",
+      "numeric": "600",
+      "nameAr": "باراغواي",
+      "nameEn": "Paraguay",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Paraguay"
+      ],
+      "flagEmoji": "🇵🇾",
+      "currencyCodes": [
+        "PYG"
+      ],
+      "timeZones": [
+        "America/Asuncion"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_pk",
+      "alpha2": "PK",
+      "alpha3": "PAK",
+      "numeric": "586",
+      "nameAr": "باكستان",
+      "nameEn": "Pakistan",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Islamic Republic of Pakistan"
+      ],
+      "flagEmoji": "🇵🇰",
+      "currencyCodes": [
+        "PKR"
+      ],
+      "timeZones": [
+        "Asia/Karachi"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_pw",
+      "alpha2": "PW",
+      "alpha3": "PLW",
+      "numeric": "585",
+      "nameAr": "بالاو",
+      "nameEn": "Palau",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Palau"
+      ],
+      "flagEmoji": "🇵🇼",
+      "currencyCodes": [
+        "USD"
+      ],
+      "timeZones": [
+        "Pacific/Palau"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_bb",
+      "alpha2": "BB",
+      "alpha3": "BRB",
+      "numeric": "052",
+      "nameAr": "بربادوس",
+      "nameEn": "Barbados",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇧🇧",
+      "currencyCodes": [
+        "BBD"
+      ],
+      "timeZones": [
+        "America/Barbados"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_bm",
+      "alpha2": "BM",
+      "alpha3": "BMU",
+      "numeric": "060",
+      "nameAr": "برمودا",
+      "nameEn": "Bermuda",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇧🇲",
+      "currencyCodes": [
+        "BMD"
+      ],
+      "timeZones": [
+        "Atlantic/Bermuda"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_bn",
+      "alpha2": "BN",
+      "alpha3": "BRN",
+      "numeric": "096",
+      "nameAr": "بروناي",
+      "nameEn": "Brunei",
+      "aliasesAr": [
+        "بروناي دار السلام"
+      ],
+      "aliasesEn": [
+        "Brunei Darussalam"
+      ],
+      "flagEmoji": "🇧🇳",
+      "currencyCodes": [
+        "BND"
+      ],
+      "timeZones": [
+        "Asia/Brunei"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_be",
+      "alpha2": "BE",
+      "alpha3": "BEL",
+      "numeric": "056",
+      "nameAr": "بلجيكا",
+      "nameEn": "Belgium",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Kingdom of Belgium"
+      ],
+      "flagEmoji": "🇧🇪",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Brussels"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_bg",
+      "alpha2": "BG",
+      "alpha3": "BGR",
+      "numeric": "100",
+      "nameAr": "بلغاريا",
+      "nameEn": "Bulgaria",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Bulgaria"
+      ],
+      "flagEmoji": "🇧🇬",
+      "currencyCodes": [
+        "BGN"
+      ],
+      "timeZones": [
+        "Europe/Sofia"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_bz",
+      "alpha2": "BZ",
+      "alpha3": "BLZ",
+      "numeric": "084",
+      "nameAr": "بليز",
+      "nameEn": "Belize",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇧🇿",
+      "currencyCodes": [
+        "BZD"
+      ],
+      "timeZones": [
+        "America/Belize"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_bd",
+      "alpha2": "BD",
+      "alpha3": "BGD",
+      "numeric": "050",
+      "nameAr": "بنغلاديش",
+      "nameEn": "Bangladesh",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "People's Republic of Bangladesh"
+      ],
+      "flagEmoji": "🇧🇩",
+      "currencyCodes": [
+        "BDT"
+      ],
+      "timeZones": [
+        "Asia/Dhaka"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_pa",
+      "alpha2": "PA",
+      "alpha3": "PAN",
+      "numeric": "591",
+      "nameAr": "بنما",
+      "nameEn": "Panama",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Panama"
+      ],
+      "flagEmoji": "🇵🇦",
+      "currencyCodes": [
+        "PAB",
+        "USD"
+      ],
+      "timeZones": [
+        "America/Panama"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_bj",
+      "alpha2": "BJ",
+      "alpha3": "BEN",
+      "numeric": "204",
+      "nameAr": "بنين",
+      "nameEn": "Benin",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Benin"
+      ],
+      "flagEmoji": "🇧🇯",
+      "currencyCodes": [
+        "XOF"
+      ],
+      "timeZones": [
+        "Africa/Porto-Novo"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_bt",
+      "alpha2": "BT",
+      "alpha3": "BTN",
+      "numeric": "064",
+      "nameAr": "بوتان",
+      "nameEn": "Bhutan",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Kingdom of Bhutan"
+      ],
+      "flagEmoji": "🇧🇹",
+      "currencyCodes": [
+        "BTN",
+        "INR"
+      ],
+      "timeZones": [
+        "Asia/Thimphu"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_bw",
+      "alpha2": "BW",
+      "alpha3": "BWA",
+      "numeric": "072",
+      "nameAr": "بوتسوانا",
+      "nameEn": "Botswana",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Botswana"
+      ],
+      "flagEmoji": "🇧🇼",
+      "currencyCodes": [
+        "BWP"
+      ],
+      "timeZones": [
+        "Africa/Gaborone"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_pr",
+      "alpha2": "PR",
+      "alpha3": "PRI",
+      "numeric": "630",
+      "nameAr": "بورتوريكو",
+      "nameEn": "Puerto Rico",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇵🇷",
+      "currencyCodes": [
+        "USD"
+      ],
+      "timeZones": [
+        "America/Puerto_Rico"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_bf",
+      "alpha2": "BF",
+      "alpha3": "BFA",
+      "numeric": "854",
+      "nameAr": "بوركينا فاسو",
+      "nameEn": "Burkina Faso",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇧🇫",
+      "currencyCodes": [
+        "XOF"
+      ],
+      "timeZones": [
+        "Africa/Ouagadougou"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_bi",
+      "alpha2": "BI",
+      "alpha3": "BDI",
+      "numeric": "108",
+      "nameAr": "بوروندي",
+      "nameEn": "Burundi",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Burundi"
+      ],
+      "flagEmoji": "🇧🇮",
+      "currencyCodes": [
+        "BIF"
+      ],
+      "timeZones": [
+        "Africa/Bujumbura"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_pl",
+      "alpha2": "PL",
+      "alpha3": "POL",
+      "numeric": "616",
+      "nameAr": "بولندا",
+      "nameEn": "Poland",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Poland"
+      ],
+      "flagEmoji": "🇵🇱",
+      "currencyCodes": [
+        "PLN"
+      ],
+      "timeZones": [
+        "Europe/Warsaw"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_bo",
+      "alpha2": "BO",
+      "alpha3": "BOL",
+      "numeric": "068",
+      "nameAr": "بوليفيا",
+      "nameEn": "Bolivia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Bolivia, Plurinational State of",
+        "Plurinational State of Bolivia"
+      ],
+      "flagEmoji": "🇧🇴",
+      "currencyCodes": [
+        "BOB"
+      ],
+      "timeZones": [
+        "America/La_Paz"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_pf",
+      "alpha2": "PF",
+      "alpha3": "PYF",
+      "numeric": "258",
+      "nameAr": "بولينيزيا الفرنسية",
+      "nameEn": "French Polynesia",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇵🇫",
+      "currencyCodes": [
+        "XPF"
+      ],
+      "timeZones": [
+        "Pacific/Tahiti",
+        "Pacific/Marquesas",
+        "Pacific/Gambier"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_pe",
+      "alpha2": "PE",
+      "alpha3": "PER",
+      "numeric": "604",
+      "nameAr": "بيرو",
+      "nameEn": "Peru",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Peru"
+      ],
+      "flagEmoji": "🇵🇪",
+      "currencyCodes": [
+        "PEN"
+      ],
+      "timeZones": [
+        "America/Lima"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_by",
+      "alpha2": "BY",
+      "alpha3": "BLR",
+      "numeric": "112",
+      "nameAr": "بيلاروس",
+      "nameEn": "Belarus",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Belarus"
+      ],
+      "flagEmoji": "🇧🇾",
+      "currencyCodes": [
+        "BYN"
+      ],
+      "timeZones": [
+        "Europe/Minsk"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_th",
+      "alpha2": "TH",
+      "alpha3": "THA",
+      "numeric": "764",
+      "nameAr": "تايلاند",
+      "nameEn": "Thailand",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Kingdom of Thailand"
+      ],
+      "flagEmoji": "🇹🇭",
+      "currencyCodes": [
+        "THB"
+      ],
+      "timeZones": [
+        "Asia/Bangkok"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_tw",
+      "alpha2": "TW",
+      "alpha3": "TWN",
+      "numeric": "158",
+      "nameAr": "تايوان",
+      "nameEn": "Taiwan",
+      "aliasesAr": [
+        "جمهورية الصين (تايوان)"
+      ],
+      "aliasesEn": [
+        "Taiwan, Province of China"
+      ],
+      "flagEmoji": "🇹🇼",
+      "currencyCodes": [
+        "TWD"
+      ],
+      "timeZones": [
+        "Asia/Taipei"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_tm",
+      "alpha2": "TM",
+      "alpha3": "TKM",
+      "numeric": "795",
+      "nameAr": "تركمانستان",
+      "nameEn": "Turkmenistan",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇹🇲",
+      "currencyCodes": [
+        "TMT"
+      ],
+      "timeZones": [
+        "Asia/Ashgabat"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_tr",
+      "alpha2": "TR",
+      "alpha3": "TUR",
+      "numeric": "792",
+      "nameAr": "تركيا",
+      "nameEn": "Türkiye",
+      "aliasesAr": [
+        "تركيا",
+        "الجمهورية التركية"
+      ],
+      "aliasesEn": [
+        "Republic of Türkiye"
+      ],
+      "flagEmoji": "🇹🇷",
+      "currencyCodes": [
+        "TRY"
+      ],
+      "timeZones": [
+        "Europe/Istanbul"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_tt",
+      "alpha2": "TT",
+      "alpha3": "TTO",
+      "numeric": "780",
+      "nameAr": "ترينيداد وتوباغو",
+      "nameEn": "Trinidad & Tobago",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Trinidad and Tobago",
+        "Republic of Trinidad and Tobago"
+      ],
+      "flagEmoji": "🇹🇹",
+      "currencyCodes": [
+        "TTD"
+      ],
+      "timeZones": [
+        "America/Port_of_Spain"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_td",
+      "alpha2": "TD",
+      "alpha3": "TCD",
+      "numeric": "148",
+      "nameAr": "تشاد",
+      "nameEn": "Chad",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Chad"
+      ],
+      "flagEmoji": "🇹🇩",
+      "currencyCodes": [
+        "XAF"
+      ],
+      "timeZones": [
+        "Africa/Ndjamena"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_cl",
+      "alpha2": "CL",
+      "alpha3": "CHL",
+      "numeric": "152",
+      "nameAr": "تشيلي",
+      "nameEn": "Chile",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Chile"
+      ],
+      "flagEmoji": "🇨🇱",
+      "currencyCodes": [
+        "CLP"
+      ],
+      "timeZones": [
+        "America/Santiago",
+        "America/Coyhaique",
+        "America/Punta_Arenas",
+        "Pacific/Easter"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_tz",
+      "alpha2": "TZ",
+      "alpha3": "TZA",
+      "numeric": "834",
+      "nameAr": "تنزانيا",
+      "nameEn": "Tanzania",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Tanzania, United Republic of",
+        "United Republic of Tanzania"
+      ],
+      "flagEmoji": "🇹🇿",
+      "currencyCodes": [
+        "TZS"
+      ],
+      "timeZones": [
+        "Africa/Dar_es_Salaam"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_tg",
+      "alpha2": "TG",
+      "alpha3": "TGO",
+      "numeric": "768",
+      "nameAr": "توغو",
+      "nameEn": "Togo",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Togolese Republic"
+      ],
+      "flagEmoji": "🇹🇬",
+      "currencyCodes": [
+        "XOF"
+      ],
+      "timeZones": [
+        "Africa/Lome"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_tv",
+      "alpha2": "TV",
+      "alpha3": "TUV",
+      "numeric": "798",
+      "nameAr": "توفالو",
+      "nameEn": "Tuvalu",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇹🇻",
+      "currencyCodes": [
+        "AUD"
+      ],
+      "timeZones": [
+        "Pacific/Funafuti"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_tk",
+      "alpha2": "TK",
+      "alpha3": "TKL",
+      "numeric": "772",
+      "nameAr": "توكيلاو",
+      "nameEn": "Tokelau",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇹🇰",
+      "currencyCodes": [
+        "NZD"
+      ],
+      "timeZones": [
+        "Pacific/Fakaofo"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_tn",
+      "alpha2": "TN",
+      "alpha3": "TUN",
+      "numeric": "788",
+      "nameAr": "تونس",
+      "nameEn": "Tunisia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Tunisia"
+      ],
+      "flagEmoji": "🇹🇳",
+      "currencyCodes": [
+        "TND"
+      ],
+      "timeZones": [
+        "Africa/Tunis"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_to",
+      "alpha2": "TO",
+      "alpha3": "TON",
+      "numeric": "776",
+      "nameAr": "تونغا",
+      "nameEn": "Tonga",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Kingdom of Tonga"
+      ],
+      "flagEmoji": "🇹🇴",
+      "currencyCodes": [
+        "TOP"
+      ],
+      "timeZones": [
+        "Pacific/Tongatapu"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_tl",
+      "alpha2": "TL",
+      "alpha3": "TLS",
+      "numeric": "626",
+      "nameAr": "تيمور الشرقية",
+      "nameEn": "Timor-Leste",
+      "aliasesAr": [
+        "تيمور ليشتي"
+      ],
+      "aliasesEn": [
+        "Democratic Republic of Timor-Leste"
+      ],
+      "flagEmoji": "🇹🇱",
+      "currencyCodes": [
+        "USD"
+      ],
+      "timeZones": [
+        "Asia/Dili"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_jm",
+      "alpha2": "JM",
+      "alpha3": "JAM",
+      "numeric": "388",
+      "nameAr": "جامايكا",
+      "nameEn": "Jamaica",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇯🇲",
+      "currencyCodes": [
+        "JMD"
+      ],
+      "timeZones": [
+        "America/Jamaica"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_gi",
+      "alpha2": "GI",
+      "alpha3": "GIB",
+      "numeric": "292",
+      "nameAr": "جبل طارق",
+      "nameEn": "Gibraltar",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇬🇮",
+      "currencyCodes": [
+        "GIP"
+      ],
+      "timeZones": [
+        "Europe/Gibraltar"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ax",
+      "alpha2": "AX",
+      "alpha3": "ALA",
+      "numeric": "248",
+      "nameAr": "جزر آلاند",
+      "nameEn": "Åland Islands",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇦🇽",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Mariehamn"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_bs",
+      "alpha2": "BS",
+      "alpha3": "BHS",
+      "numeric": "044",
+      "nameAr": "جزر البهاما",
+      "nameEn": "Bahamas",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Commonwealth of the Bahamas"
+      ],
+      "flagEmoji": "🇧🇸",
+      "currencyCodes": [
+        "BSD"
+      ],
+      "timeZones": [
+        "America/Nassau"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_km",
+      "alpha2": "KM",
+      "alpha3": "COM",
+      "numeric": "174",
+      "nameAr": "جزر القمر",
+      "nameEn": "Comoros",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Union of the Comoros"
+      ],
+      "flagEmoji": "🇰🇲",
+      "currencyCodes": [
+        "KMF"
+      ],
+      "timeZones": [
+        "Indian/Comoro"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_mq",
+      "alpha2": "MQ",
+      "alpha3": "MTQ",
+      "numeric": "474",
+      "nameAr": "جزر المارتينيك",
+      "nameEn": "Martinique",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇲🇶",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "America/Martinique"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_mv",
+      "alpha2": "MV",
+      "alpha3": "MDV",
+      "numeric": "462",
+      "nameAr": "جزر المالديف",
+      "nameEn": "Maldives",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Maldives"
+      ],
+      "flagEmoji": "🇲🇻",
+      "currencyCodes": [
+        "MVR"
+      ],
+      "timeZones": [
+        "Indian/Maldives"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_um",
+      "alpha2": "UM",
+      "alpha3": "UMI",
+      "numeric": "581",
+      "nameAr": "جزر الولايات المتحدة النائية",
+      "nameEn": "U.S. Outlying Islands",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "United States Minor Outlying Islands"
+      ],
+      "flagEmoji": "🇺🇲",
+      "currencyCodes": [
+        "USD"
+      ],
+      "timeZones": [
+        "Pacific/Midway",
+        "Pacific/Wake"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_pn",
+      "alpha2": "PN",
+      "alpha3": "PCN",
+      "numeric": "612",
+      "nameAr": "جزر بيتكيرن",
+      "nameEn": "Pitcairn Islands",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Pitcairn"
+      ],
+      "flagEmoji": "🇵🇳",
+      "currencyCodes": [
+        "NZD"
+      ],
+      "timeZones": [
+        "Pacific/Pitcairn"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_tc",
+      "alpha2": "TC",
+      "alpha3": "TCA",
+      "numeric": "796",
+      "nameAr": "جزر توركس وكايكوس",
+      "nameEn": "Turks & Caicos Islands",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Turks and Caicos Islands"
+      ],
+      "flagEmoji": "🇹🇨",
+      "currencyCodes": [
+        "USD"
+      ],
+      "timeZones": [
+        "America/Grand_Turk"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_sb",
+      "alpha2": "SB",
+      "alpha3": "SLB",
+      "numeric": "090",
+      "nameAr": "جزر سليمان",
+      "nameEn": "Solomon Islands",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇸🇧",
+      "currencyCodes": [
+        "SBD"
+      ],
+      "timeZones": [
+        "Pacific/Guadalcanal"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_fo",
+      "alpha2": "FO",
+      "alpha3": "FRO",
+      "numeric": "234",
+      "nameAr": "جزر فارو",
+      "nameEn": "Faroe Islands",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇫🇴",
+      "currencyCodes": [
+        "DKK"
+      ],
+      "timeZones": [
+        "Atlantic/Faroe"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_fk",
+      "alpha2": "FK",
+      "alpha3": "FLK",
+      "numeric": "238",
+      "nameAr": "جزر فوكلاند",
+      "nameEn": "Falkland Islands",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Falkland Islands (Malvinas)"
+      ],
+      "flagEmoji": "🇫🇰",
+      "currencyCodes": [
+        "FKP"
+      ],
+      "timeZones": [
+        "Atlantic/Stanley"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_vi",
+      "alpha2": "VI",
+      "alpha3": "VIR",
+      "numeric": "850",
+      "nameAr": "جزر فيرجن الأمريكية",
+      "nameEn": "U.S. Virgin Islands",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Virgin Islands, U.S.",
+        "Virgin Islands of the United States"
+      ],
+      "flagEmoji": "🇻🇮",
+      "currencyCodes": [
+        "USD"
+      ],
+      "timeZones": [
+        "America/St_Thomas"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_vg",
+      "alpha2": "VG",
+      "alpha3": "VGB",
+      "numeric": "092",
+      "nameAr": "جزر فيرجن البريطانية",
+      "nameEn": "British Virgin Islands",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Virgin Islands, British"
+      ],
+      "flagEmoji": "🇻🇬",
+      "currencyCodes": [
+        "USD"
+      ],
+      "timeZones": [
+        "America/Tortola"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ky",
+      "alpha2": "KY",
+      "alpha3": "CYM",
+      "numeric": "136",
+      "nameAr": "جزر كايمان",
+      "nameEn": "Cayman Islands",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇰🇾",
+      "currencyCodes": [
+        "KYD"
+      ],
+      "timeZones": [
+        "America/Cayman"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ck",
+      "alpha2": "CK",
+      "alpha3": "COK",
+      "numeric": "184",
+      "nameAr": "جزر كوك",
+      "nameEn": "Cook Islands",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇨🇰",
+      "currencyCodes": [
+        "NZD"
+      ],
+      "timeZones": [
+        "Pacific/Rarotonga"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_cc",
+      "alpha2": "CC",
+      "alpha3": "CCK",
+      "numeric": "166",
+      "nameAr": "جزر كوكوس (كيلينغ)",
+      "nameEn": "Cocos (Keeling) Islands",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇨🇨",
+      "currencyCodes": [
+        "AUD"
+      ],
+      "timeZones": [
+        "Indian/Cocos"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_mh",
+      "alpha2": "MH",
+      "alpha3": "MHL",
+      "numeric": "584",
+      "nameAr": "جزر مارشال",
+      "nameEn": "Marshall Islands",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of the Marshall Islands"
+      ],
+      "flagEmoji": "🇲🇭",
+      "currencyCodes": [
+        "USD"
+      ],
+      "timeZones": [
+        "Pacific/Majuro",
+        "Pacific/Kwajalein"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_mp",
+      "alpha2": "MP",
+      "alpha3": "MNP",
+      "numeric": "580",
+      "nameAr": "جزر ماريانا الشمالية",
+      "nameEn": "Northern Mariana Islands",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Commonwealth of the Northern Mariana Islands"
+      ],
+      "flagEmoji": "🇲🇵",
+      "currencyCodes": [
+        "USD"
+      ],
+      "timeZones": [
+        "Pacific/Saipan"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_wf",
+      "alpha2": "WF",
+      "alpha3": "WLF",
+      "numeric": "876",
+      "nameAr": "جزر والس وفوتونا",
+      "nameEn": "Wallis & Futuna",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Wallis and Futuna"
+      ],
+      "flagEmoji": "🇼🇫",
+      "currencyCodes": [
+        "XPF"
+      ],
+      "timeZones": [
+        "Pacific/Wallis"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_bv",
+      "alpha2": "BV",
+      "alpha3": "BVT",
+      "numeric": "074",
+      "nameAr": "جزيرة بوفيه",
+      "nameEn": "Bouvet Island",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇧🇻",
+      "currencyCodes": [
+        "NOK"
+      ],
+      "timeZones": [],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_cx",
+      "alpha2": "CX",
+      "alpha3": "CXR",
+      "numeric": "162",
+      "nameAr": "جزيرة كريسماس",
+      "nameEn": "Christmas Island",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇨🇽",
+      "currencyCodes": [
+        "AUD"
+      ],
+      "timeZones": [
+        "Indian/Christmas"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_im",
+      "alpha2": "IM",
+      "alpha3": "IMN",
+      "numeric": "833",
+      "nameAr": "جزيرة مان",
+      "nameEn": "Isle of Man",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇮🇲",
+      "currencyCodes": [
+        "GBP"
+      ],
+      "timeZones": [
+        "Europe/Isle_of_Man"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_nf",
+      "alpha2": "NF",
+      "alpha3": "NFK",
+      "numeric": "574",
+      "nameAr": "جزيرة نورفولك",
+      "nameEn": "Norfolk Island",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇳🇫",
+      "currencyCodes": [
+        "AUD"
+      ],
+      "timeZones": [
+        "Pacific/Norfolk"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_hm",
+      "alpha2": "HM",
+      "alpha3": "HMD",
+      "numeric": "334",
+      "nameAr": "جزيرة هيرد وجزر ماكدونالد",
+      "nameEn": "Heard & McDonald Islands",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Heard Island and McDonald Islands"
+      ],
+      "flagEmoji": "🇭🇲",
+      "currencyCodes": [
+        "AUD"
+      ],
+      "timeZones": [],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_cf",
+      "alpha2": "CF",
+      "alpha3": "CAF",
+      "numeric": "140",
+      "nameAr": "جمهورية أفريقيا الوسطى",
+      "nameEn": "Central African Republic",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇨🇫",
+      "currencyCodes": [
+        "XAF"
+      ],
+      "timeZones": [
+        "Africa/Bangui"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_do",
+      "alpha2": "DO",
+      "alpha3": "DOM",
+      "numeric": "214",
+      "nameAr": "جمهورية الدومينيكان",
+      "nameEn": "Dominican Republic",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇩🇴",
+      "currencyCodes": [
+        "DOP"
+      ],
+      "timeZones": [
+        "America/Santo_Domingo"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_cg",
+      "alpha2": "CG",
+      "alpha3": "COG",
+      "numeric": "178",
+      "nameAr": "جمهورية الكونغو",
+      "nameEn": "Republic of the Congo",
+      "aliasesAr": [
+        "الكونغو"
+      ],
+      "aliasesEn": [
+        "Congo"
+      ],
+      "flagEmoji": "🇨🇬",
+      "currencyCodes": [
+        "XAF"
+      ],
+      "timeZones": [
+        "Africa/Brazzaville"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_cd",
+      "alpha2": "CD",
+      "alpha3": "COD",
+      "numeric": "180",
+      "nameAr": "جمهورية الكونغو الديمقراطية",
+      "nameEn": "Democratic Republic of the Congo",
+      "aliasesAr": [
+        "الكونغو الديمقراطية"
+      ],
+      "aliasesEn": [
+        "Congo, The Democratic Republic of the"
+      ],
+      "flagEmoji": "🇨🇩",
+      "currencyCodes": [
+        "CDF"
+      ],
+      "timeZones": [
+        "Africa/Kinshasa",
+        "Africa/Lubumbashi"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_za",
+      "alpha2": "ZA",
+      "alpha3": "ZAF",
+      "numeric": "710",
+      "nameAr": "جنوب أفريقيا",
+      "nameEn": "South Africa",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of South Africa"
+      ],
+      "flagEmoji": "🇿🇦",
+      "currencyCodes": [
+        "ZAR"
+      ],
+      "timeZones": [
+        "Africa/Johannesburg"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ss",
+      "alpha2": "SS",
+      "alpha3": "SSD",
+      "numeric": "728",
+      "nameAr": "جنوب السودان",
+      "nameEn": "South Sudan",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of South Sudan"
+      ],
+      "flagEmoji": "🇸🇸",
+      "currencyCodes": [
+        "SSP"
+      ],
+      "timeZones": [
+        "Africa/Juba"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ge",
+      "alpha2": "GE",
+      "alpha3": "GEO",
+      "numeric": "268",
+      "nameAr": "جورجيا",
+      "nameEn": "Georgia",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇬🇪",
+      "currencyCodes": [
+        "GEL"
+      ],
+      "timeZones": [
+        "Asia/Tbilisi"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_gs",
+      "alpha2": "GS",
+      "alpha3": "SGS",
+      "numeric": "239",
+      "nameAr": "جورجيا الجنوبية وجزر ساندويتش الجنوبية",
+      "nameEn": "South Georgia & South Sandwich Islands",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "South Georgia and the South Sandwich Islands"
+      ],
+      "flagEmoji": "🇬🇸",
+      "currencyCodes": [
+        "GBP"
+      ],
+      "timeZones": [
+        "Atlantic/South_Georgia"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_dj",
+      "alpha2": "DJ",
+      "alpha3": "DJI",
+      "numeric": "262",
+      "nameAr": "جيبوتي",
+      "nameEn": "Djibouti",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Djibouti"
+      ],
+      "flagEmoji": "🇩🇯",
+      "currencyCodes": [
+        "DJF"
+      ],
+      "timeZones": [
+        "Africa/Djibouti"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_je",
+      "alpha2": "JE",
+      "alpha3": "JEY",
+      "numeric": "832",
+      "nameAr": "جيرسي",
+      "nameEn": "Jersey",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇯🇪",
+      "currencyCodes": [
+        "GBP"
+      ],
+      "timeZones": [
+        "Europe/Jersey"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_dm",
+      "alpha2": "DM",
+      "alpha3": "DMA",
+      "numeric": "212",
+      "nameAr": "دومينيكا",
+      "nameEn": "Dominica",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Commonwealth of Dominica"
+      ],
+      "flagEmoji": "🇩🇲",
+      "currencyCodes": [
+        "XCD"
+      ],
+      "timeZones": [
+        "America/Dominica"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_rw",
+      "alpha2": "RW",
+      "alpha3": "RWA",
+      "numeric": "646",
+      "nameAr": "رواندا",
+      "nameEn": "Rwanda",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Rwandese Republic"
+      ],
+      "flagEmoji": "🇷🇼",
+      "currencyCodes": [
+        "RWF"
+      ],
+      "timeZones": [
+        "Africa/Kigali"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ru",
+      "alpha2": "RU",
+      "alpha3": "RUS",
+      "numeric": "643",
+      "nameAr": "روسيا",
+      "nameEn": "Russia",
+      "aliasesAr": [
+        "روسيا الاتحادية",
+        "الاتحاد الروسي"
+      ],
+      "aliasesEn": [
+        "Russian Federation"
+      ],
+      "flagEmoji": "🇷🇺",
+      "currencyCodes": [
+        "RUB"
+      ],
+      "timeZones": [
+        "Europe/Kaliningrad",
+        "Europe/Moscow",
+        "Europe/Kirov",
+        "Europe/Volgograd",
+        "Europe/Astrakhan",
+        "Europe/Saratov",
+        "Europe/Ulyanovsk",
+        "Europe/Samara",
+        "Asia/Yekaterinburg",
+        "Asia/Omsk",
+        "Asia/Novosibirsk",
+        "Asia/Barnaul",
+        "Asia/Tomsk",
+        "Asia/Novokuznetsk",
+        "Asia/Krasnoyarsk",
+        "Asia/Irkutsk",
+        "Asia/Chita",
+        "Asia/Yakutsk",
+        "Asia/Khandyga",
+        "Asia/Vladivostok",
+        "Asia/Ust-Nera",
+        "Asia/Magadan",
+        "Asia/Sakhalin",
+        "Asia/Srednekolymsk",
+        "Asia/Kamchatka",
+        "Asia/Anadyr"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ro",
+      "alpha2": "RO",
+      "alpha3": "ROU",
+      "numeric": "642",
+      "nameAr": "رومانيا",
+      "nameEn": "Romania",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇷🇴",
+      "currencyCodes": [
+        "RON"
+      ],
+      "timeZones": [
+        "Europe/Bucharest"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_re",
+      "alpha2": "RE",
+      "alpha3": "REU",
+      "numeric": "638",
+      "nameAr": "روينيون",
+      "nameEn": "Réunion",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇷🇪",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Indian/Reunion"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_zm",
+      "alpha2": "ZM",
+      "alpha3": "ZMB",
+      "numeric": "894",
+      "nameAr": "زامبيا",
+      "nameEn": "Zambia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Zambia"
+      ],
+      "flagEmoji": "🇿🇲",
+      "currencyCodes": [
+        "ZMW"
+      ],
+      "timeZones": [
+        "Africa/Lusaka"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_zw",
+      "alpha2": "ZW",
+      "alpha3": "ZWE",
+      "numeric": "716",
+      "nameAr": "زيمبابوي",
+      "nameEn": "Zimbabwe",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Zimbabwe"
+      ],
+      "flagEmoji": "🇿🇼",
+      "currencyCodes": [
+        "USD",
+        "ZWG"
+      ],
+      "timeZones": [
+        "Africa/Harare"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ci",
+      "alpha2": "CI",
+      "alpha3": "CIV",
+      "numeric": "384",
+      "nameAr": "ساحل العاج",
+      "nameEn": "Côte d’Ivoire",
+      "aliasesAr": [
+        "كوت ديفوار"
+      ],
+      "aliasesEn": [
+        "Côte d'Ivoire",
+        "Republic of Côte d'Ivoire"
+      ],
+      "flagEmoji": "🇨🇮",
+      "currencyCodes": [
+        "XOF"
+      ],
+      "timeZones": [
+        "Africa/Abidjan"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ws",
+      "alpha2": "WS",
+      "alpha3": "WSM",
+      "numeric": "882",
+      "nameAr": "ساموا",
+      "nameEn": "Samoa",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Independent State of Samoa"
+      ],
+      "flagEmoji": "🇼🇸",
+      "currencyCodes": [
+        "WST"
+      ],
+      "timeZones": [
+        "Pacific/Apia"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_as",
+      "alpha2": "AS",
+      "alpha3": "ASM",
+      "numeric": "016",
+      "nameAr": "ساموا الأمريكية",
+      "nameEn": "American Samoa",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇦🇸",
+      "currencyCodes": [
+        "USD"
+      ],
+      "timeZones": [
+        "Pacific/Pago_Pago"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_bl",
+      "alpha2": "BL",
+      "alpha3": "BLM",
+      "numeric": "652",
+      "nameAr": "سان بارتليمي",
+      "nameEn": "St. Barthélemy",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Saint Barthélemy"
+      ],
+      "flagEmoji": "🇧🇱",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "America/St_Barthelemy"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_pm",
+      "alpha2": "PM",
+      "alpha3": "SPM",
+      "numeric": "666",
+      "nameAr": "سان بيير ومكويلون",
+      "nameEn": "St. Pierre & Miquelon",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Saint Pierre and Miquelon"
+      ],
+      "flagEmoji": "🇵🇲",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "America/Miquelon"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_mf",
+      "alpha2": "MF",
+      "alpha3": "MAF",
+      "numeric": "663",
+      "nameAr": "سان مارتن",
+      "nameEn": "St. Martin",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Saint Martin (French part)"
+      ],
+      "flagEmoji": "🇲🇫",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "America/Marigot"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_sm",
+      "alpha2": "SM",
+      "alpha3": "SMR",
+      "numeric": "674",
+      "nameAr": "سان مارينو",
+      "nameEn": "San Marino",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of San Marino"
+      ],
+      "flagEmoji": "🇸🇲",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/San_Marino"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_vc",
+      "alpha2": "VC",
+      "alpha3": "VCT",
+      "numeric": "670",
+      "nameAr": "سانت فنسنت وجزر غرينادين",
+      "nameEn": "St. Vincent & Grenadines",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Saint Vincent and the Grenadines"
+      ],
+      "flagEmoji": "🇻🇨",
+      "currencyCodes": [
+        "XCD"
+      ],
+      "timeZones": [
+        "America/St_Vincent"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_kn",
+      "alpha2": "KN",
+      "alpha3": "KNA",
+      "numeric": "659",
+      "nameAr": "سانت كيتس ونيفيس",
+      "nameEn": "St. Kitts & Nevis",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Saint Kitts and Nevis"
+      ],
+      "flagEmoji": "🇰🇳",
+      "currencyCodes": [
+        "XCD"
+      ],
+      "timeZones": [
+        "America/St_Kitts"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_lc",
+      "alpha2": "LC",
+      "alpha3": "LCA",
+      "numeric": "662",
+      "nameAr": "سانت لوسيا",
+      "nameEn": "St. Lucia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Saint Lucia"
+      ],
+      "flagEmoji": "🇱🇨",
+      "currencyCodes": [
+        "XCD"
+      ],
+      "timeZones": [
+        "America/St_Lucia"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_sx",
+      "alpha2": "SX",
+      "alpha3": "SXM",
+      "numeric": "534",
+      "nameAr": "سانت مارتن",
+      "nameEn": "Sint Maarten",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Sint Maarten (Dutch part)"
+      ],
+      "flagEmoji": "🇸🇽",
+      "currencyCodes": [
+        "XCG"
+      ],
+      "timeZones": [
+        "America/Lower_Princes"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_sh",
+      "alpha2": "SH",
+      "alpha3": "SHN",
+      "numeric": "654",
+      "nameAr": "سانت هيلينا",
+      "nameEn": "St. Helena",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Saint Helena, Ascension and Tristan da Cunha"
+      ],
+      "flagEmoji": "🇸🇭",
+      "currencyCodes": [
+        "SHP"
+      ],
+      "timeZones": [
+        "Atlantic/St_Helena"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_st",
+      "alpha2": "ST",
+      "alpha3": "STP",
+      "numeric": "678",
+      "nameAr": "ساو تومي وبرينسيبي",
+      "nameEn": "São Tomé & Príncipe",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Sao Tome and Principe",
+        "Democratic Republic of Sao Tome and Principe"
+      ],
+      "flagEmoji": "🇸🇹",
+      "currencyCodes": [
+        "STN"
+      ],
+      "timeZones": [
+        "Africa/Sao_Tome"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_lk",
+      "alpha2": "LK",
+      "alpha3": "LKA",
+      "numeric": "144",
+      "nameAr": "سريلانكا",
+      "nameEn": "Sri Lanka",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Democratic Socialist Republic of Sri Lanka"
+      ],
+      "flagEmoji": "🇱🇰",
+      "currencyCodes": [
+        "LKR"
+      ],
+      "timeZones": [
+        "Asia/Colombo"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_sj",
+      "alpha2": "SJ",
+      "alpha3": "SJM",
+      "numeric": "744",
+      "nameAr": "سفالبارد وجان ماين",
+      "nameEn": "Svalbard & Jan Mayen",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Svalbard and Jan Mayen"
+      ],
+      "flagEmoji": "🇸🇯",
+      "currencyCodes": [
+        "NOK"
+      ],
+      "timeZones": [
+        "Arctic/Longyearbyen"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_sk",
+      "alpha2": "SK",
+      "alpha3": "SVK",
+      "numeric": "703",
+      "nameAr": "سلوفاكيا",
+      "nameEn": "Slovakia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Slovak Republic"
+      ],
+      "flagEmoji": "🇸🇰",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Bratislava"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_si",
+      "alpha2": "SI",
+      "alpha3": "SVN",
+      "numeric": "705",
+      "nameAr": "سلوفينيا",
+      "nameEn": "Slovenia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Slovenia"
+      ],
+      "flagEmoji": "🇸🇮",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Ljubljana"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_sg",
+      "alpha2": "SG",
+      "alpha3": "SGP",
+      "numeric": "702",
+      "nameAr": "سنغافورة",
+      "nameEn": "Singapore",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Singapore"
+      ],
+      "flagEmoji": "🇸🇬",
+      "currencyCodes": [
+        "SGD"
+      ],
+      "timeZones": [
+        "Asia/Singapore"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_sy",
+      "alpha2": "SY",
+      "alpha3": "SYR",
+      "numeric": "760",
+      "nameAr": "سوريا",
+      "nameEn": "Syria",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Syrian Arab Republic"
+      ],
+      "flagEmoji": "🇸🇾",
+      "currencyCodes": [
+        "SYP"
+      ],
+      "timeZones": [
+        "Asia/Damascus"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_sr",
+      "alpha2": "SR",
+      "alpha3": "SUR",
+      "numeric": "740",
+      "nameAr": "سورينام",
+      "nameEn": "Suriname",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Suriname"
+      ],
+      "flagEmoji": "🇸🇷",
+      "currencyCodes": [
+        "SRD"
+      ],
+      "timeZones": [
+        "America/Paramaribo"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ch",
+      "alpha2": "CH",
+      "alpha3": "CHE",
+      "numeric": "756",
+      "nameAr": "سويسرا",
+      "nameEn": "Switzerland",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Swiss Confederation"
+      ],
+      "flagEmoji": "🇨🇭",
+      "currencyCodes": [
+        "CHF"
+      ],
+      "timeZones": [
+        "Europe/Zurich"
+      ],
+      "groups": [
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_sl",
+      "alpha2": "SL",
+      "alpha3": "SLE",
+      "numeric": "694",
+      "nameAr": "سيراليون",
+      "nameEn": "Sierra Leone",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Sierra Leone"
+      ],
+      "flagEmoji": "🇸🇱",
+      "currencyCodes": [
+        "SLE"
+      ],
+      "timeZones": [
+        "Africa/Freetown"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_sc",
+      "alpha2": "SC",
+      "alpha3": "SYC",
+      "numeric": "690",
+      "nameAr": "سيشل",
+      "nameEn": "Seychelles",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Seychelles"
+      ],
+      "flagEmoji": "🇸🇨",
+      "currencyCodes": [
+        "SCR"
+      ],
+      "timeZones": [
+        "Indian/Mahe"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_rs",
+      "alpha2": "RS",
+      "alpha3": "SRB",
+      "numeric": "688",
+      "nameAr": "صربيا",
+      "nameEn": "Serbia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Serbia"
+      ],
+      "flagEmoji": "🇷🇸",
+      "currencyCodes": [
+        "RSD"
+      ],
+      "timeZones": [
+        "Europe/Belgrade"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_tj",
+      "alpha2": "TJ",
+      "alpha3": "TJK",
+      "numeric": "762",
+      "nameAr": "طاجيكستان",
+      "nameEn": "Tajikistan",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Tajikistan"
+      ],
+      "flagEmoji": "🇹🇯",
+      "currencyCodes": [
+        "TJS"
+      ],
+      "timeZones": [
+        "Asia/Dushanbe"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_om",
+      "alpha2": "OM",
+      "alpha3": "OMN",
+      "numeric": "512",
+      "nameAr": "عُمان",
+      "nameEn": "Oman",
+      "aliasesAr": [
+        "عمان",
+        "سلطنة عمان",
+        "عُمان"
+      ],
+      "aliasesEn": [
+        "Sultanate of Oman"
+      ],
+      "flagEmoji": "🇴🇲",
+      "currencyCodes": [
+        "OMR"
+      ],
+      "timeZones": [
+        "Asia/Muscat"
+      ],
+      "groups": [
+        "GCC"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_gm",
+      "alpha2": "GM",
+      "alpha3": "GMB",
+      "numeric": "270",
+      "nameAr": "غامبيا",
+      "nameEn": "Gambia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of the Gambia"
+      ],
+      "flagEmoji": "🇬🇲",
+      "currencyCodes": [
+        "GMD"
+      ],
+      "timeZones": [
+        "Africa/Banjul"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_gh",
+      "alpha2": "GH",
+      "alpha3": "GHA",
+      "numeric": "288",
+      "nameAr": "غانا",
+      "nameEn": "Ghana",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Ghana"
+      ],
+      "flagEmoji": "🇬🇭",
+      "currencyCodes": [
+        "GHS"
+      ],
+      "timeZones": [
+        "Africa/Accra"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_gd",
+      "alpha2": "GD",
+      "alpha3": "GRD",
+      "numeric": "308",
+      "nameAr": "غرينادا",
+      "nameEn": "Grenada",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇬🇩",
+      "currencyCodes": [
+        "XCD"
+      ],
+      "timeZones": [
+        "America/Grenada"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_gl",
+      "alpha2": "GL",
+      "alpha3": "GRL",
+      "numeric": "304",
+      "nameAr": "غرينلاند",
+      "nameEn": "Greenland",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇬🇱",
+      "currencyCodes": [
+        "DKK"
+      ],
+      "timeZones": [
+        "America/Nuuk",
+        "America/Danmarkshavn",
+        "America/Scoresbysund",
+        "America/Thule"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_gt",
+      "alpha2": "GT",
+      "alpha3": "GTM",
+      "numeric": "320",
+      "nameAr": "غواتيمالا",
+      "nameEn": "Guatemala",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Guatemala"
+      ],
+      "flagEmoji": "🇬🇹",
+      "currencyCodes": [
+        "GTQ"
+      ],
+      "timeZones": [
+        "America/Guatemala"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_gp",
+      "alpha2": "GP",
+      "alpha3": "GLP",
+      "numeric": "312",
+      "nameAr": "غوادلوب",
+      "nameEn": "Guadeloupe",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇬🇵",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "America/Guadeloupe"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_gu",
+      "alpha2": "GU",
+      "alpha3": "GUM",
+      "numeric": "316",
+      "nameAr": "غوام",
+      "nameEn": "Guam",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇬🇺",
+      "currencyCodes": [
+        "USD"
+      ],
+      "timeZones": [
+        "Pacific/Guam"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_gf",
+      "alpha2": "GF",
+      "alpha3": "GUF",
+      "numeric": "254",
+      "nameAr": "غويانا الفرنسية",
+      "nameEn": "French Guiana",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇬🇫",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "America/Cayenne"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_gy",
+      "alpha2": "GY",
+      "alpha3": "GUY",
+      "numeric": "328",
+      "nameAr": "غيانا",
+      "nameEn": "Guyana",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Guyana"
+      ],
+      "flagEmoji": "🇬🇾",
+      "currencyCodes": [
+        "GYD"
+      ],
+      "timeZones": [
+        "America/Guyana"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_gg",
+      "alpha2": "GG",
+      "alpha3": "GGY",
+      "numeric": "831",
+      "nameAr": "غيرنزي",
+      "nameEn": "Guernsey",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇬🇬",
+      "currencyCodes": [
+        "GBP"
+      ],
+      "timeZones": [
+        "Europe/Guernsey"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_gn",
+      "alpha2": "GN",
+      "alpha3": "GIN",
+      "numeric": "324",
+      "nameAr": "غينيا",
+      "nameEn": "Guinea",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Guinea"
+      ],
+      "flagEmoji": "🇬🇳",
+      "currencyCodes": [
+        "GNF"
+      ],
+      "timeZones": [
+        "Africa/Conakry"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_gq",
+      "alpha2": "GQ",
+      "alpha3": "GNQ",
+      "numeric": "226",
+      "nameAr": "غينيا الاستوائية",
+      "nameEn": "Equatorial Guinea",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Equatorial Guinea"
+      ],
+      "flagEmoji": "🇬🇶",
+      "currencyCodes": [
+        "XAF"
+      ],
+      "timeZones": [
+        "Africa/Malabo"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_gw",
+      "alpha2": "GW",
+      "alpha3": "GNB",
+      "numeric": "624",
+      "nameAr": "غينيا بيساو",
+      "nameEn": "Guinea-Bissau",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Guinea-Bissau"
+      ],
+      "flagEmoji": "🇬🇼",
+      "currencyCodes": [
+        "XOF"
+      ],
+      "timeZones": [
+        "Africa/Bissau"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_vu",
+      "alpha2": "VU",
+      "alpha3": "VUT",
+      "numeric": "548",
+      "nameAr": "فانواتو",
+      "nameEn": "Vanuatu",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Vanuatu"
+      ],
+      "flagEmoji": "🇻🇺",
+      "currencyCodes": [
+        "VUV"
+      ],
+      "timeZones": [
+        "Pacific/Efate"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_fr",
+      "alpha2": "FR",
+      "alpha3": "FRA",
+      "numeric": "250",
+      "nameAr": "فرنسا",
+      "nameEn": "France",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "French Republic"
+      ],
+      "flagEmoji": "🇫🇷",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Paris"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ps",
+      "alpha2": "PS",
+      "alpha3": "PSE",
+      "numeric": "275",
+      "nameAr": "فلسطين",
+      "nameEn": "Palestine",
+      "aliasesAr": [
+        "فلسطين",
+        "الأراضي الفلسطينية",
+        "الاراضي الفلسطينية"
+      ],
+      "aliasesEn": [
+        "Palestine, State of",
+        "the State of Palestine"
+      ],
+      "flagEmoji": "🇵🇸",
+      "currencyCodes": [
+        "ILS",
+        "JOD"
+      ],
+      "timeZones": [
+        "Asia/Gaza",
+        "Asia/Hebron"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ve",
+      "alpha2": "VE",
+      "alpha3": "VEN",
+      "numeric": "862",
+      "nameAr": "فنزويلا",
+      "nameEn": "Venezuela",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Venezuela, Bolivarian Republic of",
+        "Bolivarian Republic of Venezuela"
+      ],
+      "flagEmoji": "🇻🇪",
+      "currencyCodes": [
+        "VES"
+      ],
+      "timeZones": [
+        "America/Caracas"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_fi",
+      "alpha2": "FI",
+      "alpha3": "FIN",
+      "numeric": "246",
+      "nameAr": "فنلندا",
+      "nameEn": "Finland",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Finland"
+      ],
+      "flagEmoji": "🇫🇮",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Helsinki"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_vn",
+      "alpha2": "VN",
+      "alpha3": "VNM",
+      "numeric": "704",
+      "nameAr": "فيتنام",
+      "nameEn": "Vietnam",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Viet Nam",
+        "Socialist Republic of Viet Nam"
+      ],
+      "flagEmoji": "🇻🇳",
+      "currencyCodes": [
+        "VND"
+      ],
+      "timeZones": [
+        "Asia/Ho_Chi_Minh"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_fj",
+      "alpha2": "FJ",
+      "alpha3": "FJI",
+      "numeric": "242",
+      "nameAr": "فيجي",
+      "nameEn": "Fiji",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Fiji"
+      ],
+      "flagEmoji": "🇫🇯",
+      "currencyCodes": [
+        "FJD"
+      ],
+      "timeZones": [
+        "Pacific/Fiji"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_cy",
+      "alpha2": "CY",
+      "alpha3": "CYP",
+      "numeric": "196",
+      "nameAr": "قبرص",
+      "nameEn": "Cyprus",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Cyprus"
+      ],
+      "flagEmoji": "🇨🇾",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Asia/Nicosia",
+        "Asia/Famagusta"
+      ],
+      "groups": [
+        "EU",
+        "EEA"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_qa",
+      "alpha2": "QA",
+      "alpha3": "QAT",
+      "numeric": "634",
+      "nameAr": "قطر",
+      "nameEn": "Qatar",
+      "aliasesAr": [
+        "قطر",
+        "دولة قطر"
+      ],
+      "aliasesEn": [
+        "State of Qatar"
+      ],
+      "flagEmoji": "🇶🇦",
+      "currencyCodes": [
+        "QAR"
+      ],
+      "timeZones": [
+        "Asia/Qatar"
+      ],
+      "groups": [
+        "GCC"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_kg",
+      "alpha2": "KG",
+      "alpha3": "KGZ",
+      "numeric": "417",
+      "nameAr": "قيرغيزستان",
+      "nameEn": "Kyrgyzstan",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Kyrgyz Republic"
+      ],
+      "flagEmoji": "🇰🇬",
+      "currencyCodes": [
+        "KGS"
+      ],
+      "timeZones": [
+        "Asia/Bishkek"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_kz",
+      "alpha2": "KZ",
+      "alpha3": "KAZ",
+      "numeric": "398",
+      "nameAr": "كازاخستان",
+      "nameEn": "Kazakhstan",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Kazakhstan"
+      ],
+      "flagEmoji": "🇰🇿",
+      "currencyCodes": [
+        "KZT"
+      ],
+      "timeZones": [
+        "Asia/Almaty",
+        "Asia/Qyzylorda",
+        "Asia/Qostanay",
+        "Asia/Aqtobe",
+        "Asia/Aqtau",
+        "Asia/Atyrau",
+        "Asia/Oral"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_nc",
+      "alpha2": "NC",
+      "alpha3": "NCL",
+      "numeric": "540",
+      "nameAr": "كاليدونيا الجديدة",
+      "nameEn": "New Caledonia",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇳🇨",
+      "currencyCodes": [
+        "XPF"
+      ],
+      "timeZones": [
+        "Pacific/Noumea"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_hr",
+      "alpha2": "HR",
+      "alpha3": "HRV",
+      "numeric": "191",
+      "nameAr": "كرواتيا",
+      "nameEn": "Croatia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Croatia"
+      ],
+      "flagEmoji": "🇭🇷",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Zagreb"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_kh",
+      "alpha2": "KH",
+      "alpha3": "KHM",
+      "numeric": "116",
+      "nameAr": "كمبوديا",
+      "nameEn": "Cambodia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Kingdom of Cambodia"
+      ],
+      "flagEmoji": "🇰🇭",
+      "currencyCodes": [
+        "KHR"
+      ],
+      "timeZones": [
+        "Asia/Phnom_Penh"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ca",
+      "alpha2": "CA",
+      "alpha3": "CAN",
+      "numeric": "124",
+      "nameAr": "كندا",
+      "nameEn": "Canada",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇨🇦",
+      "currencyCodes": [
+        "CAD"
+      ],
+      "timeZones": [
+        "America/St_Johns",
+        "America/Halifax",
+        "America/Glace_Bay",
+        "America/Moncton",
+        "America/Goose_Bay",
+        "America/Blanc-Sablon",
+        "America/Toronto",
+        "America/Iqaluit",
+        "America/Atikokan",
+        "America/Winnipeg",
+        "America/Resolute",
+        "America/Rankin_Inlet",
+        "America/Regina",
+        "America/Swift_Current",
+        "America/Edmonton",
+        "America/Cambridge_Bay",
+        "America/Inuvik",
+        "America/Vancouver",
+        "America/Creston",
+        "America/Dawson_Creek",
+        "America/Fort_Nelson",
+        "America/Whitehorse",
+        "America/Dawson"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_cu",
+      "alpha2": "CU",
+      "alpha3": "CUB",
+      "numeric": "192",
+      "nameAr": "كوبا",
+      "nameEn": "Cuba",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Cuba"
+      ],
+      "flagEmoji": "🇨🇺",
+      "currencyCodes": [
+        "CUP"
+      ],
+      "timeZones": [
+        "America/Havana"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_cw",
+      "alpha2": "CW",
+      "alpha3": "CUW",
+      "numeric": "531",
+      "nameAr": "كوراساو",
+      "nameEn": "Curaçao",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇨🇼",
+      "currencyCodes": [
+        "XCG"
+      ],
+      "timeZones": [
+        "America/Curacao"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_kr",
+      "alpha2": "KR",
+      "alpha3": "KOR",
+      "numeric": "410",
+      "nameAr": "كوريا الجنوبية",
+      "nameEn": "South Korea",
+      "aliasesAr": [
+        "جمهورية كوريا"
+      ],
+      "aliasesEn": [
+        "Korea, Republic of"
+      ],
+      "flagEmoji": "🇰🇷",
+      "currencyCodes": [
+        "KRW"
+      ],
+      "timeZones": [
+        "Asia/Seoul"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_kp",
+      "alpha2": "KP",
+      "alpha3": "PRK",
+      "numeric": "408",
+      "nameAr": "كوريا الشمالية",
+      "nameEn": "North Korea",
+      "aliasesAr": [
+        "جمهورية كوريا الشعبية الديمقراطية"
+      ],
+      "aliasesEn": [
+        "Korea, Democratic People's Republic of",
+        "Democratic People's Republic of Korea"
+      ],
+      "flagEmoji": "🇰🇵",
+      "currencyCodes": [
+        "KPW"
+      ],
+      "timeZones": [
+        "Asia/Pyongyang"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_cr",
+      "alpha2": "CR",
+      "alpha3": "CRI",
+      "numeric": "188",
+      "nameAr": "كوستاريكا",
+      "nameEn": "Costa Rica",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Costa Rica"
+      ],
+      "flagEmoji": "🇨🇷",
+      "currencyCodes": [
+        "CRC"
+      ],
+      "timeZones": [
+        "America/Costa_Rica"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_xk",
+      "alpha2": "XK",
+      "alpha3": "XKX",
+      "numeric": null,
+      "nameAr": "كوسوفو",
+      "nameEn": "Kosovo",
+      "aliasesAr": [
+        "جمهورية كوسوفو"
+      ],
+      "aliasesEn": [
+        "Republic of Kosovo"
+      ],
+      "flagEmoji": "🇽🇰",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Belgrade"
+      ],
+      "groups": [],
+      "codeStandard": "APP_CUSTOM_NON_ISO",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_co",
+      "alpha2": "CO",
+      "alpha3": "COL",
+      "numeric": "170",
+      "nameAr": "كولومبيا",
+      "nameEn": "Colombia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Colombia"
+      ],
+      "flagEmoji": "🇨🇴",
+      "currencyCodes": [
+        "COP"
+      ],
+      "timeZones": [
+        "America/Bogota"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ki",
+      "alpha2": "KI",
+      "alpha3": "KIR",
+      "numeric": "296",
+      "nameAr": "كيريباتي",
+      "nameEn": "Kiribati",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Kiribati"
+      ],
+      "flagEmoji": "🇰🇮",
+      "currencyCodes": [
+        "AUD"
+      ],
+      "timeZones": [
+        "Pacific/Tarawa",
+        "Pacific/Kanton",
+        "Pacific/Kiritimati"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ke",
+      "alpha2": "KE",
+      "alpha3": "KEN",
+      "numeric": "404",
+      "nameAr": "كينيا",
+      "nameEn": "Kenya",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Kenya"
+      ],
+      "flagEmoji": "🇰🇪",
+      "currencyCodes": [
+        "KES"
+      ],
+      "timeZones": [
+        "Africa/Nairobi"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_lv",
+      "alpha2": "LV",
+      "alpha3": "LVA",
+      "numeric": "428",
+      "nameAr": "لاتفيا",
+      "nameEn": "Latvia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Latvia"
+      ],
+      "flagEmoji": "🇱🇻",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Riga"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_la",
+      "alpha2": "LA",
+      "alpha3": "LAO",
+      "numeric": "418",
+      "nameAr": "لاوس",
+      "nameEn": "Laos",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Lao People's Democratic Republic"
+      ],
+      "flagEmoji": "🇱🇦",
+      "currencyCodes": [
+        "LAK"
+      ],
+      "timeZones": [
+        "Asia/Vientiane"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_lb",
+      "alpha2": "LB",
+      "alpha3": "LBN",
+      "numeric": "422",
+      "nameAr": "لبنان",
+      "nameEn": "Lebanon",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Lebanese Republic"
+      ],
+      "flagEmoji": "🇱🇧",
+      "currencyCodes": [
+        "LBP"
+      ],
+      "timeZones": [
+        "Asia/Beirut"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_lu",
+      "alpha2": "LU",
+      "alpha3": "LUX",
+      "numeric": "442",
+      "nameAr": "لوكسمبورغ",
+      "nameEn": "Luxembourg",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Grand Duchy of Luxembourg"
+      ],
+      "flagEmoji": "🇱🇺",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Luxembourg"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ly",
+      "alpha2": "LY",
+      "alpha3": "LBY",
+      "numeric": "434",
+      "nameAr": "ليبيا",
+      "nameEn": "Libya",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇱🇾",
+      "currencyCodes": [
+        "LYD"
+      ],
+      "timeZones": [
+        "Africa/Tripoli"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_lr",
+      "alpha2": "LR",
+      "alpha3": "LBR",
+      "numeric": "430",
+      "nameAr": "ليبيريا",
+      "nameEn": "Liberia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Liberia"
+      ],
+      "flagEmoji": "🇱🇷",
+      "currencyCodes": [
+        "LRD"
+      ],
+      "timeZones": [
+        "Africa/Monrovia"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_lt",
+      "alpha2": "LT",
+      "alpha3": "LTU",
+      "numeric": "440",
+      "nameAr": "ليتوانيا",
+      "nameEn": "Lithuania",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Lithuania"
+      ],
+      "flagEmoji": "🇱🇹",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Vilnius"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_li",
+      "alpha2": "LI",
+      "alpha3": "LIE",
+      "numeric": "438",
+      "nameAr": "ليختنشتاين",
+      "nameEn": "Liechtenstein",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Principality of Liechtenstein"
+      ],
+      "flagEmoji": "🇱🇮",
+      "currencyCodes": [
+        "CHF"
+      ],
+      "timeZones": [
+        "Europe/Vaduz"
+      ],
+      "groups": [
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ls",
+      "alpha2": "LS",
+      "alpha3": "LSO",
+      "numeric": "426",
+      "nameAr": "ليسوتو",
+      "nameEn": "Lesotho",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Kingdom of Lesotho"
+      ],
+      "flagEmoji": "🇱🇸",
+      "currencyCodes": [
+        "LSL",
+        "ZAR"
+      ],
+      "timeZones": [
+        "Africa/Maseru"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_mt",
+      "alpha2": "MT",
+      "alpha3": "MLT",
+      "numeric": "470",
+      "nameAr": "مالطا",
+      "nameEn": "Malta",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Malta"
+      ],
+      "flagEmoji": "🇲🇹",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Malta"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ml",
+      "alpha2": "ML",
+      "alpha3": "MLI",
+      "numeric": "466",
+      "nameAr": "مالي",
+      "nameEn": "Mali",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Mali"
+      ],
+      "flagEmoji": "🇲🇱",
+      "currencyCodes": [
+        "XOF"
+      ],
+      "timeZones": [
+        "Africa/Bamako"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_my",
+      "alpha2": "MY",
+      "alpha3": "MYS",
+      "numeric": "458",
+      "nameAr": "ماليزيا",
+      "nameEn": "Malaysia",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇲🇾",
+      "currencyCodes": [
+        "MYR"
+      ],
+      "timeZones": [
+        "Asia/Kuala_Lumpur",
+        "Asia/Kuching"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_yt",
+      "alpha2": "YT",
+      "alpha3": "MYT",
+      "numeric": "175",
+      "nameAr": "مايوت",
+      "nameEn": "Mayotte",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇾🇹",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Indian/Mayotte"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_mg",
+      "alpha2": "MG",
+      "alpha3": "MDG",
+      "numeric": "450",
+      "nameAr": "مدغشقر",
+      "nameEn": "Madagascar",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Madagascar"
+      ],
+      "flagEmoji": "🇲🇬",
+      "currencyCodes": [
+        "MGA"
+      ],
+      "timeZones": [
+        "Indian/Antananarivo"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_eg",
+      "alpha2": "EG",
+      "alpha3": "EGY",
+      "numeric": "818",
+      "nameAr": "مصر",
+      "nameEn": "Egypt",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Arab Republic of Egypt"
+      ],
+      "flagEmoji": "🇪🇬",
+      "currencyCodes": [
+        "EGP"
+      ],
+      "timeZones": [
+        "Africa/Cairo"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_mk",
+      "alpha2": "MK",
+      "alpha3": "MKD",
+      "numeric": "807",
+      "nameAr": "مقدونيا الشمالية",
+      "nameEn": "North Macedonia",
+      "aliasesAr": [
+        "مقدونيا"
+      ],
+      "aliasesEn": [
+        "Republic of North Macedonia"
+      ],
+      "flagEmoji": "🇲🇰",
+      "currencyCodes": [
+        "MKD"
+      ],
+      "timeZones": [
+        "Europe/Skopje"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_mw",
+      "alpha2": "MW",
+      "alpha3": "MWI",
+      "numeric": "454",
+      "nameAr": "ملاوي",
+      "nameEn": "Malawi",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Malawi"
+      ],
+      "flagEmoji": "🇲🇼",
+      "currencyCodes": [
+        "MWK"
+      ],
+      "timeZones": [
+        "Africa/Blantyre"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_mo",
+      "alpha2": "MO",
+      "alpha3": "MAC",
+      "numeric": "446",
+      "nameAr": "منطقة ماكاو الإدارية الخاصة",
+      "nameEn": "Macao SAR China",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Macao",
+        "Macao Special Administrative Region of China"
+      ],
+      "flagEmoji": "🇲🇴",
+      "currencyCodes": [
+        "MOP"
+      ],
+      "timeZones": [
+        "Asia/Macau"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_mn",
+      "alpha2": "MN",
+      "alpha3": "MNG",
+      "numeric": "496",
+      "nameAr": "منغوليا",
+      "nameEn": "Mongolia",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇲🇳",
+      "currencyCodes": [
+        "MNT"
+      ],
+      "timeZones": [
+        "Asia/Ulaanbaatar",
+        "Asia/Hovd"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_mr",
+      "alpha2": "MR",
+      "alpha3": "MRT",
+      "numeric": "478",
+      "nameAr": "موريتانيا",
+      "nameEn": "Mauritania",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Islamic Republic of Mauritania"
+      ],
+      "flagEmoji": "🇲🇷",
+      "currencyCodes": [
+        "MRU"
+      ],
+      "timeZones": [
+        "Africa/Nouakchott"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_mu",
+      "alpha2": "MU",
+      "alpha3": "MUS",
+      "numeric": "480",
+      "nameAr": "موريشيوس",
+      "nameEn": "Mauritius",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Mauritius"
+      ],
+      "flagEmoji": "🇲🇺",
+      "currencyCodes": [
+        "MUR"
+      ],
+      "timeZones": [
+        "Indian/Mauritius"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_mz",
+      "alpha2": "MZ",
+      "alpha3": "MOZ",
+      "numeric": "508",
+      "nameAr": "موزمبيق",
+      "nameEn": "Mozambique",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Mozambique"
+      ],
+      "flagEmoji": "🇲🇿",
+      "currencyCodes": [
+        "MZN"
+      ],
+      "timeZones": [
+        "Africa/Maputo"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_md",
+      "alpha2": "MD",
+      "alpha3": "MDA",
+      "numeric": "498",
+      "nameAr": "مولدوفا",
+      "nameEn": "Moldova",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Moldova, Republic of",
+        "Republic of Moldova"
+      ],
+      "flagEmoji": "🇲🇩",
+      "currencyCodes": [
+        "MDL"
+      ],
+      "timeZones": [
+        "Europe/Chisinau"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_mc",
+      "alpha2": "MC",
+      "alpha3": "MCO",
+      "numeric": "492",
+      "nameAr": "موناكو",
+      "nameEn": "Monaco",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Principality of Monaco"
+      ],
+      "flagEmoji": "🇲🇨",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Monaco"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ms",
+      "alpha2": "MS",
+      "alpha3": "MSR",
+      "numeric": "500",
+      "nameAr": "مونتسرات",
+      "nameEn": "Montserrat",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇲🇸",
+      "currencyCodes": [
+        "XCD"
+      ],
+      "timeZones": [
+        "America/Montserrat"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_mm",
+      "alpha2": "MM",
+      "alpha3": "MMR",
+      "numeric": "104",
+      "nameAr": "ميانمار",
+      "nameEn": "Myanmar",
+      "aliasesAr": [
+        "بورما"
+      ],
+      "aliasesEn": [
+        "Republic of Myanmar"
+      ],
+      "flagEmoji": "🇲🇲",
+      "currencyCodes": [
+        "MMK"
+      ],
+      "timeZones": [
+        "Asia/Yangon"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_fm",
+      "alpha2": "FM",
+      "alpha3": "FSM",
+      "numeric": "583",
+      "nameAr": "ميكرونيزيا",
+      "nameEn": "Micronesia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Micronesia, Federated States of",
+        "Federated States of Micronesia"
+      ],
+      "flagEmoji": "🇫🇲",
+      "currencyCodes": [
+        "USD"
+      ],
+      "timeZones": [
+        "Pacific/Chuuk",
+        "Pacific/Pohnpei",
+        "Pacific/Kosrae"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_na",
+      "alpha2": "NA",
+      "alpha3": "NAM",
+      "numeric": "516",
+      "nameAr": "ناميبيا",
+      "nameEn": "Namibia",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Namibia"
+      ],
+      "flagEmoji": "🇳🇦",
+      "currencyCodes": [
+        "NAD",
+        "ZAR"
+      ],
+      "timeZones": [
+        "Africa/Windhoek"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_nr",
+      "alpha2": "NR",
+      "alpha3": "NRU",
+      "numeric": "520",
+      "nameAr": "ناورو",
+      "nameEn": "Nauru",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Nauru"
+      ],
+      "flagEmoji": "🇳🇷",
+      "currencyCodes": [
+        "AUD"
+      ],
+      "timeZones": [
+        "Pacific/Nauru"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_np",
+      "alpha2": "NP",
+      "alpha3": "NPL",
+      "numeric": "524",
+      "nameAr": "نيبال",
+      "nameEn": "Nepal",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Federal Democratic Republic of Nepal"
+      ],
+      "flagEmoji": "🇳🇵",
+      "currencyCodes": [
+        "NPR"
+      ],
+      "timeZones": [
+        "Asia/Kathmandu"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ng",
+      "alpha2": "NG",
+      "alpha3": "NGA",
+      "numeric": "566",
+      "nameAr": "نيجيريا",
+      "nameEn": "Nigeria",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Federal Republic of Nigeria"
+      ],
+      "flagEmoji": "🇳🇬",
+      "currencyCodes": [
+        "NGN"
+      ],
+      "timeZones": [
+        "Africa/Lagos"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ni",
+      "alpha2": "NI",
+      "alpha3": "NIC",
+      "numeric": "558",
+      "nameAr": "نيكاراغوا",
+      "nameEn": "Nicaragua",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Nicaragua"
+      ],
+      "flagEmoji": "🇳🇮",
+      "currencyCodes": [
+        "NIO"
+      ],
+      "timeZones": [
+        "America/Managua"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_nz",
+      "alpha2": "NZ",
+      "alpha3": "NZL",
+      "numeric": "554",
+      "nameAr": "نيوزيلندا",
+      "nameEn": "New Zealand",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇳🇿",
+      "currencyCodes": [
+        "NZD"
+      ],
+      "timeZones": [
+        "Pacific/Auckland",
+        "Pacific/Chatham"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_nu",
+      "alpha2": "NU",
+      "alpha3": "NIU",
+      "numeric": "570",
+      "nameAr": "نيوي",
+      "nameEn": "Niue",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇳🇺",
+      "currencyCodes": [
+        "NZD"
+      ],
+      "timeZones": [
+        "Pacific/Niue"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_ht",
+      "alpha2": "HT",
+      "alpha3": "HTI",
+      "numeric": "332",
+      "nameAr": "هايتي",
+      "nameEn": "Haiti",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Haiti"
+      ],
+      "flagEmoji": "🇭🇹",
+      "currencyCodes": [
+        "HTG",
+        "USD"
+      ],
+      "timeZones": [
+        "America/Port-au-Prince"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_hn",
+      "alpha2": "HN",
+      "alpha3": "HND",
+      "numeric": "340",
+      "nameAr": "هندوراس",
+      "nameEn": "Honduras",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Republic of Honduras"
+      ],
+      "flagEmoji": "🇭🇳",
+      "currencyCodes": [
+        "HNL"
+      ],
+      "timeZones": [
+        "America/Tegucigalpa"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_hu",
+      "alpha2": "HU",
+      "alpha3": "HUN",
+      "numeric": "348",
+      "nameAr": "هنغاريا",
+      "nameEn": "Hungary",
+      "aliasesAr": [],
+      "aliasesEn": [],
+      "flagEmoji": "🇭🇺",
+      "currencyCodes": [
+        "HUF"
+      ],
+      "timeZones": [
+        "Europe/Budapest"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_nl",
+      "alpha2": "NL",
+      "alpha3": "NLD",
+      "numeric": "528",
+      "nameAr": "هولندا",
+      "nameEn": "Netherlands",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Kingdom of the Netherlands"
+      ],
+      "flagEmoji": "🇳🇱",
+      "currencyCodes": [
+        "EUR"
+      ],
+      "timeZones": [
+        "Europe/Amsterdam"
+      ],
+      "groups": [
+        "EU",
+        "EEA",
+        "SCHENGEN"
+      ],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_bq",
+      "alpha2": "BQ",
+      "alpha3": "BES",
+      "numeric": "535",
+      "nameAr": "هولندا الكاريبية",
+      "nameEn": "Caribbean Netherlands",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Bonaire, Sint Eustatius and Saba"
+      ],
+      "flagEmoji": "🇧🇶",
+      "currencyCodes": [
+        "USD"
+      ],
+      "timeZones": [
+        "America/Kralendijk"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    },
+    {
+      "id": "country_hk",
+      "alpha2": "HK",
+      "alpha3": "HKG",
+      "numeric": "344",
+      "nameAr": "هونغ كونغ الصينية (منطقة إدارية خاصة)",
+      "nameEn": "Hong Kong SAR China",
+      "aliasesAr": [],
+      "aliasesEn": [
+        "Hong Kong",
+        "Hong Kong Special Administrative Region of China"
+      ],
+      "flagEmoji": "🇭🇰",
+      "currencyCodes": [
+        "HKD"
+      ],
+      "timeZones": [
+        "Asia/Hong_Kong"
+      ],
+      "groups": [],
+      "codeStandard": "ISO_3166_1",
+      "selectableAsDestination": true,
+      "selectableAsResidence": true
+    }
+  ]
+}

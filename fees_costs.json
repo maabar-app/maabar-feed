@@ -1,0 +1,2455 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2.0.0",
+  "datasetId": "mabar_fees_costs",
+  "generatedAt": "2026-12-05",
+  "sourceRegistryRequired": "2.0.0",
+  "app": {
+    "nameAr": "مَعبَر",
+    "taglineAr": "اعرف قبل أن تعبر"
+  },
+  "principleAr": "الرسوم الرسمية المؤكدة تُفصل عن التكاليف التقديرية، والمبلغ غير المتحقق لا يُفترض أنه صفر.",
+  "safetyPolicy": {
+    "unknownFeeIsNotZero": true,
+    "dynamicOfficialPriceMustBeFetchedAtCalculationTime": true,
+    "penaltiesExcludedFromNormalTripBudget": true,
+    "optionalDiscountPackagesExcludedUnlessSelected": true,
+    "estimatedCostsNeverPresentedAsGovernmentFees": true,
+    "officialAmountKeptInOriginalCurrency": true
+  },
+  "feeStatuses": {
+    "official_mandatory_if_applicable": "رسوم رسمية إلزامية إذا انطبق المسار أو الخدمة",
+    "official_conditional": "رسوم رسمية لا تنشأ إلا عند تحقق شرط مثل التمديد",
+    "official_optional_discount_package": "خيار رسمي اختياري لتخفيض التكلفة",
+    "official_dynamic_quote": "رسوم رسمية لكن الرقم يجب جلبه حيًا من المصدر"
+  },
+  "coverage": {
+    "countriesIndexed": 250,
+    "countryCoverage": [
+      {
+        "countryCode": "IS",
+        "nameAr": "آيسلندا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "AZ",
+        "nameAr": "أذربيجان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "AM",
+        "nameAr": "أرمينيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "AW",
+        "nameAr": "أروبا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "AU",
+        "nameAr": "أستراليا",
+        "status": "verified_fee_data_present",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "AF",
+        "nameAr": "أفغانستان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "AL",
+        "nameAr": "ألبانيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "DE",
+        "nameAr": "ألمانيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "AQ",
+        "nameAr": "أنتاركتيكا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "AG",
+        "nameAr": "أنتيغوا وبربودا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "AD",
+        "nameAr": "أندورا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "AO",
+        "nameAr": "أنغولا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "AI",
+        "nameAr": "أنغويلا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "UY",
+        "nameAr": "أورغواي",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "UZ",
+        "nameAr": "أوزبكستان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "UG",
+        "nameAr": "أوغندا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "UA",
+        "nameAr": "أوكرانيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "IE",
+        "nameAr": "أيرلندا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "ET",
+        "nameAr": "إثيوبيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "ER",
+        "nameAr": "إريتريا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "ES",
+        "nameAr": "إسبانيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "EE",
+        "nameAr": "إستونيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "IL",
+        "nameAr": "إسرائيل",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SZ",
+        "nameAr": "إسواتيني",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "ID",
+        "nameAr": "إندونيسيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "IR",
+        "nameAr": "إيران",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "IT",
+        "nameAr": "إيطاليا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "AR",
+        "nameAr": "الأرجنتين",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "JO",
+        "nameAr": "الأردن",
+        "status": "verified_fee_data_present",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "TF",
+        "nameAr": "الأقاليم الجنوبية الفرنسية",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "IO",
+        "nameAr": "الإقليم البريطاني في المحيط الهندي",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "EC",
+        "nameAr": "الإكوادور",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "AE",
+        "nameAr": "الإمارات العربية المتحدة",
+        "status": "verified_fee_data_present",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BH",
+        "nameAr": "البحرين",
+        "status": "verified_fee_data_present",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BR",
+        "nameAr": "البرازيل",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "PT",
+        "nameAr": "البرتغال",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BA",
+        "nameAr": "البوسنة والهرسك",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "CZ",
+        "nameAr": "التشيك",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "ME",
+        "nameAr": "الجبل الأسود",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "DZ",
+        "nameAr": "الجزائر",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "DK",
+        "nameAr": "الدانمرك",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "CV",
+        "nameAr": "الرأس الأخضر",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SV",
+        "nameAr": "السلفادور",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SN",
+        "nameAr": "السنغال",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SD",
+        "nameAr": "السودان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SE",
+        "nameAr": "السويد",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "EH",
+        "nameAr": "الصحراء الغربية",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SO",
+        "nameAr": "الصومال",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "CN",
+        "nameAr": "الصين",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "IQ",
+        "nameAr": "العراق",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "GA",
+        "nameAr": "الغابون",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "VA",
+        "nameAr": "الفاتيكان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "PH",
+        "nameAr": "الفلبين",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "CM",
+        "nameAr": "الكاميرون",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "KW",
+        "nameAr": "الكويت",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MA",
+        "nameAr": "المغرب",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MX",
+        "nameAr": "المكسيك",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SA",
+        "nameAr": "المملكة العربية السعودية",
+        "status": "verified_fee_data_present",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "GB",
+        "nameAr": "المملكة المتحدة",
+        "status": "verified_fee_data_present",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "NO",
+        "nameAr": "النرويج",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "AT",
+        "nameAr": "النمسا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "NE",
+        "nameAr": "النيجر",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "IN",
+        "nameAr": "الهند",
+        "status": "verified_fee_data_present",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "US",
+        "nameAr": "الولايات المتحدة",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "JP",
+        "nameAr": "اليابان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "YE",
+        "nameAr": "اليمن",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "GR",
+        "nameAr": "اليونان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "PG",
+        "nameAr": "بابوا غينيا الجديدة",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "PY",
+        "nameAr": "باراغواي",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "PK",
+        "nameAr": "باكستان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "PW",
+        "nameAr": "بالاو",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BB",
+        "nameAr": "بربادوس",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BM",
+        "nameAr": "برمودا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BN",
+        "nameAr": "بروناي",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BE",
+        "nameAr": "بلجيكا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BG",
+        "nameAr": "بلغاريا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BZ",
+        "nameAr": "بليز",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BD",
+        "nameAr": "بنغلاديش",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "PA",
+        "nameAr": "بنما",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BJ",
+        "nameAr": "بنين",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BT",
+        "nameAr": "بوتان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BW",
+        "nameAr": "بوتسوانا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "PR",
+        "nameAr": "بورتوريكو",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BF",
+        "nameAr": "بوركينا فاسو",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BI",
+        "nameAr": "بوروندي",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "PL",
+        "nameAr": "بولندا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BO",
+        "nameAr": "بوليفيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "PF",
+        "nameAr": "بولينيزيا الفرنسية",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "PE",
+        "nameAr": "بيرو",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BY",
+        "nameAr": "بيلاروس",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "TH",
+        "nameAr": "تايلاند",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "TW",
+        "nameAr": "تايوان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "TM",
+        "nameAr": "تركمانستان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "TR",
+        "nameAr": "تركيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "TT",
+        "nameAr": "ترينيداد وتوباغو",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "TD",
+        "nameAr": "تشاد",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "CL",
+        "nameAr": "تشيلي",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "TZ",
+        "nameAr": "تنزانيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "TG",
+        "nameAr": "توغو",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "TV",
+        "nameAr": "توفالو",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "TK",
+        "nameAr": "توكيلاو",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "TN",
+        "nameAr": "تونس",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "TO",
+        "nameAr": "تونغا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "TL",
+        "nameAr": "تيمور الشرقية",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "JM",
+        "nameAr": "جامايكا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "GI",
+        "nameAr": "جبل طارق",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "AX",
+        "nameAr": "جزر آلاند",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BS",
+        "nameAr": "جزر البهاما",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "KM",
+        "nameAr": "جزر القمر",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MQ",
+        "nameAr": "جزر المارتينيك",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MV",
+        "nameAr": "جزر المالديف",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "UM",
+        "nameAr": "جزر الولايات المتحدة النائية",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "PN",
+        "nameAr": "جزر بيتكيرن",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "TC",
+        "nameAr": "جزر توركس وكايكوس",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SB",
+        "nameAr": "جزر سليمان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "FO",
+        "nameAr": "جزر فارو",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "FK",
+        "nameAr": "جزر فوكلاند",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "VI",
+        "nameAr": "جزر فيرجن الأمريكية",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "VG",
+        "nameAr": "جزر فيرجن البريطانية",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "KY",
+        "nameAr": "جزر كايمان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "CK",
+        "nameAr": "جزر كوك",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "CC",
+        "nameAr": "جزر كوكوس (كيلينغ)",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MH",
+        "nameAr": "جزر مارشال",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MP",
+        "nameAr": "جزر ماريانا الشمالية",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "WF",
+        "nameAr": "جزر والس وفوتونا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BV",
+        "nameAr": "جزيرة بوفيه",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "CX",
+        "nameAr": "جزيرة كريسماس",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "IM",
+        "nameAr": "جزيرة مان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "NF",
+        "nameAr": "جزيرة نورفولك",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "HM",
+        "nameAr": "جزيرة هيرد وجزر ماكدونالد",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "CF",
+        "nameAr": "جمهورية أفريقيا الوسطى",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "DO",
+        "nameAr": "جمهورية الدومينيكان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "CG",
+        "nameAr": "جمهورية الكونغو",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "CD",
+        "nameAr": "جمهورية الكونغو الديمقراطية",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "ZA",
+        "nameAr": "جنوب أفريقيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SS",
+        "nameAr": "جنوب السودان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "GE",
+        "nameAr": "جورجيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "GS",
+        "nameAr": "جورجيا الجنوبية وجزر ساندويتش الجنوبية",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "DJ",
+        "nameAr": "جيبوتي",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "JE",
+        "nameAr": "جيرسي",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "DM",
+        "nameAr": "دومينيكا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "RW",
+        "nameAr": "رواندا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "RU",
+        "nameAr": "روسيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "RO",
+        "nameAr": "رومانيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "RE",
+        "nameAr": "روينيون",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "ZM",
+        "nameAr": "زامبيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "ZW",
+        "nameAr": "زيمبابوي",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "CI",
+        "nameAr": "ساحل العاج",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "WS",
+        "nameAr": "ساموا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "AS",
+        "nameAr": "ساموا الأمريكية",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BL",
+        "nameAr": "سان بارتليمي",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "PM",
+        "nameAr": "سان بيير ومكويلون",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MF",
+        "nameAr": "سان مارتن",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SM",
+        "nameAr": "سان مارينو",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "VC",
+        "nameAr": "سانت فنسنت وجزر غرينادين",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "KN",
+        "nameAr": "سانت كيتس ونيفيس",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "LC",
+        "nameAr": "سانت لوسيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SX",
+        "nameAr": "سانت مارتن",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SH",
+        "nameAr": "سانت هيلينا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "ST",
+        "nameAr": "ساو تومي وبرينسيبي",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "LK",
+        "nameAr": "سريلانكا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SJ",
+        "nameAr": "سفالبارد وجان ماين",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SK",
+        "nameAr": "سلوفاكيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SI",
+        "nameAr": "سلوفينيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SG",
+        "nameAr": "سنغافورة",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SY",
+        "nameAr": "سوريا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SR",
+        "nameAr": "سورينام",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "CH",
+        "nameAr": "سويسرا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SL",
+        "nameAr": "سيراليون",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "SC",
+        "nameAr": "سيشل",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "RS",
+        "nameAr": "صربيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "TJ",
+        "nameAr": "طاجيكستان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "OM",
+        "nameAr": "عُمان",
+        "status": "verified_fee_data_present",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "GM",
+        "nameAr": "غامبيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "GH",
+        "nameAr": "غانا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "GD",
+        "nameAr": "غرينادا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "GL",
+        "nameAr": "غرينلاند",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "GT",
+        "nameAr": "غواتيمالا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "GP",
+        "nameAr": "غوادلوب",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "GU",
+        "nameAr": "غوام",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "GF",
+        "nameAr": "غويانا الفرنسية",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "GY",
+        "nameAr": "غيانا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "GG",
+        "nameAr": "غيرنزي",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "GN",
+        "nameAr": "غينيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "GQ",
+        "nameAr": "غينيا الاستوائية",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "GW",
+        "nameAr": "غينيا بيساو",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "VU",
+        "nameAr": "فانواتو",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "FR",
+        "nameAr": "فرنسا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "PS",
+        "nameAr": "فلسطين",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "VE",
+        "nameAr": "فنزويلا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "FI",
+        "nameAr": "فنلندا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "VN",
+        "nameAr": "فيتنام",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "FJ",
+        "nameAr": "فيجي",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "CY",
+        "nameAr": "قبرص",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "QA",
+        "nameAr": "قطر",
+        "status": "verified_fee_data_present",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "KG",
+        "nameAr": "قيرغيزستان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "KZ",
+        "nameAr": "كازاخستان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "NC",
+        "nameAr": "كاليدونيا الجديدة",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "HR",
+        "nameAr": "كرواتيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "KH",
+        "nameAr": "كمبوديا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "CA",
+        "nameAr": "كندا",
+        "status": "verified_fee_data_present",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "CU",
+        "nameAr": "كوبا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "CW",
+        "nameAr": "كوراساو",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "KR",
+        "nameAr": "كوريا الجنوبية",
+        "status": "verified_fee_data_present",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "KP",
+        "nameAr": "كوريا الشمالية",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "CR",
+        "nameAr": "كوستاريكا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "XK",
+        "nameAr": "كوسوفو",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "CO",
+        "nameAr": "كولومبيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "KI",
+        "nameAr": "كيريباتي",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "KE",
+        "nameAr": "كينيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "LV",
+        "nameAr": "لاتفيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "LA",
+        "nameAr": "لاوس",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "LB",
+        "nameAr": "لبنان",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "LU",
+        "nameAr": "لوكسمبورغ",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "LY",
+        "nameAr": "ليبيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "LR",
+        "nameAr": "ليبيريا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "LT",
+        "nameAr": "ليتوانيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "LI",
+        "nameAr": "ليختنشتاين",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "LS",
+        "nameAr": "ليسوتو",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MT",
+        "nameAr": "مالطا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "ML",
+        "nameAr": "مالي",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MY",
+        "nameAr": "ماليزيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "YT",
+        "nameAr": "مايوت",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MG",
+        "nameAr": "مدغشقر",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "EG",
+        "nameAr": "مصر",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MK",
+        "nameAr": "مقدونيا الشمالية",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MW",
+        "nameAr": "ملاوي",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MO",
+        "nameAr": "منطقة ماكاو الإدارية الخاصة",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MN",
+        "nameAr": "منغوليا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MR",
+        "nameAr": "موريتانيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MU",
+        "nameAr": "موريشيوس",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MZ",
+        "nameAr": "موزمبيق",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MD",
+        "nameAr": "مولدوفا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MC",
+        "nameAr": "موناكو",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MS",
+        "nameAr": "مونتسرات",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "MM",
+        "nameAr": "ميانمار",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "FM",
+        "nameAr": "ميكرونيزيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "NA",
+        "nameAr": "ناميبيا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "NR",
+        "nameAr": "ناورو",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "NP",
+        "nameAr": "نيبال",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "NG",
+        "nameAr": "نيجيريا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "NI",
+        "nameAr": "نيكاراغوا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "NZ",
+        "nameAr": "نيوزيلندا",
+        "status": "verified_fee_data_present",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "NU",
+        "nameAr": "نيوي",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "HT",
+        "nameAr": "هايتي",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "HN",
+        "nameAr": "هندوراس",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "HU",
+        "nameAr": "هنغاريا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "NL",
+        "nameAr": "هولندا",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "BQ",
+        "nameAr": "هولندا الكاريبية",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      },
+      {
+        "countryCode": "HK",
+        "nameAr": "هونغ كونغ الصينية (منطقة إدارية خاصة)",
+        "status": "safe_fallback_no_verified_fee_dataset_yet",
+        "defaultWhenFeeUnknown": "show_unknown_not_zero"
+      }
+    ]
+  },
+  "fees": [
+    {
+      "id": "fee_bh_gcc_resident_3m_multi_initial",
+      "country": "BH",
+      "category": "visa",
+      "feeType": "official_mandatory_if_selected_service",
+      "service": "gcc_resident_three_month_multiple_entry_evisa",
+      "currency": "BHD",
+      "components": [
+        {
+          "name": "application",
+          "amount": 5,
+          "refundable": false
+        },
+        {
+          "name": "issuance",
+          "amount": 12
+        }
+      ],
+      "officialTotal": 17,
+      "paymentTiming": "application_and_issuance_process",
+      "sourceIds": [
+        "src_bh_npra_gcc_resident_3m_multi_2026"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_bh_gcc_resident_3m_extension",
+      "country": "BH",
+      "category": "visa_extension",
+      "feeType": "official_conditional",
+      "service": "gcc_resident_three_month_multiple_entry_evisa",
+      "currency": "BHD",
+      "amount": 25,
+      "unit": "per_14_days",
+      "sourceIds": [
+        "src_bh_npra_gcc_resident_3m_multi_2026"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_bh_gcc_resident_1y_multi_initial",
+      "country": "BH",
+      "category": "visa",
+      "feeType": "official_mandatory_if_selected_service",
+      "service": "gcc_resident_one_year_multiple_entry_evisa",
+      "currency": "BHD",
+      "components": [
+        {
+          "name": "application",
+          "amount": 5,
+          "refundable": false
+        },
+        {
+          "name": "issuance",
+          "amount": 40
+        }
+      ],
+      "officialTotal": 45,
+      "sourceIds": [
+        "src_bh_npra_gcc_resident_1y_multi_20260911"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_bh_gcc_resident_1y_extension",
+      "country": "BH",
+      "category": "visa_extension",
+      "feeType": "official_conditional",
+      "currency": "BHD",
+      "amount": 25,
+      "unit": "per_14_days",
+      "sourceIds": [
+        "src_bh_npra_gcc_resident_1y_multi_20260911"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_qa_gcc_resident_voa",
+      "country": "QA",
+      "category": "visa",
+      "feeType": "official_mandatory_if_applicable",
+      "service": "gcc_resident_on_arrival_single_entry",
+      "currency": "QAR",
+      "amount": 100,
+      "paymentMethod": "credit_card",
+      "paymentTiming": "on_arrival",
+      "sourceIds": [
+        "src_qa_moi_gcc_resident_all_ports_2026"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_qa_gcc_resident_extension",
+      "country": "QA",
+      "category": "visa_extension",
+      "feeType": "official_conditional",
+      "currency": "QAR",
+      "amount": 100,
+      "unit": "per_month",
+      "maximumExtensionMonths": 3,
+      "sourceIds": [
+        "src_qa_moi_gcc_resident_all_ports_2026"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_ae_icp_gcc_resident_entry",
+      "country": "AE",
+      "category": "visa",
+      "feeType": "official_mandatory_if_icp_service",
+      "authorityScope": "ICP_federal",
+      "currency": "AED",
+      "components": [
+        {
+          "name": "application",
+          "amount": 100
+        },
+        {
+          "name": "issuance",
+          "amount": 100
+        },
+        {
+          "name": "smart_services",
+          "amount": 100
+        }
+      ],
+      "officialTotal": 300,
+      "sourceIds": [
+        "src_ae_icp_gcc_resident_ports_2026"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_ae_dubai_gcc_resident_entry",
+      "country": "AE",
+      "category": "visa",
+      "feeType": "official_mandatory_if_dubai_gdrfa_service",
+      "authorityScope": "Dubai_GDRFA",
+      "currency": "AED",
+      "components": [
+        {
+          "name": "service",
+          "amount": 52.5
+        },
+        {
+          "name": "application",
+          "amount": 100
+        },
+        {
+          "name": "issuance",
+          "amount": 100
+        }
+      ],
+      "officialTotal": 252.5,
+      "sourceIds": [
+        "src_ae_gdrfa_gcc_resident_fees_20260912"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_ae_transit_48h",
+      "country": "AE",
+      "category": "transit_visa",
+      "feeType": "official_mandatory_if_applicable",
+      "service": "48_hour_transit",
+      "currency": "AED",
+      "components": [
+        {
+          "name": "issuance",
+          "amount": 50
+        },
+        {
+          "name": "smart_services",
+          "amount": 100
+        }
+      ],
+      "officialTotal": 150,
+      "sourceIds": [
+        "src_ae_icp_transit_2026"
+      ],
+      "lastVerified": "2026-09-12",
+      "notesAr": "المجموع مشتق حسابيًا من مكونات الرسوم التي تسردها بطاقة الخدمة الرسمية."
+    },
+    {
+      "id": "fee_ae_transit_96h",
+      "country": "AE",
+      "category": "transit_visa",
+      "feeType": "official_mandatory_if_applicable",
+      "service": "96_hour_transit",
+      "currency": "AED",
+      "components": [
+        {
+          "name": "application",
+          "amount": 50
+        },
+        {
+          "name": "issuance",
+          "amount": 50
+        },
+        {
+          "name": "smart_services",
+          "amount": 100
+        }
+      ],
+      "officialTotal": 200,
+      "sourceIds": [
+        "src_ae_icp_transit_2026"
+      ],
+      "lastVerified": "2026-09-12",
+      "notesAr": "المجموع مشتق حسابيًا من مكونات الرسوم التي تسردها بطاقة الخدمة الرسمية."
+    },
+    {
+      "id": "fee_jo_evisa_3m_single",
+      "country": "JO",
+      "category": "visa",
+      "feeType": "official_mandatory_if_selected_service",
+      "currency": "JOD",
+      "amount": 40,
+      "validity": "3_months",
+      "entries": 1,
+      "sourceIds": [
+        "src_jo_moi_evisa_2025"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_jo_evisa_3m_double",
+      "country": "JO",
+      "category": "visa",
+      "feeType": "official_mandatory_if_selected_service",
+      "currency": "JOD",
+      "amount": 60,
+      "validity": "3_months",
+      "entries": 2,
+      "sourceIds": [
+        "src_jo_moi_evisa_2025"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_jo_evisa_6m_multiple",
+      "country": "JO",
+      "category": "visa",
+      "feeType": "official_mandatory_if_selected_service",
+      "currency": "JOD",
+      "amount": 120,
+      "validity": "6_months",
+      "entries": "multiple",
+      "sourceIds": [
+        "src_jo_moi_evisa_2025"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_jo_evisa_1y_multiple",
+      "country": "JO",
+      "category": "visa",
+      "feeType": "official_mandatory_if_selected_service",
+      "currency": "JOD",
+      "amount": 200,
+      "validity": "1_year",
+      "entries": "multiple",
+      "sourceIds": [
+        "src_jo_moi_evisa_2025"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_jo_evisa_5y_multiple",
+      "country": "JO",
+      "category": "visa",
+      "feeType": "official_mandatory_if_selected_service",
+      "currency": "JOD",
+      "amount": 350,
+      "validity": "5_years",
+      "entries": "multiple",
+      "sourceIds": [
+        "src_jo_moi_evisa_2025"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_om_gcc_citizen_companion_visa",
+      "country": "OM",
+      "category": "visa",
+      "feeType": "official_mandatory_if_applicable",
+      "service": "gcc_citizen_companion_visa",
+      "currency": "OMR",
+      "amount": 5,
+      "sourceIds": [
+        "src_om_gov_gcc_companion_visa_fee_20250805"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_gb_datv",
+      "country": "GB",
+      "category": "transit_visa",
+      "feeType": "official_mandatory_if_applicable",
+      "service": "direct_airside_transit_visa",
+      "currency": "GBP",
+      "amount": 41.5,
+      "effectiveFrom": "2026-04-08",
+      "sourceIds": [
+        "src_uk_visa_fees_20260408"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_gb_visitor_in_transit",
+      "country": "GB",
+      "category": "transit_visa",
+      "feeType": "official_mandatory_if_applicable",
+      "service": "visitor_in_transit_landside",
+      "currency": "GBP",
+      "amount": 74.5,
+      "effectiveFrom": "2026-04-08",
+      "sourceIds": [
+        "src_uk_visa_fees_20260408"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_gb_standard_visitor_6m",
+      "country": "GB",
+      "category": "visa",
+      "feeType": "official_mandatory_if_applicable",
+      "service": "standard_visitor_up_to_6_months",
+      "currency": "GBP",
+      "amount": 135,
+      "effectiveFrom": "2026-04-08",
+      "sourceIds": [
+        "src_uk_visa_fees_20260408"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_sa_tourist_evisa_dynamic",
+      "country": "SA",
+      "category": "visa",
+      "feeType": "official_dynamic_quote",
+      "service": "tourist_evisa",
+      "currency": "SAR",
+      "amount": null,
+      "priceResolution": "official_portal_at_application_payment_step",
+      "vatApplies": true,
+      "decision": "do_not_cache_numeric_fee_without_fresh_quote",
+      "sourceIds": [
+        "src_sa_tourist_evisa_terms_2026"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_kfca_package_permanent_traveler",
+      "countries": [
+        "SA",
+        "BH"
+      ],
+      "category": "border_package",
+      "feeType": "official_optional_discount_package",
+      "currency": "SAR",
+      "amount": 850,
+      "validity": {
+        "months": 1,
+        "maxCrossings": 40,
+        "whicheverFirst": true
+      },
+      "maximumAdvertisedDiscountPercent": 40,
+      "sourceIds": [
+        "src_kfca_traveller_packages_2026"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_kfca_package_frequent_traveler",
+      "countries": [
+        "SA",
+        "BH"
+      ],
+      "category": "border_package",
+      "feeType": "official_optional_discount_package",
+      "currency": "SAR",
+      "amount": 1120,
+      "validity": {
+        "years": 1,
+        "maxCrossings": 40,
+        "whicheverFirst": true
+      },
+      "maximumAdvertisedDiscountPercent": 20,
+      "sourceIds": [
+        "src_kfca_traveller_packages_2026"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_kfca_package_round_trip",
+      "countries": [
+        "SA",
+        "BH"
+      ],
+      "category": "border_package",
+      "feeType": "official_optional_discount_package",
+      "currency": "SAR",
+      "amount": 60,
+      "validity": {
+        "daysFromFirstCrossing": 7,
+        "maxCrossings": 2,
+        "whicheverFirst": true
+      },
+      "maximumAdvertisedDiscountPercent": 15,
+      "sourceIds": [
+        "src_kfca_traveller_packages_2026"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_kfca_vehicle_insurance_dynamic",
+      "countries": [
+        "SA",
+        "BH"
+      ],
+      "category": "vehicle_insurance",
+      "feeType": "official_dynamic_quote",
+      "currency": "SAR_or_BHD_by_product",
+      "amount": null,
+      "priceResolution": "Gesr_app_or_authorised_insurance_channel_at_purchase_time",
+      "sourceIds": [
+        "src_kfca_vehicle_insurance_eservices"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_ca_eta",
+      "country": "CA",
+      "category": "travel_authorization",
+      "feeType": "official_mandatory_if_applicable",
+      "service": "electronic_travel_authorization",
+      "currency": "CAD",
+      "amount": 7,
+      "refundable": false,
+      "sourceIds": [
+        "src_ca_eta_fee_202609"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_ca_visitor_visa",
+      "country": "CA",
+      "category": "visa",
+      "feeType": "official_mandatory_if_applicable",
+      "service": "visitor_visa_single_or_multiple",
+      "currency": "CAD",
+      "amountFrom": 100,
+      "notesAr": "رسوم المعالجة الأساسية للفرد؛ قد تضاف رسوم القياسات الحيوية عند انطباقها.",
+      "sourceIds": [
+        "src_ca_visitor_visa_202609"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_nz_nzeta_app",
+      "country": "NZ",
+      "category": "travel_authorization",
+      "feeType": "official_mandatory_if_applicable",
+      "service": "nzeta_mobile_app",
+      "currency": "NZD",
+      "amount": 17,
+      "sourceIds": [
+        "src_nz_nzeta_fee_202609"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_nz_nzeta_web",
+      "country": "NZ",
+      "category": "travel_authorization",
+      "feeType": "official_mandatory_if_applicable",
+      "service": "nzeta_website",
+      "currency": "NZD",
+      "amount": 23,
+      "sourceIds": [
+        "src_nz_nzeta_fee_202609"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_nz_ivl",
+      "country": "NZ",
+      "category": "visitor_levy",
+      "feeType": "official_conditional",
+      "service": "international_visitor_conservation_and_tourism_levy",
+      "currency": "NZD",
+      "amount": 100,
+      "applicability": "most_travellers_applying_for_NZeTA_pay_IVL",
+      "engineBehavior": {
+        "doNotAddIfTravellerIsExempt": true
+      },
+      "sourceIds": [
+        "src_nz_nzeta_fee_202609"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_au_evisitor_651",
+      "country": "AU",
+      "category": "visa",
+      "feeType": "official_zero_charge_if_applicable",
+      "service": "eVisitor_subclass_651",
+      "currency": "AUD",
+      "amount": 0,
+      "sourceIds": [
+        "src_au_evisitor_202609"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_au_eta_601_app_service",
+      "country": "AU",
+      "category": "travel_authorization",
+      "feeType": "official_app_service_charge_if_applicable",
+      "service": "Electronic_Travel_Authority_601",
+      "currency": "AUD",
+      "amount": 20,
+      "notesAr": "رسوم خدمة التطبيق الرسمية؛ لا تعامل كرسوم تأشيرة إضافية مستقلة.",
+      "sourceIds": [
+        "src_au_eta_202609"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_au_transit_771",
+      "country": "AU",
+      "category": "transit_visa",
+      "feeType": "official_zero_charge_if_applicable",
+      "service": "Transit_subclass_771",
+      "currency": "AUD",
+      "amount": 0,
+      "sourceIds": [
+        "src_au_transit_771_202609"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_kr_keta",
+      "country": "KR",
+      "category": "travel_authorization",
+      "feeType": "official_mandatory_if_applicable",
+      "service": "K_ETA",
+      "currency": "KRW",
+      "amount": 10000,
+      "refundable": false,
+      "additionalOnlinePaymentFee": "charged_separately",
+      "sourceIds": [
+        "src_kr_keta_2026"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "fee_in_evisa_dynamic",
+      "country": "IN",
+      "category": "visa",
+      "feeType": "official_dynamic_quote",
+      "service": "eVisa",
+      "currency": "varies_by_nationality_and_evisa_category",
+      "amount": null,
+      "priceResolution": "official_eVisa_portal_current_country_specific_fee",
+      "decision": "do_not_cache_country_specific_fee_without_current_quote",
+      "sourceIds": [
+        "src_in_evisa_202609"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "feeType": "official_mandatory_if_selected_service",
+      "lastVerified": "2026-12-05",
+      "id": "fee_eg_tourist_single",
+      "country": "EG",
+      "category": "visa",
+      "service": "tourist_single_entry_evisa_or_voa",
+      "currency": "USD",
+      "officialTotal": 30,
+      "noteAr": "تأشيرة سياحية دخول واحد: 30 دولاراً حتى 31 ديسمبر 2026 (من بوابة التأشيرة المصرية)، والدخول المتعدد 65 دولاراً. ابتداءً من 1 يناير 2027 تصبح تأشيرة الدخول لمرة واحدة 33 دولاراً، وتُضاف رسوم خدمة نحو 6 دولارات للشخص في نظام التأشيرة الجديد بالمطارات (بدأ في مطار القاهرة). تأكد من المبلغ وقت السفر.",
+      "sourceIds": [
+        "src_eg_visa2egypt_faq_fees_2026",
+        "src_news_eg_evisa_fee_30_2026",
+        "src_news_timesofegypt_eg_decree_2553_visa_fees",
+        "src_news_egypttelegraph_eg_visa_33_2027",
+        "src_news_masrawy_gulfchannels_eg_visa_33_service6"
+      ]
+    },
+    {
+      "feeType": "official_mandatory_if_selected_service",
+      "lastVerified": "2026-11-29",
+      "id": "fee_kw_tourist_one_month",
+      "country": "KW",
+      "category": "visa",
+      "service": "tourist_evisa_one_month_with_insurance",
+      "currency": "KWD",
+      "officialTotal": 15,
+      "noteAr": "10 دنانير لكل شهر + 5 دنانير تأمين صحي إلزامي.",
+      "sourceIds": [
+        "src_news_kw_visa_fee_2025_reform",
+        "src_kw_visa"
+      ]
+    },
+    {
+      "feeType": "official_mandatory_if_selected_service",
+      "lastVerified": "2026-11-29",
+      "id": "fee_schengen_short_stay",
+      "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IS",
+        "IT",
+        "LV",
+        "LI",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE",
+        "CH"
+      ],
+      "category": "visa",
+      "service": "schengen_short_stay_type_c",
+      "currency": "EUR",
+      "officialTotal": 90,
+      "noteAr": "للبالغين؛ 45 يورو للأطفال 6–11 سنة. رسوم مركز التأشيرات منفصلة.",
+      "sourceIds": [
+        "src_de_aa_schengen_fee_90"
+      ]
+    },
+    {
+      "feeType": "official_mandatory_if_selected_service",
+      "lastVerified": "2026-11-29",
+      "id": "fee_tr_evisa_eg",
+      "country": "TR",
+      "category": "visa",
+      "service": "evisa_single_entry",
+      "nationalities": [
+        "EG"
+      ],
+      "currency": "USD",
+      "officialTotal": 20,
+      "sourceIds": [
+        "src_tr_cairo_emb_evisa_fee_eg"
+      ]
+    },
+    {
+      "feeType": "official_mandatory_if_selected_service",
+      "lastVerified": "2026-11-29",
+      "id": "fee_tr_evisa_range",
+      "country": "TR",
+      "category": "visa",
+      "service": "evisa",
+      "rangeTextAr": "من 15 إلى 80 دولارًا حسب الجنسية، ويظهر المبلغ عند التقديم في evisa.gov.tr",
+      "sourceIds": [
+        "src_tr_mfa_visa_info_foreigners"
+      ]
+    },
+    {
+      "feeType": "official_mandatory_if_selected_service",
+      "lastVerified": "2026-11-29",
+      "id": "fee_sy_iq_one_month",
+      "country": "SY",
+      "category": "visa",
+      "service": "entry_permit_one_month",
+      "nationalities": [
+        "IQ"
+      ],
+      "currency": "USD",
+      "officialTotal": 50,
+      "sourceIds": [
+        "src_sy_mfa_decision_128_fees"
+      ]
+    },
+    {
+      "feeType": "official_mandatory_if_selected_service",
+      "lastVerified": "2026-11-29",
+      "id": "fee_iq_evisa_range",
+      "country": "IQ",
+      "category": "visa",
+      "service": "evisa",
+      "rangeTextAr": "يختلف حسب الجنسية، ويظهر المبلغ عند التقديم في evisa.iq",
+      "sourceIds": [
+        "src_iq_evisa"
+      ]
+    },
+    {
+      "feeType": "official_mandatory_if_selected_service",
+      "lastVerified": "2026-11-30",
+      "id": "fee_eg_tourist_multiple",
+      "country": "EG",
+      "category": "visa",
+      "service": "tourist_multiple_entry_evisa",
+      "currency": "USD",
+      "officialTotal": 65,
+      "noteAr": "تأشيرة سياحية دخول متعدد.",
+      "sourceIds": [
+        "src_eg_visa2egypt_faq_fees_2026"
+      ]
+    },
+    {
+      "id": "fee_qa_hayya_tourist_evisa",
+      "country": "QA",
+      "category": "visa",
+      "feeType": "official_mandatory_if_selected_service",
+      "service": "hayya_a1_tourist_evisa",
+      "currency": "QAR",
+      "officialTotal": 100,
+      "noteAr": "تأشيرة سياحية إلكترونية عبر منصة هيّا.",
+      "sourceIds": [
+        "src_qa_visitqatar_hayya_2026"
+      ],
+      "lastVerified": "2026-11-30"
+    },
+    {
+      "id": "fee_bh_visit_evisa_2w",
+      "country": "BH",
+      "category": "visa",
+      "feeType": "official_mandatory_if_selected_service",
+      "service": "visit_evisa_two_weeks_single",
+      "currency": "BHD",
+      "components": [
+        {
+          "name": "visa",
+          "amount": 9
+        },
+        {
+          "name": "application",
+          "amount": 4,
+          "refundable": false
+        }
+      ],
+      "officialTotal": 13,
+      "noteAr": "تأشيرة زيارة إلكترونية لأسبوعين: 9 دنانير + 4 رسوم طلب.",
+      "sourceIds": [
+        "src_bh_service_visit_evisa_2w"
+      ],
+      "lastVerified": "2026-11-30"
+    },
+    {
+      "id": "fee_sa_tourist_evisa_official",
+      "country": "SA",
+      "category": "visa",
+      "feeType": "official_mandatory_if_selected_service",
+      "service": "tourist_evisa",
+      "currency": "SAR",
+      "components": [
+        {
+          "name": "visa",
+          "amount": 300
+        },
+        {
+          "name": "health_insurance_and_vat",
+          "amount": 235
+        }
+      ],
+      "officialTotal": 535,
+      "noteAr": "التأشيرة السياحية الإلكترونية شاملة التأمين الصحي (الرسم الأساسي 300 ريال). التأشيرة عند الوصول 480 ريالاً.",
+      "sourceIds": [
+        "src_sa_mygov_tourist_visa_535",
+        "src_sa_visitsaudi_tourist_evisa_cost"
+      ],
+      "lastVerified": "2026-11-30"
+    },
+    {
+      "id": "fee_lb_deposited_visit_visa",
+      "country": "LB",
+      "category": "visa",
+      "feeType": "official_mandatory_if_selected_service",
+      "service": "visit_tourist_visa_prior_approval",
+      "currency": "LBP",
+      "officialTotal": 2000000,
+      "noteAr": "رسم سمة الزيارة أو السياحة بالموافقة المسبقة؛ لا يُعاد إن رُفض الطلب.",
+      "nationalities": [
+        "IR",
+        "PS",
+        "SY",
+        "EG",
+        "SD",
+        "LY",
+        "TN",
+        "MA",
+        "DZ",
+        "SO",
+        "DJ",
+        "MR",
+        "KM",
+        "IQ",
+        "YE"
+      ],
+      "sourceIds": [
+        "src_lb_gs_deposited_visa_docs"
+      ],
+      "lastVerified": "2026-11-30"
+    }
+  ],
+  "penalties": [
+    {
+      "id": "penalty_qa_gcc_resident_overstay",
+      "country": "QA",
+      "category": "overstay",
+      "currency": "QAR",
+      "amount": 200,
+      "unit": "per_day",
+      "includeInNormalTripCost": false,
+      "sourceIds": [
+        "src_qa_moi_gcc_resident_all_ports_2026"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "penalty_ae_overstay",
+      "country": "AE",
+      "category": "overstay",
+      "currency": "AED",
+      "amount": 50,
+      "unit": "per_day",
+      "includeInNormalTripCost": false,
+      "sourceIds": [
+        "src_ae_icp_gcc_resident_ports_2026"
+      ],
+      "lastVerified": "2026-09-12"
+    },
+    {
+      "id": "penalty_om_gcc_companion_overstay",
+      "country": "OM",
+      "category": "overstay",
+      "currency": "OMR",
+      "amount": 10,
+      "unit": "per_day",
+      "includeInNormalTripCost": false,
+      "sourceIds": [
+        "src_om_gov_gcc_companion_visa_fee_20250805"
+      ],
+      "lastVerified": "2026-09-12"
+    }
+  ],
+  "estimatedCostModels": [
+    {
+      "id": "estimate_fuel",
+      "category": "fuel",
+      "type": "estimated_operating_cost",
+      "formula": "(route_distance_km / 100) * vehicle_consumption_l_per_100km * live_fuel_price_per_litre",
+      "requiredInputs": [
+        "route_distance_km",
+        "vehicle_consumption_l_per_100km",
+        "fuel_type",
+        "live_fuel_price_by_country"
+      ],
+      "rules": [
+        "split_distance_by_country_when_prices_differ",
+        "do_not_label_as_official_fee"
+      ]
+    },
+    {
+      "id": "estimate_food",
+      "category": "food",
+      "type": "user_budget_estimate",
+      "formula": "daily_food_budget * traveler_count * trip_days",
+      "requiredInputs": [
+        "daily_food_budget",
+        "traveler_count",
+        "trip_days"
+      ]
+    },
+    {
+      "id": "estimate_parking",
+      "category": "parking",
+      "type": "estimated_operating_cost",
+      "formula": "sum(user_selected_or_verified_parking_costs)",
+      "requiredInputs": [
+        "planned_parking"
+      ]
+    },
+    {
+      "id": "estimate_sim_connectivity",
+      "category": "connectivity",
+      "type": "estimated_operating_cost",
+      "formula": "selected_plan_price_or_live_quote",
+      "requiredInputs": [
+        "destination_country",
+        "selected_plan"
+      ]
+    }
+  ],
+  "calculator": {
+    "officialMandatorySubtotal": "sum(applicable fees where feeType starts with official_mandatory)",
+    "officialConditionalSubtotal": "sum(applicable conditional fees user will actually incur)",
+    "optionalOfficialSubtotal": "sum(selected optional official packages)",
+    "estimatedOperatingSubtotal": "sum(enabled estimated cost models)",
+    "penaltiesSubtotal": "0 by default; never included unless user explicitly models a violation",
+    "currencyHandling": {
+      "storeOriginalCurrency": true,
+      "neverOverwriteOfficialAmountWithConvertedAmount": true,
+      "conversionMode": "live_fx_at_display_time",
+      "showFxTimestamp": true
+    },
+    "roundTripLogic": {
+      "evaluateVisaEntryCount": true,
+      "evaluateBorderFeeEachDirection": true,
+      "evaluateInsuranceCoverageDates": true,
+      "avoidDoubleCountingReusableVisaOrInsurance": true
+    }
+  }
+}
