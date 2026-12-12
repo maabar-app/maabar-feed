@@ -1,0 +1,114 @@
+{
+ "datasetVersion": "",
+ "generatedAt": "2026-12-12T07:59:55Z",
+ "files": [
+  {
+   "file": "acceptance_test_cases.json",
+   "sha256": "20230d3553f0df9babef348e44ebba1b9974f304f19132a81643b9a74115fb1c"
+  },
+  {
+   "file": "airports_registry.json",
+   "sha256": "a83da9a20317562a484faca6e94136de229969ed566c4bcd7ee5c2918731e43a"
+  },
+  {
+   "file": "app_data_contract.json",
+   "sha256": "414191ef8b1b7a96fb3db875c61b5fe6539cc5c4532da85fc09d8a3289474883"
+  },
+  {
+   "file": "border_crossings.json",
+   "sha256": "4a702d06617cea1057fa362569b414d0cf64d7721433a1e202f6828b62156fc9"
+  },
+  {
+   "file": "citizen_travel_rules.json",
+   "sha256": "eeccdd5fe0c4fdb39845bf4dc1593d0278c7873bbb33cd94598aa9b8a1eee4ff"
+  },
+  {
+   "file": "countries.json",
+   "sha256": "83439633b8850e4473af5b459f533c738aa1f263a5673b8bdc15eac6bd98c439"
+  },
+  {
+   "file": "coverage_matrix.json",
+   "sha256": "f16e7118f8baee8789363f0c7d5298a330039eb0a07cdc65fc50cf3df9554d29"
+  },
+  {
+   "file": "crossing_live_views.json",
+   "sha256": "a9f57c081a0ec8f948ceb4e520108372f141a907f8e38f611df8e725f11749f5"
+  },
+  {
+   "file": "culture_customs.json",
+   "sha256": "45587eb8b4e25328e1b423a784d14c54fd417b4efa2a3642e08b77b0a9c96314"
+  },
+  {
+   "file": "customs_rules.json",
+   "sha256": "36750cf02bb650588684c91a081a8df056a00ad679d0367fec48353896513313"
+  },
+  {
+   "file": "daily_life.json",
+   "sha256": "95683cb43e910b3f87d4e4396267d698502b03a3b188415735a787a24e3e3487"
+  },
+  {
+   "file": "data_manifest.json",
+   "sha256": "906e1faf344c2dc0e2c3b6f6f051bc86080f620346ac6f8dc06c9340f5948bee"
+  },
+  {
+   "file": "embassies_consulates.json",
+   "sha256": "c5aa06ba4385c7f8faf51cb188ef13421f06ea8c726ac57ebdc7430c91cdb119"
+  },
+  {
+   "file": "emergency_contacts.json",
+   "sha256": "94814617affadcd6b5292bd74ebe6002b6769194d4340e6e821db8c5aa720646"
+  },
+  {
+   "file": "fees_costs.json",
+   "sha256": "b99a611bae763dc0eab0ce9056f65aafa66e9a81152a46cebf2dade089c8e74a"
+  },
+  {
+   "file": "global_visa_matrix.json",
+   "sha256": "998acc17085f6a4693051723a3fabd5a8643c28f6137a3672499cb20c3329125"
+  },
+  {
+   "file": "legal_routes.json",
+   "sha256": "5bc0c999e982ac7b41ef0f85c169e4dbd0926b3db6fe9457920ab387027f3785"
+  },
+  {
+   "file": "live_verification_sources.json",
+   "sha256": "6c2ede4357724447e80c6bea3f6bf196de05e81b40ef3738f19061517d70805b"
+  },
+  {
+   "file": "residency_exit_return_rules.json",
+   "sha256": "d74a824422eaae8be1167d2430e4eb9a7be46d98d020b7a9cadab3eeafe0616d"
+  },
+  {
+   "file": "seaports_registry.json",
+   "sha256": "753f45df833e11c91bbb63fab45bc432d0d9a1cd8ff9f741e2e34280d6b7e3c8"
+  },
+  {
+   "file": "security_advisories.json",
+   "sha256": "9f732604c3cc21c39a822342b56000dd2aa4c2babf07e893eff7d8d3243e7bb6"
+  },
+  {
+   "file": "sources_registry_v2_0.json",
+   "sha256": "767ad912d2f77e44271ecdb599a233e0a333236372e718c03bda05dccc924f07"
+  },
+  {
+   "file": "transit_rules.json",
+   "sha256": "e796b31356907030e72064e9f4140a5e538ae84ea570720045e5f56043c08639"
+  },
+  {
+   "file": "travel_documents.json",
+   "sha256": "52d5bc7b841f5fd66439391c19bbedea9945d0ecd50f0b1ebbc8f809a411910b"
+  },
+  {
+   "file": "update_policy.json",
+   "sha256": "5be2484aeef573c800b31a2730515f529b4241f6f01a4e3aedd3b9c4875135c0"
+  },
+  {
+   "file": "vehicle_rules.json",
+   "sha256": "baa9e029dd433a1305ad65f056e0c73c14d5505c7148e52bd4d588df8c70a9c6"
+  },
+  {
+   "file": "visa_entry_rules.json",
+   "sha256": "c24465712eb4a2c5d2f27cc36c739a50a83a02707076866f5f3a6ad76ae1ef15"
+  }
+ ]
+}

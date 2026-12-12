@@ -1,0 +1,1469 @@
+{
+ "updatedAt": "2026-12-12T07:59:55Z",
+ "crossings": {},
+ "sources": {
+  "src_ae_dubai_customs_prohibited_20260911": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:50:28Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_ae_fact_sheet_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:49:40Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_ae_gdrfa_gcc_resident_fees_20260912": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:49:39Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_ae_icp_afsah_cash": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:49:41Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_ae_icp_gcc_resident_ports_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:49:42Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_ae_icp_outside6": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:49:42Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_ae_icp_transit_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:49:42Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_ae_icp_traveler_guide": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:49:41Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_ae_mofa_baghdad_contact_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:49:42Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_ae_official_emergency_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:49:43Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_ae_ramadan_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:49:43Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_au_eta_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:49:43Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_au_evisitor_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:49:43Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_au_tourism_key_facts_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:49:43Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_au_transit_771_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:49:44Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_au_twov_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:49:44Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_bh_customs_traveler_exemption_law": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:49:44Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_bh_emergency_999_2025": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:49:44Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_ca_cbsa_cash_20260529": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:29Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_ca_cbsa_checklist_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:29Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_ca_entry_requirements_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:30Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_ca_eta_fee_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:31Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_ca_eta_selected_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:32Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_ca_transit_202607": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:35Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_ca_visitor_visa_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:33Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_cn_24h_transit_20260820": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:35Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_cn_mutual_visa_free_202608": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:36Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_cn_unilateral_visa_free_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:36Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_eu_112_20260623": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:35Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_eu_cash_controls_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:36Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_eu_schengen_border_crossing": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:36Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_fia_cpd_system": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:36Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_gb_999_112_20250401": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:36Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_gb_bank_holidays_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:36Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_gb_hmrc_cash_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:36Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_gb_transport_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:36Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_gb_visitbritain_useful_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:36Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_gcc_security_mobility": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:38Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_global_iata_timatic": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:37Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_global_who_travel_health": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:37Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_hk_customs_cbni_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:38Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_hk_hktb_essentials_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:36Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_hk_hktb_transport_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:38Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_hk_police_999_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:38Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_hk_visit_transit_202608": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:38Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_icao_doc9303_catalog": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:37Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_iq_aml_crossborder_declaration": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:51:27Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_iq_cbi_currency_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:38Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_iq_evisa": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:39Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_iq_mission_abudhabi_2024": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:39Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_iq_mission_doha": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:39Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_iq_mission_kuwait_2025": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:39Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_iq_mission_manama_202506": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:39Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_iq_mission_muscat": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:39Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_iq_mission_riyadh": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:39Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_iq_ur_911_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:40Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_jo_currency_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:39Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_jo_mfa_baghdad_contact_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:41Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_jo_mfa_resident_embassies_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:50:43Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_jo_moi": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:51:31Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_jo_moi_evisa_2025": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:51:31Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_jo_moi_restricted_nationalities_2025": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:51:34Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_jo_public_holidays_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:30Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_jo_ramadan_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:30Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_jo_tourism_visitor_guide_culture": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:31Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_jo_travel_facts_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:30Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_jo_working_hours_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:30Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_jp_customs_payment_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:31Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_jp_jnto_etiquette_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:31Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_jp_jnto_ic_cards_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:31Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_jp_jnto_payments_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:31Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_jp_visitor_hotline_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:31Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_kfca_live_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:33Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_kfca_traveller_packages_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:45Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_kfca_vehicle_insurance_eservices": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:33Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_kr_customs_currency_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:33Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_kr_keta_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:33Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_kr_keta_exemption_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:33Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_kr_kto_currency_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:33Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_kr_kto_transport_cards_202608": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:33Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_kw_customs": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:35Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_kw_customs_abdali_20260723": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:35Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_kw_customs_cash_20260102": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:35Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_kw_customs_cpd_auth_20260519": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:35Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_kw_customs_nuwaiseeb_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:37Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_kw_moi_emergency_112_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:38Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_my_customs_cash_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:40Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_my_tourism_travel_guide_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:39Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_my_visa_requirements_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:40Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_nz_customs_arrival_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:40Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_nz_customs_cash_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:42Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_nz_emergency_111_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:40Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_nz_transit_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:42Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_nz_visa_waiver_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:43Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_om_customs_traveler_services": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:43Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_om_gov_emergency_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:44Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_om_gov_gcc_companion_visa_fee_20250805": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:44Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_om_moh_traveler_medicines": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:44Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_om_ramadan_etiquette_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:44Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_om_rop_evisa_faq_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:45Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_om_rop_exit_penalty": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:45Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_qa_doha_metro_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:45Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_qa_getting_around_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:45Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_qa_mofa_citizen_operations_20260228": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:46Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_qa_moi_gcc_resident_all_ports_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:47Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_qa_moi_ncc_emergency_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:46Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_qa_moi_return_over6": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:47Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_qa_ramadan_etiquette_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:46Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_qa_travel_tips_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:46Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_qa_visitqatar_transit_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:46Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_sa_absher_exit_reentry": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:48Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sa_absher_resident_visa_requests": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:48Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sa_absher_vehicle_authorization": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:51Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sa_kfca": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:49Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sa_mofa_iraq_mission_2025": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:55Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_sa_public_decorum_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:50Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sa_sfda_controlled_meds_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:57Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_sa_tourist_evisa": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:53Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sa_tourist_evisa_portal_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:53Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sa_tourist_evisa_terms_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:51:54Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sa_zatca_gcc_vehicle_90d_20260821": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:53:35Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sa_zatca_jadidat_arar_hajj_20260426": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:53:35Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sa_zatca_land_ports_transit_list": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:53:36Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sa_zatca_prohibited_goods_20260408": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:53:37Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sa_zatca_report_2025_land_ports": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:53:59Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sa_zatca_temp_foreign_vehicle": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:54:17Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sa_zatca_tobacco_20260831": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:54:20Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sa_zatca_travel_guidance": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:55:09Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sa_zatca_traveler_customs": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:55:16Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sa_zatca_traveler_disclosure_20260831": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:55:15Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sg_cbni_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:53:36Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_sg_entry_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:53:36Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_sg_police_emergency_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:53:36Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_sg_scdf_emergency_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:53:36Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_sg_stb_traveller_essentials_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:53:36Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sg_vftf_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:53:36Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_sg_visa_requirements_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:53:37Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_th_visa_current_20260331": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:53:39Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_th_visa_revision_20260915": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:53:39Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_tw_customs_currency_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:53:51Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_tw_evisa_20260818": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:53:54Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_tw_evisa_passport_20260818": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:53:55Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_tw_police_110_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:53:58Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_tw_tourism_useful_tips_202608": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:01Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_tw_visa_exempt_20260717": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:00Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_uk_transit_carrier_20260803": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:01Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_uk_transit_public_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:01Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_uk_visa_fees_20260408": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:02Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_us_911_202609": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:02Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_kw_residency_rules_entry_2019_current": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:05Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_gcc_citizen_mobility_id": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:06Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_iq_mofa_general_visa_rules": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:05Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_it_aci_cpd_iraq_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:07Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_kw_customs_temp_vehicle_rules": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:11Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_om_rop_land_border_posts_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:09Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_ae_dubai_customs_hatta_2026": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:55:00Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_tr_trade_habur_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:17Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_ae_ad_customs_land_centres_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:20Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_ae_sharjah_khatmat_malaha_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:19Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_om_customs_khatmat_malaha_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:22Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_om_customs_hafeet_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:23Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_qa_moi_abu_samra_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:22Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_sa_zatca_rub_al_khali_2021": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:56:02Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_ae_adcustoms_ghuwaifat_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:24Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_sa_zatca_batha_2026": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:56:04Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_eu_immigration_portal_long_stay_2025": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:26Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_ae_gdrfa_golden_180_exemption_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:29Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_krg_iran_official_crossings": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:30Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_erbil_haji_omran_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:54:31Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_sa_zatca_ports_2026": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:56:12Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_sa_zatca_procurement_ports_2026": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:56:11Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_abm_aqaba_nuweiba_passenger_vehicle_20260922": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:55:01Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_eg_sa_safaga_neom_ferry_20260519": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:55:10Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_jo_jaber_passengers_20260915": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:55:12Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_sy_lb_jdeidet_yabous_20260802": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:55:13Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_eg_civil_aviation_airports_20260922": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:55:14Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_tr_dhmi_airports_20260922": {
+   "ok": false,
+   "httpStatus": 0,
+   "checkedAt": "2026-12-12T07:56:05Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_om_caa_airports_20260922": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:55:17Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_bh_mtt_airport_20260922": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:55:16Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_om_mtcit_ports_20260922": {
+   "ok": false,
+   "httpStatus": 500,
+   "checkedAt": "2026-12-12T07:55:20Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_bh_mtt_ports_20260922": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:55:20Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_kw_kpa_ports_20260922": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:55:22Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_unlocode_2025_1_20260922": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:55:27Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_passport_index_matrix": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:55:39Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_news_shafaq_sy_iq_restriction_20250629": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:55:54Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_tr_trade_land_gates_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:10Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_tr_trade_land_gate_vehicle_stats_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:07Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_tr_trade_minister_iran_gates_20260302": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:04Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_iru_iran_border_flash_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:05Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_uk_fcdo_iran": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:06Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_uk_fcdo_iraq": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:05Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_news_kw_gcc_resident_voa_20250811": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:06Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_news_kuwaittimes_gcc_voa_iq_question": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:06Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_eu_temporary_internal_border_controls": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:06Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_sy_ports_iq_entry_20260610": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:07Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_sy_ports_iq_categories_lalish_20260610": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:09Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_verify_sy_entry_rules_2026": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:07Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_sy_ports_semalka_20260712": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:07Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_sy_ports_us_prior_approval_lift_20261113": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:08Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_sy_mfa_decision_128_fees": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:08Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_news_gulfnews_kw_evisa_excluded": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:08Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_tr_mfa_visa_info_foreigners": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:09Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_uk_visa_national_list": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:09Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_uk_eta_nationalities": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:09Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_ae_mofa_visa_exemptions": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:13Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_ae_mofa_voa_six_countries_20260625": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:12Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_om_mfa_visa_exemption_14d": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:15Z",
+   "baselined": true,
+   "changed": false
+  },
+  "src_qa_visitqatar_visas": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:10Z",
+   "baselined": true,
+   "changed": true
+  },
+  "src_lb_gs_visa_countries": {
+   "ok": true,
+   "httpStatus": 200,
+   "checkedAt": "2026-12-12T07:56:12Z",
+   "baselined": true,
+   "changed": true
+  }
+ }
+}

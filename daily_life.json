@@ -1,0 +1,2384 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2.0.0",
+  "datasetId": "mabar_daily_life",
+  "generatedAt": "2026-09-12",
+  "sourceRegistryRequired": "2.0.0",
+  "app": {
+    "nameAr": "مَعبَر",
+    "taglineAr": "اعرف قبل أن تعبر"
+  },
+  "purposeAr": "تجميع المعلومات اليومية العملية التي يحتاجها المسافر بعد الوصول مع تمييز المعلومات الثابتة نسبيًا عن البيانات التي يجب تحديثها حيًا.",
+  "safetyPolicy": {
+    "unknownIsNotFalseAndNotZero": true,
+    "neverAssumeTapWaterSafetyWithoutVerifiedSource": true,
+    "neverAssumePlugOrVoltageFromRegion": true,
+    "neverAssumeCardAcceptanceFromCurrencyModernity": true,
+    "simAndFuelPricesRequireFreshLookup": true,
+    "businessHoursRequireFreshLookupWhenDecisionCritical": true,
+    "medicalEmergencyUsesEmergencyContactsDataset": true
+  },
+  "dynamicFields": [
+    {
+      "id": "daily_live_fuel_prices",
+      "nameAr": "أسعار الوقود",
+      "refreshPolicy": "live_or_daily",
+      "doNotCacheAsPermanent": true,
+      "reasonAr": "قد تتغير دوريًا وتؤثر مباشرة في تكلفة الرحلة."
+    },
+    {
+      "id": "daily_sim_packages",
+      "nameAr": "باقات شرائح الاتصال والإنترنت",
+      "refreshPolicy": "live_before_purchase",
+      "doNotCacheAsPermanent": true
+    },
+    {
+      "id": "daily_shop_restaurant_hours",
+      "nameAr": "ساعات المتاجر والمطاعم والمعالم",
+      "refreshPolicy": "live_same_day",
+      "doNotCacheAsPermanent": true,
+      "reasonAr": "تتغير في العطل ورمضان والمواسم والأحداث."
+    },
+    {
+      "id": "daily_transport_fares_schedules",
+      "nameAr": "أسعار وجداول النقل",
+      "refreshPolicy": "live_or_same_day",
+      "doNotCacheAsPermanent": true
+    },
+    {
+      "id": "daily_public_holidays",
+      "nameAr": "العطل الرسمية المتغيرة",
+      "refreshPolicy": "annual_and_before_trip",
+      "doNotCacheHijriDateAcrossYears": true
+    }
+  ],
+  "countryProfiles": [
+    {
+      "country": "SA",
+      "currency": {
+        "code": "SAR",
+        "nameAr": "الريال السعودي",
+        "peg": {
+          "currency": "USD",
+          "rate": 3.75
+        }
+      },
+      "payments": {
+        "cash": true,
+        "cardsWidelyAccepted": true,
+        "cardBrands": [
+          "Visa",
+          "Mastercard",
+          "American Express"
+        ],
+        "digitalWalletsWidelyAccepted": true,
+        "applePayCommon": true,
+        "atmAvailability": "widespread"
+      },
+      "transport": {
+        "modes": [
+          "metro",
+          "train",
+          "taxi",
+          "ride_hailing",
+          "car_rental",
+          "domestic_flight",
+          "public_bus"
+        ],
+        "notesAr": "القطارات تربط مناطق رئيسية ومترو الرياض متاح داخل العاصمة؛ الجداول والأسعار تُجلب حيًا."
+      },
+      "telecom": {
+        "status": "official_travel_guide_available",
+        "pricing": "live_lookup_required"
+      },
+      "healthcare": {
+        "status": "official_travel_guide_available",
+        "emergencyNumberReference": "emergency_contacts.json"
+      },
+      "electricity": {
+        "status": "not_hardcoded_without_current_official_traveler_source"
+      },
+      "drinkingWater": {
+        "status": "not_hardcoded_without_current_official_traveler_source"
+      },
+      "sourceIds": [
+        "src_sa_currency_payments_20260825",
+        "src_sa_daily_travel_guide_20260223",
+        "src_sa_getting_around_20260409"
+      ]
+    },
+    {
+      "country": "BH",
+      "currency": {
+        "code": "BHD",
+        "nameAr": "الدينار البحريني",
+        "subunit": "1000 fils",
+        "usdApproxOfficialTourism": 2.659
+      },
+      "payments": {
+        "majorCardsWidelyAccepted": true,
+        "acceptedBrands": [
+          "Visa",
+          "Mastercard",
+          "American Express"
+        ],
+        "cashRecommendedForSmallMarkets": true,
+        "sarAcceptedByManyBusinesses": true
+      },
+      "time": {
+        "utcOffset": "+03:00"
+      },
+      "electricity": {
+        "voltageV": 230,
+        "frequencyHz": 50,
+        "plugStyle": "square_three_pin_type_G_like_UK"
+      },
+      "internet": {
+        "wifiWidelyAvailable": true,
+        "freeWifiCommonAt": [
+          "airport",
+          "malls",
+          "cafes",
+          "restaurants"
+        ]
+      },
+      "telecom": {
+        "operatorsMentioned": [
+          "Batelco",
+          "stc",
+          "Zain"
+        ],
+        "touristSimAvailable": true,
+        "touristESimAvailable": true,
+        "passportRequiredForRegistration": true,
+        "purchasePoints": [
+          "airport",
+          "operator_branches",
+          "authorised_dealers"
+        ]
+      },
+      "transport": {
+        "modes": [
+          "taxi",
+          "public_bus",
+          "car_rental"
+        ],
+        "busCashFareBHD": 0.275,
+        "goCardInitialCostBHD": 0.5,
+        "goCardMaxTopupBHD": 50,
+        "passes": [
+          {
+            "days": 7,
+            "priceBHD": 3
+          },
+          {
+            "days": 28,
+            "priceBHD": 12
+          }
+        ],
+        "taxiMetered": true
+      },
+      "driving": {
+        "gccLicenceCanDriveWithoutIDP": true,
+        "otherVisitors": "home_licence_plus_IDP_according_to_official_tourism_guidance",
+        "rentalMinimumAge": 21
+      },
+      "sourceIds": [
+        "src_bh_tourism_faq_culture_2026",
+        "src_bh_currency_payments_202609",
+        "src_bh_get_around_202609"
+      ]
+    },
+    {
+      "country": "QA",
+      "currency": {
+        "code": "QAR",
+        "nameAr": "الريال القطري",
+        "peg": {
+          "currency": "USD",
+          "rate": 3.64
+        }
+      },
+      "payments": {
+        "atmAvailability": "widely_available_in_malls_hotels_and_doha"
+      },
+      "time": {
+        "utcOffset": "+03:00"
+      },
+      "electricity": {
+        "voltageV": 240,
+        "frequencyHz": 50,
+        "plugStyle": "UK_style_type_G"
+      },
+      "drinkingWater": {
+        "tapWater": "drinkable_access_widely_available",
+        "officialTourismNote": "bottled_water_is_widely_consumed"
+      },
+      "internet": {
+        "freeWifiCommonAt": [
+          "Hamad International Airport",
+          "malls",
+          "restaurants",
+          "parks"
+        ],
+        "5gAvailable": true
+      },
+      "transport": {
+        "modes": [
+          "Doha Metro",
+          "Karwa bus",
+          "Metrolink",
+          "Lusail Tram",
+          "Msheireb Tram",
+          "Education City Tram",
+          "Karwa taxi",
+          "car_rental"
+        ],
+        "metroDailyMaxStandardQAR": 6,
+        "metrolinkFree": true,
+        "msheirebTramFree": true,
+        "educationCityTramFree": true
+      },
+      "driving": {
+        "side": "right"
+      },
+      "businessHours": {
+        "fridayNoteAr": "قد تغلق أنشطة تجارية أثناء صلاة الجمعة، وتفتح مراكز تسوق عديدة بعد الظهر؛ تحقق حيًا من المنشأة."
+      },
+      "sourceIds": [
+        "src_qa_travel_tips_2026",
+        "src_qa_getting_around_2026",
+        "src_qa_doha_metro_2026"
+      ]
+    },
+    {
+      "country": "AE",
+      "currency": {
+        "code": "AED",
+        "nameAr": "الدرهم الإماراتي",
+        "subunit": "100 fils",
+        "peg": {
+          "currency": "USD",
+          "rate": 3.6725
+        }
+      },
+      "time": {
+        "utcOffset": "+04:00"
+      },
+      "transport": {
+        "modes": [
+          "public_bus",
+          "taxi",
+          "Dubai Metro",
+          "Dubai Tram",
+          "car_sharing"
+        ],
+        "emirateSpecificPaymentCards": {
+          "Abu Dhabi": "Hafilat",
+          "Dubai": "Nol",
+          "Sharjah": "Sayer"
+        },
+        "faresAndSchedules": "live_lookup_by_emirate_required"
+      },
+      "payments": {
+        "status": "country_profile_currency_verified_payment_acceptance_not_hardcoded_here"
+      },
+      "electricity": {
+        "status": "not_hardcoded_without_current_official_traveler_source"
+      },
+      "drinkingWater": {
+        "status": "not_hardcoded_without_current_official_traveler_source"
+      },
+      "sourceIds": [
+        "src_ae_fact_sheet_2026",
+        "src_ae_public_transport_20260105"
+      ]
+    },
+    {
+      "country": "KW",
+      "currency": {
+        "code": "KWD",
+        "nameAr": "الدينار الكويتي",
+        "subunit": "1000 fils",
+        "banknoteDenominationsKWD": [
+          0.25,
+          0.5,
+          1,
+          5,
+          10,
+          20
+        ]
+      },
+      "transport": {
+        "modes": [
+          "public_bus",
+          "taxi"
+        ],
+        "publicBusNetwork": "covers_all_areas_and_suburbs_according_to_government_portal",
+        "taxiAvailability": "multiple_offices_and_on_demand_services"
+      },
+      "payments": {
+        "status": "not_hardcoded_without_current_official_payment_source"
+      },
+      "electricity": {
+        "status": "not_hardcoded_without_current_official_traveler_source"
+      },
+      "drinkingWater": {
+        "status": "not_hardcoded_without_current_official_traveler_source"
+      },
+      "sourceIds": [
+        "src_kw_currency_202607",
+        "src_kw_transport_202607",
+        "src_kw_taxi_202607"
+      ]
+    },
+    {
+      "country": "OM",
+      "currency": {
+        "code": "OMR",
+        "nameAr": "الريال العماني",
+        "officialReferenceApproxUsdPerOMR": 2.58
+      },
+      "electricity": {
+        "voltageRangeV": "220-240",
+        "frequencyHz": "not_hardcoded_from_basic_facts_source"
+      },
+      "workingHours": {
+        "governmentGeneral": "Saturday-Wednesday 07:30-14:30 in referenced government information",
+        "ramadanGeneral": "09:00-14:00 in referenced government information",
+        "status": "general_reference_not_live_office_hours"
+      },
+      "publicHolidays": {
+        "dateHandling": "religious_dates_vary_by_hijri_calendar_and_must_be_refreshed_annually"
+      },
+      "payments": {
+        "status": "not_hardcoded_without_current_official_payment_source"
+      },
+      "transport": {
+        "status": "not_hardcoded_without_current_official_national_transport_source"
+      },
+      "sourceIds": [
+        "src_om_basic_facts_2026"
+      ]
+    },
+    {
+      "country": "JO",
+      "currency": {
+        "code": "JOD",
+        "nameAr": "الدينار الأردني",
+        "subunits": [
+          "100 qirsh",
+          "1000 fils"
+        ],
+        "officialReferenceUsdPerJOD": 1.42
+      },
+      "payments": {
+        "cardsAcceptedAt": [
+          "hotels",
+          "restaurants",
+          "large_shops"
+        ],
+        "brandsMentioned": [
+          "American Express",
+          "Visa",
+          "Diners Club",
+          "Mastercard"
+        ],
+        "cashImportantAt": [
+          "small_shops",
+          "traditional_markets"
+        ],
+        "exchangeAdvice": "use_banks_exchange_shops_or_hotels_not_street_exchangers"
+      },
+      "internet": {
+        "availability": "widely_available_at_hotels_and_internet_access_points_according_to_tourism_board"
+      },
+      "workingHours": {
+        "governmentOfficial": "Sunday-Thursday 08:30-15:30",
+        "weekend": [
+          "Friday",
+          "Saturday"
+        ]
+      },
+      "publicHolidays": {
+        "source": "official_mfa_list",
+        "dynamicHijriDates": true,
+        "fixedExamples": [
+          {
+            "nameAr": "رأس السنة الميلادية",
+            "date": "01-01"
+          },
+          {
+            "nameAr": "عيد الاستقلال",
+            "date": "05-25"
+          },
+          {
+            "nameAr": "عيد العمال",
+            "date": "05-01"
+          },
+          {
+            "nameAr": "عيد الميلاد المجيد",
+            "date": "12-25"
+          }
+        ]
+      },
+      "electricity": {
+        "status": "source_heading_available_but_numeric_value_not_reliably_extracted_do_not_hardcode"
+      },
+      "drinkingWater": {
+        "status": "not_hardcoded_without_current_official_traveler_source"
+      },
+      "sourceIds": [
+        "src_jo_currency_2026",
+        "src_jo_working_hours_2026",
+        "src_jo_public_holidays_2026",
+        "src_jo_travel_facts_2026"
+      ]
+    },
+    {
+      "country": "IQ",
+      "currency": {
+        "code": "IQD",
+        "nameAr": "الدينار العراقي",
+        "circulatingBanknoteDenominationsIQD": [
+          250,
+          500,
+          1000,
+          5000,
+          10000,
+          25000,
+          50000
+        ]
+      },
+      "payments": {
+        "status": "cash_and_electronic_payment_acceptance_not_generalized_without_current_official_traveler_source"
+      },
+      "transport": {
+        "status": "not_hardcoded_without_current_official_national_traveler_source"
+      },
+      "electricity": {
+        "status": "not_hardcoded_without_current_official_traveler_source"
+      },
+      "drinkingWater": {
+        "status": "not_hardcoded_without_current_official_traveler_source"
+      },
+      "telecom": {
+        "status": "not_hardcoded_without_current_official_traveler_source"
+      },
+      "sourceIds": [
+        "src_iq_cbi_currency_2026"
+      ]
+    },
+    {
+      "country": "GB",
+      "currency": {
+        "code": "GBP",
+        "nameAr": "الجنيه الإسترليني",
+        "subunit": "100 pence",
+        "banknotesGBP": [
+          5,
+          10,
+          20,
+          50
+        ]
+      },
+      "payments": {
+        "cardsWidelyAccepted": true,
+        "contactlessWidelyAccepted": true,
+        "digitalWalletsCommon": true,
+        "visaMastercardMostCommon": true,
+        "cashStillUsefulAsBackup": true
+      },
+      "electricity": {
+        "voltageRangeV": "220-240",
+        "frequencyHz": 50,
+        "plugType": "G",
+        "pins": "three_rectangular"
+      },
+      "drinkingWater": {
+        "tapWater": "generally_clean_and_safe_to_drink",
+        "publicToiletException": "do_not_drink_unless_marked_drinking_water_if_source_unclear"
+      },
+      "internet": {
+        "publicWifiCommonAt": [
+          "hotels",
+          "cafes",
+          "libraries",
+          "pubs",
+          "museums",
+          "some_long_distance_trains"
+        ],
+        "mobileNetworks": "4G_and_5G_available"
+      },
+      "healthcare": {
+        "minorIllness": "pharmacists_can_advise_and_dispense_where_appropriate",
+        "nonEmergencyMedical": "111"
+      },
+      "transport": {
+        "contactlessInLondon": true,
+        "supports": [
+          "contactless bank cards",
+          "Apple Pay",
+          "Google Pay"
+        ],
+        "railAndUrbanTransport": "extensive",
+        "pricing": "live_lookup_required"
+      },
+      "publicHolidays": {
+        "subnationalCalendars": [
+          "England and Wales",
+          "Scotland",
+          "Northern Ireland"
+        ],
+        "mustUseCurrentGovUkCalendar": true
+      },
+      "sourceIds": [
+        "src_gb_visitbritain_useful_2026",
+        "src_gb_transport_2026",
+        "src_gb_bank_holidays_2026"
+      ]
+    },
+    {
+      "country": "AU",
+      "currency": {
+        "code": "AUD",
+        "nameAr": "الدولار الأسترالي"
+      },
+      "payments": {
+        "creditCardsWidelyAccepted": true,
+        "eftposWidelyAvailable": true,
+        "atmAvailability": "widespread_except_some_remote_areas"
+      },
+      "electricity": {
+        "voltageRangeV": "220-240",
+        "frequencyHz": 50,
+        "plugType": "Type I",
+        "shape": "two_flat_pins_in_inverted_V_with_optional_earth_pin"
+      },
+      "internet": {
+        "mobileData": "widely_available_but_remote_outback_gaps_possible",
+        "freeWifiCommonAt": [
+          "hotels",
+          "cafes",
+          "restaurants"
+        ]
+      },
+      "transport": {
+        "modes": [
+          "domestic_flight",
+          "car",
+          "public_transport",
+          "taxi",
+          "rideshare",
+          "train",
+          "coach",
+          "ferry"
+        ],
+        "pricing": "live_lookup_required"
+      },
+      "sourceIds": [
+        "src_au_tourism_key_facts_2026"
+      ]
+    },
+    {
+      "country": "NZ",
+      "currency": {
+        "code": "NZD",
+        "nameAr": "الدولار النيوزيلندي"
+      },
+      "payments": {
+        "majorCreditCardsAccepted": true,
+        "visaMastercardMostCommon": true,
+        "applePayAvailableAtManyMainCentreRetailers": true,
+        "travellersChequesAccepted": false
+      },
+      "currencyExchange": [
+        "banks",
+        "some_hotels",
+        "bureau_de_change_at_airports_and_city_centres"
+      ],
+      "sourceIds": [
+        "src_nz_tourism_currency_2026"
+      ]
+    },
+    {
+      "country": "JP",
+      "currency": {
+        "code": "JPY",
+        "nameAr": "الين الياباني"
+      },
+      "payments": {
+        "creditCardsCommonAtMajorHotelsDepartmentStoresLargeShoppingCentresUrbanRestaurants": true,
+        "cashBackupRecommended": true,
+        "widelyAcceptedCards": [
+          "Visa",
+          "JCB",
+          "Mastercard"
+        ]
+      },
+      "transport": {
+        "icCards": [
+          "Suica",
+          "PASMO",
+          "regional_interoperable_IC_cards"
+        ],
+        "icCardUses": [
+          "rail",
+          "bus",
+          "some_ferries",
+          "vending_machines",
+          "convenience_stores",
+          "some_taxis"
+        ],
+        "usualDepositJPY": 500,
+        "visitorCardsWithoutDepositExist": true
+      },
+      "sourceIds": [
+        "src_jp_jnto_payments_2026",
+        "src_jp_jnto_ic_cards_2026"
+      ]
+    },
+    {
+      "country": "SG",
+      "currency": {
+        "code": "SGD",
+        "nameAr": "الدولار السنغافوري"
+      },
+      "payments": {
+        "creditCardsWidelyAcceptedAt": [
+          "restaurants",
+          "bars",
+          "shops",
+          "hotels",
+          "taxis"
+        ]
+      },
+      "sourceIds": [
+        "src_sg_stb_traveller_essentials_2026"
+      ]
+    },
+    {
+      "country": "HK",
+      "currency": {
+        "code": "HKD",
+        "nameAr": "دولار هونغ كونغ",
+        "usdReferenceApprox": 7.8
+      },
+      "payments": {
+        "internationalCardsCommon": [
+          "American Express",
+          "Visa",
+          "Mastercard"
+        ],
+        "contactlessAndMobilePaymentsCommon": [
+          "Octopus",
+          "Apple Pay",
+          "Google Pay",
+          "Alipay",
+          "WeChat Pay"
+        ],
+        "atmInternationalCards": "widely_supported"
+      },
+      "transport": {
+        "modes": [
+          "MTR",
+          "light_rail",
+          "bus",
+          "minibus",
+          "tram",
+          "ferry",
+          "taxi"
+        ],
+        "octopusWidelyUsed": true,
+        "cashExactChangeMayBeRequiredOnSomeBuses": true
+      },
+      "dining": {
+        "typicalServiceChargePercent": 10,
+        "notUniversal": true
+      },
+      "sourceIds": [
+        "src_hk_hktb_essentials_2026",
+        "src_hk_hktb_transport_2026"
+      ]
+    },
+    {
+      "country": "TW",
+      "currency": {
+        "code": "TWD",
+        "nameAr": "الدولار التايواني الجديد"
+      },
+      "electricity": {
+        "voltageV": 110,
+        "frequencyHz": 60,
+        "socketNotes": [
+          "two-hole",
+          "three-hole"
+        ],
+        "some220VOutletsForAirConditioners": true
+      },
+      "telecom": {
+        "3GClosedDate": "2024-06-30",
+        "voiceRequirement": "VoLTE_capable_device_recommended_for_calls_including_emergency_numbers"
+      },
+      "dining": {
+        "serviceChargePercent": 10,
+        "commonAt": [
+          "hotels",
+          "restaurants"
+        ]
+      },
+      "publicHolidays": {
+        "useOfficialCurrentYearCalendar": true
+      },
+      "sourceIds": [
+        "src_tw_tourism_useful_tips_202608"
+      ]
+    },
+    {
+      "country": "KR",
+      "currency": {
+        "code": "KRW",
+        "nameAr": "الوون الكوري",
+        "banknotes": [
+          1000,
+          5000,
+          10000,
+          50000
+        ]
+      },
+      "transport": {
+        "cards": [
+          "Tmoney",
+          "EZL",
+          "WOWPASS",
+          "Climate Card"
+        ],
+        "tmoneyAndEzlUsableOn": "most_public_transport_and_affiliated_stores",
+        "tmoneyTypicalCardPriceKRW": "3000-5000",
+        "climateCardShortTermPassesKRW": {
+          "1_day": 5000,
+          "2_days": 8000,
+          "3_days": 10000,
+          "5_days": 15000,
+          "7_days": 20000
+        }
+      },
+      "sourceIds": [
+        "src_kr_kto_currency_2026",
+        "src_kr_kto_transport_cards_202608"
+      ]
+    },
+    {
+      "country": "MY",
+      "currency": {
+        "code": "MYR",
+        "nameAr": "الرينغيت الماليزي",
+        "banknotes": [
+          1,
+          5,
+          10,
+          20,
+          50,
+          100
+        ]
+      },
+      "payments": {
+        "internationalCardsWidelyAcceptedAt": [
+          "hotels",
+          "shopping_complexes",
+          "restaurants",
+          "shops"
+        ],
+        "cardBrands": [
+          "Visa",
+          "Mastercard",
+          "American Express",
+          "Diners Club"
+        ],
+        "digitalPaymentsCommon": [
+          "Touch n Go",
+          "GrabPay",
+          "Boost"
+        ]
+      },
+      "sourceIds": [
+        "src_my_tourism_travel_guide_2026"
+      ]
+    },
+    {
+      "country": "TH",
+      "currency": {
+        "code": "THB",
+        "nameAr": "البات التايلاندي"
+      },
+      "exchange": {
+        "officialTourismCurrencyPageAvailable": true,
+        "rates": "live_lookup_required"
+      },
+      "sourceIds": [
+        "src_th_tat_currency_2026"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "daily_global_unknown_not_assumed",
+      "scope": "GLOBAL",
+      "ruleType": "fallback",
+      "priority": 1000,
+      "decision": {
+        "status": "unknown_until_verified",
+        "messageAr": "إذا لم توجد معلومة يومية موثقة لدولة ما، لا يستنتج مَعبَر قيمة أو قاعدة من دولة مجاورة أو من المنطقة."
+      }
+    },
+    {
+      "id": "daily_live_hours_override_static",
+      "scope": "GLOBAL",
+      "ruleType": "freshness",
+      "priority": 1100,
+      "appliesTo": [
+        "shops",
+        "restaurants",
+        "attractions",
+        "pharmacies",
+        "transport"
+      ],
+      "decision": {
+        "status": "live_data_preferred",
+        "messageAr": "الساعات الحية للمنشأة أو المشغل تتقدم على أي وصف عام محفوظ في الملف."
+      }
+    },
+    {
+      "id": "daily_currency_conversion_live",
+      "scope": "GLOBAL",
+      "ruleType": "currency_conversion",
+      "priority": 1050,
+      "decision": {
+        "status": "live_fx_required_for_conversion",
+        "messageAr": "تُحفظ العملة الرسمية كما هي؛ أما التحويل إلى عملة المستخدم فيستخدم سعر صرف حيًا مع وقت التحديث."
+      }
+    },
+    {
+      "id": "daily_pharmacy_not_emergency_replacement",
+      "scope": "GLOBAL",
+      "ruleType": "health",
+      "priority": 1050,
+      "decision": {
+        "status": "minor_conditions_only",
+        "messageAr": "الصيدلية مناسبة للمشكلات البسيطة والنصيحة الدوائية، ولا تستبدل رقم الطوارئ عند خطر على الحياة."
+      }
+    },
+    {
+      "id": "daily_sim_price_dynamic",
+      "scope": "GLOBAL",
+      "ruleType": "telecom",
+      "priority": 1050,
+      "decision": {
+        "status": "live_operator_price_required",
+        "messageAr": "لا يعرض التطبيق سعر باقة شريحة محفوظًا على أنه حالي؛ يجلب السعر من المشغل أو يعرضه كتقدير مؤرخ."
+      }
+    }
+  ],
+  "countryCoverage": [
+    {
+      "countryCode": "IS",
+      "nameAr": "آيسلندا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "AZ",
+      "nameAr": "أذربيجان",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "AM",
+      "nameAr": "أرمينيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "AW",
+      "nameAr": "أروبا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "AU",
+      "nameAr": "أستراليا",
+      "status": "verified_daily_life_profile_present",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "AF",
+      "nameAr": "أفغانستان",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "AL",
+      "nameAr": "ألبانيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "DE",
+      "nameAr": "ألمانيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "AQ",
+      "nameAr": "أنتاركتيكا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "AG",
+      "nameAr": "أنتيغوا وبربودا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "AD",
+      "nameAr": "أندورا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "AO",
+      "nameAr": "أنغولا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "AI",
+      "nameAr": "أنغويلا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "UY",
+      "nameAr": "أورغواي",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "UZ",
+      "nameAr": "أوزبكستان",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "UG",
+      "nameAr": "أوغندا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "UA",
+      "nameAr": "أوكرانيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "IE",
+      "nameAr": "أيرلندا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "ET",
+      "nameAr": "إثيوبيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "ER",
+      "nameAr": "إريتريا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "ES",
+      "nameAr": "إسبانيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "EE",
+      "nameAr": "إستونيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "IL",
+      "nameAr": "إسرائيل",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SZ",
+      "nameAr": "إسواتيني",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "ID",
+      "nameAr": "إندونيسيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "IR",
+      "nameAr": "إيران",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "IT",
+      "nameAr": "إيطاليا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "AR",
+      "nameAr": "الأرجنتين",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "JO",
+      "nameAr": "الأردن",
+      "status": "verified_daily_life_profile_present",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "TF",
+      "nameAr": "الأقاليم الجنوبية الفرنسية",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "IO",
+      "nameAr": "الإقليم البريطاني في المحيط الهندي",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "EC",
+      "nameAr": "الإكوادور",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "AE",
+      "nameAr": "الإمارات العربية المتحدة",
+      "status": "verified_daily_life_profile_present",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BH",
+      "nameAr": "البحرين",
+      "status": "verified_daily_life_profile_present",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BR",
+      "nameAr": "البرازيل",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "PT",
+      "nameAr": "البرتغال",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BA",
+      "nameAr": "البوسنة والهرسك",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "CZ",
+      "nameAr": "التشيك",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "ME",
+      "nameAr": "الجبل الأسود",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "DZ",
+      "nameAr": "الجزائر",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "DK",
+      "nameAr": "الدانمرك",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "CV",
+      "nameAr": "الرأس الأخضر",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SV",
+      "nameAr": "السلفادور",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SN",
+      "nameAr": "السنغال",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SD",
+      "nameAr": "السودان",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SE",
+      "nameAr": "السويد",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "EH",
+      "nameAr": "الصحراء الغربية",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SO",
+      "nameAr": "الصومال",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "CN",
+      "nameAr": "الصين",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "IQ",
+      "nameAr": "العراق",
+      "status": "verified_daily_life_profile_present",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "GA",
+      "nameAr": "الغابون",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "VA",
+      "nameAr": "الفاتيكان",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "PH",
+      "nameAr": "الفلبين",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "CM",
+      "nameAr": "الكاميرون",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "KW",
+      "nameAr": "الكويت",
+      "status": "verified_daily_life_profile_present",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MA",
+      "nameAr": "المغرب",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MX",
+      "nameAr": "المكسيك",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SA",
+      "nameAr": "المملكة العربية السعودية",
+      "status": "verified_daily_life_profile_present",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "GB",
+      "nameAr": "المملكة المتحدة",
+      "status": "verified_daily_life_profile_present",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "NO",
+      "nameAr": "النرويج",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "AT",
+      "nameAr": "النمسا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "NE",
+      "nameAr": "النيجر",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "IN",
+      "nameAr": "الهند",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "US",
+      "nameAr": "الولايات المتحدة",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "JP",
+      "nameAr": "اليابان",
+      "status": "verified_daily_life_profile_present",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "YE",
+      "nameAr": "اليمن",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "GR",
+      "nameAr": "اليونان",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "PG",
+      "nameAr": "بابوا غينيا الجديدة",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "PY",
+      "nameAr": "باراغواي",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "PK",
+      "nameAr": "باكستان",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "PW",
+      "nameAr": "بالاو",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BB",
+      "nameAr": "بربادوس",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BM",
+      "nameAr": "برمودا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BN",
+      "nameAr": "بروناي",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BE",
+      "nameAr": "بلجيكا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BG",
+      "nameAr": "بلغاريا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BZ",
+      "nameAr": "بليز",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BD",
+      "nameAr": "بنغلاديش",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "PA",
+      "nameAr": "بنما",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BJ",
+      "nameAr": "بنين",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BT",
+      "nameAr": "بوتان",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BW",
+      "nameAr": "بوتسوانا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "PR",
+      "nameAr": "بورتوريكو",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BF",
+      "nameAr": "بوركينا فاسو",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BI",
+      "nameAr": "بوروندي",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "PL",
+      "nameAr": "بولندا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BO",
+      "nameAr": "بوليفيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "PF",
+      "nameAr": "بولينيزيا الفرنسية",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "PE",
+      "nameAr": "بيرو",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BY",
+      "nameAr": "بيلاروس",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "TH",
+      "nameAr": "تايلاند",
+      "status": "verified_daily_life_profile_present",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "TW",
+      "nameAr": "تايوان",
+      "status": "verified_daily_life_profile_present",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "TM",
+      "nameAr": "تركمانستان",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "TR",
+      "nameAr": "تركيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "TT",
+      "nameAr": "ترينيداد وتوباغو",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "TD",
+      "nameAr": "تشاد",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "CL",
+      "nameAr": "تشيلي",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "TZ",
+      "nameAr": "تنزانيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "TG",
+      "nameAr": "توغو",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "TV",
+      "nameAr": "توفالو",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "TK",
+      "nameAr": "توكيلاو",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "TN",
+      "nameAr": "تونس",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "TO",
+      "nameAr": "تونغا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "TL",
+      "nameAr": "تيمور الشرقية",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "JM",
+      "nameAr": "جامايكا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "GI",
+      "nameAr": "جبل طارق",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "AX",
+      "nameAr": "جزر آلاند",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BS",
+      "nameAr": "جزر البهاما",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "KM",
+      "nameAr": "جزر القمر",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MQ",
+      "nameAr": "جزر المارتينيك",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MV",
+      "nameAr": "جزر المالديف",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "UM",
+      "nameAr": "جزر الولايات المتحدة النائية",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "PN",
+      "nameAr": "جزر بيتكيرن",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "TC",
+      "nameAr": "جزر توركس وكايكوس",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SB",
+      "nameAr": "جزر سليمان",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "FO",
+      "nameAr": "جزر فارو",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "FK",
+      "nameAr": "جزر فوكلاند",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "VI",
+      "nameAr": "جزر فيرجن الأمريكية",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "VG",
+      "nameAr": "جزر فيرجن البريطانية",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "KY",
+      "nameAr": "جزر كايمان",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "CK",
+      "nameAr": "جزر كوك",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "CC",
+      "nameAr": "جزر كوكوس (كيلينغ)",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MH",
+      "nameAr": "جزر مارشال",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MP",
+      "nameAr": "جزر ماريانا الشمالية",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "WF",
+      "nameAr": "جزر والس وفوتونا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BV",
+      "nameAr": "جزيرة بوفيه",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "CX",
+      "nameAr": "جزيرة كريسماس",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "IM",
+      "nameAr": "جزيرة مان",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "NF",
+      "nameAr": "جزيرة نورفولك",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "HM",
+      "nameAr": "جزيرة هيرد وجزر ماكدونالد",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "CF",
+      "nameAr": "جمهورية أفريقيا الوسطى",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "DO",
+      "nameAr": "جمهورية الدومينيكان",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "CG",
+      "nameAr": "جمهورية الكونغو",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "CD",
+      "nameAr": "جمهورية الكونغو الديمقراطية",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "ZA",
+      "nameAr": "جنوب أفريقيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SS",
+      "nameAr": "جنوب السودان",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "GE",
+      "nameAr": "جورجيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "GS",
+      "nameAr": "جورجيا الجنوبية وجزر ساندويتش الجنوبية",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "DJ",
+      "nameAr": "جيبوتي",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "JE",
+      "nameAr": "جيرسي",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "DM",
+      "nameAr": "دومينيكا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "RW",
+      "nameAr": "رواندا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "RU",
+      "nameAr": "روسيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "RO",
+      "nameAr": "رومانيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "RE",
+      "nameAr": "روينيون",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "ZM",
+      "nameAr": "زامبيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "ZW",
+      "nameAr": "زيمبابوي",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "CI",
+      "nameAr": "ساحل العاج",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "WS",
+      "nameAr": "ساموا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "AS",
+      "nameAr": "ساموا الأمريكية",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BL",
+      "nameAr": "سان بارتليمي",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "PM",
+      "nameAr": "سان بيير ومكويلون",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MF",
+      "nameAr": "سان مارتن",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SM",
+      "nameAr": "سان مارينو",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "VC",
+      "nameAr": "سانت فنسنت وجزر غرينادين",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "KN",
+      "nameAr": "سانت كيتس ونيفيس",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "LC",
+      "nameAr": "سانت لوسيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SX",
+      "nameAr": "سانت مارتن",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SH",
+      "nameAr": "سانت هيلينا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "ST",
+      "nameAr": "ساو تومي وبرينسيبي",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "LK",
+      "nameAr": "سريلانكا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SJ",
+      "nameAr": "سفالبارد وجان ماين",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SK",
+      "nameAr": "سلوفاكيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SI",
+      "nameAr": "سلوفينيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SG",
+      "nameAr": "سنغافورة",
+      "status": "verified_daily_life_profile_present",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SY",
+      "nameAr": "سوريا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SR",
+      "nameAr": "سورينام",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "CH",
+      "nameAr": "سويسرا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SL",
+      "nameAr": "سيراليون",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "SC",
+      "nameAr": "سيشل",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "RS",
+      "nameAr": "صربيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "TJ",
+      "nameAr": "طاجيكستان",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "OM",
+      "nameAr": "عُمان",
+      "status": "verified_daily_life_profile_present",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "GM",
+      "nameAr": "غامبيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "GH",
+      "nameAr": "غانا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "GD",
+      "nameAr": "غرينادا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "GL",
+      "nameAr": "غرينلاند",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "GT",
+      "nameAr": "غواتيمالا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "GP",
+      "nameAr": "غوادلوب",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "GU",
+      "nameAr": "غوام",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "GF",
+      "nameAr": "غويانا الفرنسية",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "GY",
+      "nameAr": "غيانا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "GG",
+      "nameAr": "غيرنزي",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "GN",
+      "nameAr": "غينيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "GQ",
+      "nameAr": "غينيا الاستوائية",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "GW",
+      "nameAr": "غينيا بيساو",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "VU",
+      "nameAr": "فانواتو",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "FR",
+      "nameAr": "فرنسا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "PS",
+      "nameAr": "فلسطين",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "VE",
+      "nameAr": "فنزويلا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "FI",
+      "nameAr": "فنلندا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "VN",
+      "nameAr": "فيتنام",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "FJ",
+      "nameAr": "فيجي",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "CY",
+      "nameAr": "قبرص",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "QA",
+      "nameAr": "قطر",
+      "status": "verified_daily_life_profile_present",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "KG",
+      "nameAr": "قيرغيزستان",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "KZ",
+      "nameAr": "كازاخستان",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "NC",
+      "nameAr": "كاليدونيا الجديدة",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "HR",
+      "nameAr": "كرواتيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "KH",
+      "nameAr": "كمبوديا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "CA",
+      "nameAr": "كندا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "CU",
+      "nameAr": "كوبا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "CW",
+      "nameAr": "كوراساو",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "KR",
+      "nameAr": "كوريا الجنوبية",
+      "status": "verified_daily_life_profile_present",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "KP",
+      "nameAr": "كوريا الشمالية",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "CR",
+      "nameAr": "كوستاريكا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "XK",
+      "nameAr": "كوسوفو",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "CO",
+      "nameAr": "كولومبيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "KI",
+      "nameAr": "كيريباتي",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "KE",
+      "nameAr": "كينيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "LV",
+      "nameAr": "لاتفيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "LA",
+      "nameAr": "لاوس",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "LB",
+      "nameAr": "لبنان",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "LU",
+      "nameAr": "لوكسمبورغ",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "LY",
+      "nameAr": "ليبيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "LR",
+      "nameAr": "ليبيريا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "LT",
+      "nameAr": "ليتوانيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "LI",
+      "nameAr": "ليختنشتاين",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "LS",
+      "nameAr": "ليسوتو",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MT",
+      "nameAr": "مالطا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "ML",
+      "nameAr": "مالي",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MY",
+      "nameAr": "ماليزيا",
+      "status": "verified_daily_life_profile_present",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "YT",
+      "nameAr": "مايوت",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MG",
+      "nameAr": "مدغشقر",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "EG",
+      "nameAr": "مصر",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MK",
+      "nameAr": "مقدونيا الشمالية",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MW",
+      "nameAr": "ملاوي",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MO",
+      "nameAr": "منطقة ماكاو الإدارية الخاصة",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MN",
+      "nameAr": "منغوليا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MR",
+      "nameAr": "موريتانيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MU",
+      "nameAr": "موريشيوس",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MZ",
+      "nameAr": "موزمبيق",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MD",
+      "nameAr": "مولدوفا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MC",
+      "nameAr": "موناكو",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MS",
+      "nameAr": "مونتسرات",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "MM",
+      "nameAr": "ميانمار",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "FM",
+      "nameAr": "ميكرونيزيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "NA",
+      "nameAr": "ناميبيا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "NR",
+      "nameAr": "ناورو",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "NP",
+      "nameAr": "نيبال",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "NG",
+      "nameAr": "نيجيريا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "NI",
+      "nameAr": "نيكاراغوا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "NZ",
+      "nameAr": "نيوزيلندا",
+      "status": "verified_daily_life_profile_present",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "NU",
+      "nameAr": "نيوي",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "HT",
+      "nameAr": "هايتي",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "HN",
+      "nameAr": "هندوراس",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "HU",
+      "nameAr": "هنغاريا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "NL",
+      "nameAr": "هولندا",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "BQ",
+      "nameAr": "هولندا الكاريبية",
+      "status": "safe_fallback_daily_life_profile_not_yet_verified",
+      "defaultBehavior": "unknown_not_assumed"
+    },
+    {
+      "countryCode": "HK",
+      "nameAr": "هونغ كونغ الصينية (منطقة إدارية خاصة)",
+      "status": "verified_daily_life_profile_present",
+      "defaultBehavior": "unknown_not_assumed"
+    }
+  ]
+}

@@ -1,0 +1,4265 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2.0.0",
+  "generatedAt": "2026-11-29",
+  "scopeCountries": [
+    "SA",
+    "AE",
+    "BH",
+    "KW",
+    "QA",
+    "OM",
+    "IQ",
+    "JO",
+    "LB",
+    "SY",
+    "YE",
+    "EG",
+    "TR",
+    "IR",
+    "AZ",
+    "AM",
+    "PK",
+    "TM",
+    "GE",
+    "SD",
+    "LY"
+  ],
+  "safety": "Registry objects are transport nodes only. Immigration, transit, carrier, terminal and passenger-service eligibility are evaluated separately.",
+  "datasetId": "mabar_airports_registry",
+  "airports": [
+    {
+      "id": "ap_sa_ruh",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "RUH",
+      "name": "King Khalid International",
+      "city": "Riyadh",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_jed",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "JED",
+      "name": "King Abdulaziz International",
+      "city": "Jeddah",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_dmm",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "DMM",
+      "name": "King Fahd International",
+      "city": "Dammam",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_med",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "MED",
+      "name": "Prince Mohammad bin Abdulaziz International",
+      "city": "Madinah",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_ahb",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "AHB",
+      "name": "Abha International",
+      "city": "Abha",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_tif",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "TIF",
+      "name": "Taif International",
+      "city": "Taif",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_giz",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "GIZ",
+      "name": "King Abdullah bin Abdulaziz",
+      "city": "Jazan",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_elq",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "ELQ",
+      "name": "Prince Naif bin Abdulaziz",
+      "city": "Qassim",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_tuu",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "TUU",
+      "name": "Tabuk",
+      "city": "Tabuk",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_has",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "HAS",
+      "name": "Hail",
+      "city": "Hail",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_ajf",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "AJF",
+      "name": "Al Jouf",
+      "city": "Sakaka",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_ynb",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "YNB",
+      "name": "Prince Abdul Mohsin bin Abdulaziz",
+      "city": "Yanbu",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_eam",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "EAM",
+      "name": "Najran",
+      "city": "Najran",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_aqi",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "AQI",
+      "name": "Al Qaisumah/Hafr Al Batin",
+      "city": "Qaisumah",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_rae",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "RAE",
+      "name": "Arar",
+      "city": "Arar",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_ury",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "URY",
+      "name": "Gurayat",
+      "city": "Gurayat",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_ulh",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "ULH",
+      "name": "AlUla International",
+      "city": "AlUla",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_wae",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "WAE",
+      "name": "Wadi Al Dawasir",
+      "city": "Wadi Al Dawasir",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_bhh",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "BHH",
+      "name": "Bisha",
+      "city": "Bisha",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_shw",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "SHW",
+      "name": "Sharurah",
+      "city": "Sharurah",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_dwd",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "DWD",
+      "name": "Dawadmi",
+      "city": "Dawadmi",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_rah",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "RAH",
+      "name": "Rafha",
+      "city": "Rafha",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_tui",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "TUI",
+      "name": "Turaif",
+      "city": "Turaif",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_abt",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "ABT",
+      "name": "Al Baha",
+      "city": "Al Baha",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_rsi",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "RSI",
+      "name": "Red Sea International",
+      "city": "Hanak",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sa_num",
+      "countryCode": "SA",
+      "countryName": "Saudi Arabia",
+      "iata": "NUM",
+      "name": "NEOM Bay",
+      "city": "Neom",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ae_dxb",
+      "countryCode": "AE",
+      "countryName": "United Arab Emirates",
+      "iata": "DXB",
+      "name": "Dubai International",
+      "city": "Dubai",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ae_dwc",
+      "countryCode": "AE",
+      "countryName": "United Arab Emirates",
+      "iata": "DWC",
+      "name": "Al Maktoum International",
+      "city": "Dubai",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ae_auh",
+      "countryCode": "AE",
+      "countryName": "United Arab Emirates",
+      "iata": "AUH",
+      "name": "Zayed International",
+      "city": "Abu Dhabi",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ae_shj",
+      "countryCode": "AE",
+      "countryName": "United Arab Emirates",
+      "iata": "SHJ",
+      "name": "Sharjah International",
+      "city": "Sharjah",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ae_rkt",
+      "countryCode": "AE",
+      "countryName": "United Arab Emirates",
+      "iata": "RKT",
+      "name": "Ras Al Khaimah International",
+      "city": "Ras Al Khaimah",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ae_aan",
+      "countryCode": "AE",
+      "countryName": "United Arab Emirates",
+      "iata": "AAN",
+      "name": "Al Ain International",
+      "city": "Al Ain",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ae_fjr",
+      "countryCode": "AE",
+      "countryName": "United Arab Emirates",
+      "iata": "FJR",
+      "name": "Fujairah International",
+      "city": "Fujairah",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_bh_bah",
+      "countryCode": "BH",
+      "countryName": "Bahrain",
+      "iata": "BAH",
+      "name": "Bahrain International",
+      "city": "Manama",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_bh_mtt_airport_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_kw_kwi",
+      "countryCode": "KW",
+      "countryName": "Kuwait",
+      "iata": "KWI",
+      "name": "Kuwait International",
+      "city": "Kuwait City",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_qa_doh",
+      "countryCode": "QA",
+      "countryName": "Qatar",
+      "iata": "DOH",
+      "name": "Hamad International",
+      "city": "Doha",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_om_mct",
+      "countryCode": "OM",
+      "countryName": "Oman",
+      "iata": "MCT",
+      "name": "Muscat International",
+      "city": "Muscat",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_om_caa_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_om_sll",
+      "countryCode": "OM",
+      "countryName": "Oman",
+      "iata": "SLL",
+      "name": "Salalah",
+      "city": "Salalah",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_om_caa_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_om_dqm",
+      "countryCode": "OM",
+      "countryName": "Oman",
+      "iata": "DQM",
+      "name": "Duqm",
+      "city": "Duqm",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_om_caa_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_om_ohs",
+      "countryCode": "OM",
+      "countryName": "Oman",
+      "iata": "OHS",
+      "name": "Sohar",
+      "city": "Sohar",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_om_caa_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_om_khs",
+      "countryCode": "OM",
+      "countryName": "Oman",
+      "iata": "KHS",
+      "name": "Khasab",
+      "city": "Khasab",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_om_caa_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_om_msh",
+      "countryCode": "OM",
+      "countryName": "Oman",
+      "iata": "MSH",
+      "name": "Masirah",
+      "city": "Masirah",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_om_caa_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_iq_bgw",
+      "countryCode": "IQ",
+      "countryName": "Iraq",
+      "iata": "BGW",
+      "name": "Baghdad International",
+      "city": "Baghdad",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_iq_bsr",
+      "countryCode": "IQ",
+      "countryName": "Iraq",
+      "iata": "BSR",
+      "name": "Basra International",
+      "city": "Basra",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_iq_ebl",
+      "countryCode": "IQ",
+      "countryName": "Iraq",
+      "iata": "EBL",
+      "name": "Erbil International",
+      "city": "Erbil",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_iq_isu",
+      "countryCode": "IQ",
+      "countryName": "Iraq",
+      "iata": "ISU",
+      "name": "Sulaymaniyah International",
+      "city": "Sulaymaniyah",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_iq_njf",
+      "countryCode": "IQ",
+      "countryName": "Iraq",
+      "iata": "NJF",
+      "name": "Al Najaf International",
+      "city": "Najaf",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_iq_kik",
+      "countryCode": "IQ",
+      "countryName": "Iraq",
+      "iata": "KIK",
+      "name": "Kirkuk International",
+      "city": "Kirkuk",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_iq_osm",
+      "countryCode": "IQ",
+      "countryName": "Iraq",
+      "iata": "OSM",
+      "name": "Mosul International",
+      "city": "Mosul",
+      "airportClass": "status_variable",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_jo_amm",
+      "countryCode": "JO",
+      "countryName": "Jordan",
+      "iata": "AMM",
+      "name": "Queen Alia International",
+      "city": "Amman",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_jo_adj",
+      "countryCode": "JO",
+      "countryName": "Jordan",
+      "iata": "ADJ",
+      "name": "Amman Civil/Marka",
+      "city": "Amman",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_jo_aqj",
+      "countryCode": "JO",
+      "countryName": "Jordan",
+      "iata": "AQJ",
+      "name": "King Hussein International",
+      "city": "Aqaba",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_lb_bey",
+      "countryCode": "LB",
+      "countryName": "Lebanon",
+      "iata": "BEY",
+      "name": "Beirut-Rafic Hariri International",
+      "city": "Beirut",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sy_dam",
+      "countryCode": "SY",
+      "countryName": "Syria",
+      "iata": "DAM",
+      "name": "Damascus International",
+      "city": "Damascus",
+      "airportClass": "status_variable",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sy_alp",
+      "countryCode": "SY",
+      "countryName": "Syria",
+      "iata": "ALP",
+      "name": "Aleppo International",
+      "city": "Aleppo",
+      "airportClass": "status_variable",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sy_ltk",
+      "countryCode": "SY",
+      "countryName": "Syria",
+      "iata": "LTK",
+      "name": "Bassel Al-Assad International",
+      "city": "Latakia",
+      "airportClass": "status_variable",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sy_dez",
+      "countryCode": "SY",
+      "countryName": "Syria",
+      "iata": "DEZ",
+      "name": "Deir ez-Zor",
+      "city": "Deir ez-Zor",
+      "airportClass": "status_variable",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_sy_kac",
+      "countryCode": "SY",
+      "countryName": "Syria",
+      "iata": "KAC",
+      "name": "Qamishli",
+      "city": "Qamishli",
+      "airportClass": "status_variable",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ye_sah",
+      "countryCode": "YE",
+      "countryName": "Yemen",
+      "iata": "SAH",
+      "name": "Sanaa International",
+      "city": "Sanaa",
+      "airportClass": "status_variable",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ye_ade",
+      "countryCode": "YE",
+      "countryName": "Yemen",
+      "iata": "ADE",
+      "name": "Aden International",
+      "city": "Aden",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ye_riy",
+      "countryCode": "YE",
+      "countryName": "Yemen",
+      "iata": "RIY",
+      "name": "Riyan International",
+      "city": "Mukalla",
+      "airportClass": "status_variable",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ye_tai",
+      "countryCode": "YE",
+      "countryName": "Yemen",
+      "iata": "TAI",
+      "name": "Taiz International",
+      "city": "Taiz",
+      "airportClass": "status_variable",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ye_hod",
+      "countryCode": "YE",
+      "countryName": "Yemen",
+      "iata": "HOD",
+      "name": "Hodeidah International",
+      "city": "Hodeidah",
+      "airportClass": "status_variable",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ye_gxf",
+      "countryCode": "YE",
+      "countryName": "Yemen",
+      "iata": "GXF",
+      "name": "Seiyun",
+      "city": "Seiyun",
+      "airportClass": "status_variable",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ye_sct",
+      "countryCode": "YE",
+      "countryName": "Yemen",
+      "iata": "SCT",
+      "name": "Socotra",
+      "city": "Socotra",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_cai",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "CAI",
+      "name": "Cairo International",
+      "city": "Cairo",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_spx",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "SPX",
+      "name": "Sphinx International",
+      "city": "Giza",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_hbe",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "HBE",
+      "name": "Borg El Arab International",
+      "city": "Alexandria",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_ssh",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "SSH",
+      "name": "Sharm El Sheikh International",
+      "city": "Sharm El Sheikh",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_hrg",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "HRG",
+      "name": "Hurghada International",
+      "city": "Hurghada",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_lxr",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "LXR",
+      "name": "Luxor International",
+      "city": "Luxor",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_asw",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "ASW",
+      "name": "Aswan International",
+      "city": "Aswan",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_atz",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "ATZ",
+      "name": "Assiut International",
+      "city": "Assiut",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_hmb",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "HMB",
+      "name": "Sohag International",
+      "city": "Sohag",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_abs",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "ABS",
+      "name": "Abu Simbel",
+      "city": "Abu Simbel",
+      "airportClass": "domestic",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_tcp",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "TCP",
+      "name": "Taba International",
+      "city": "Taba",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_muh",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "MUH",
+      "name": "Marsa Matruh International",
+      "city": "Marsa Matruh",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_skv",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "SKV",
+      "name": "St Catherine International",
+      "city": "St Catherine",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_dbb",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "DBB",
+      "name": "El Alamein International",
+      "city": "El Alamein",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_rmf",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "RMF",
+      "name": "Marsa Alam International",
+      "city": "Marsa Alam",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_cce",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "CCE",
+      "name": "Capital International",
+      "city": "New Capital",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_gsq",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "GSQ",
+      "name": "Sharq El Owainat",
+      "city": "Sharq El Owainat",
+      "airportClass": "domestic",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_uvl",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "UVL",
+      "name": "El Kharga",
+      "city": "Kharga",
+      "airportClass": "domestic",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_elt",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "ELT",
+      "name": "El Tor",
+      "city": "El Tor",
+      "airportClass": "domestic",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_aac",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "AAC",
+      "name": "El Arish International",
+      "city": "El Arish",
+      "airportClass": "status_variable",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_psd",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "PSD",
+      "name": "Port Said",
+      "city": "Port Said",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_sew",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "SEW",
+      "name": "Siwa Oasis",
+      "city": "Siwa",
+      "airportClass": "domestic",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_sqk",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": "SQK",
+      "name": "Sidi Barrani",
+      "city": "Sidi Barrani",
+      "airportClass": "domestic",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_eg_24",
+      "countryCode": "EG",
+      "countryName": "Egypt",
+      "iata": null,
+      "name": "Berenice International",
+      "city": "Berenice",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_eg_civil_aviation_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_ist",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "IST",
+      "name": "Istanbul",
+      "city": "Istanbul",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_saw",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "SAW",
+      "name": "Sabiha Gokcen International",
+      "city": "Istanbul",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_esb",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "ESB",
+      "name": "Esenboga",
+      "city": "Ankara",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_ayt",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "AYT",
+      "name": "Antalya",
+      "city": "Antalya",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_adb",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "ADB",
+      "name": "Adnan Menderes",
+      "city": "Izmir",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_cov",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "COV",
+      "name": "Cukurova International",
+      "city": "Mersin/Adana",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_dlm",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "DLM",
+      "name": "Dalaman",
+      "city": "Mugla",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_bjv",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "BJV",
+      "name": "Milas-Bodrum",
+      "city": "Bodrum",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_gzp",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "GZP",
+      "name": "Gazipasa-Alanya",
+      "city": "Alanya",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_tzx",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "TZX",
+      "name": "Trabzon",
+      "city": "Trabzon",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_gzt",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "GZT",
+      "name": "Gaziantep",
+      "city": "Gaziantep",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_diy",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "DIY",
+      "name": "Diyarbakir",
+      "city": "Diyarbakir",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_van",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "VAN",
+      "name": "Van Ferit Melen",
+      "city": "Van",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_erz",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "ERZ",
+      "name": "Erzurum",
+      "city": "Erzurum",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_szf",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "SZF",
+      "name": "Samsun Carsamba",
+      "city": "Samsun",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_asr",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "ASR",
+      "name": "Kayseri",
+      "city": "Kayseri",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_nav",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "NAV",
+      "name": "Kapadokya",
+      "city": "Nevsehir",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_hty",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "HTY",
+      "name": "Hatay",
+      "city": "Hatay",
+      "airportClass": "status_variable",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_kya",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "KYA",
+      "name": "Konya",
+      "city": "Konya",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_mlx",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "MLX",
+      "name": "Malatya",
+      "city": "Malatya",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_bal",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "BAL",
+      "name": "Batman",
+      "city": "Batman",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_mqm",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "MQM",
+      "name": "Mardin",
+      "city": "Mardin",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_czx",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "CZX",
+      "name": "Sirnak Cizre",
+      "city": "Sirnak",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_yko",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "YKO",
+      "name": "Hakkari Yuksekova",
+      "city": "Hakkari",
+      "airportClass": "status_variable",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_igd",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "IGD",
+      "name": "Igdir",
+      "city": "Igdir",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_ksy",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "KSY",
+      "name": "Kars Harakani",
+      "city": "Kars",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_aji",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "AJI",
+      "name": "Agri Ahmed-i Hani",
+      "city": "Agri",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_ezs",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "EZS",
+      "name": "Elazig",
+      "city": "Elazig",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_erc",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "ERC",
+      "name": "Erzincan",
+      "city": "Erzincan",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_nop",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "NOP",
+      "name": "Sinop",
+      "city": "Sinop",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_vas",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "VAS",
+      "name": "Sivas Nuri Demirag",
+      "city": "Sivas",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_gny",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "GNY",
+      "name": "Sanliurfa GAP",
+      "city": "Sanliurfa",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_kcm",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "KCM",
+      "name": "Kahramanmaras",
+      "city": "Kahramanmaras",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_dnz",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "DNZ",
+      "name": "Denizli Cardak",
+      "city": "Denizli",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_edo",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "EDO",
+      "name": "Balikesir Koca Seyit",
+      "city": "Edremit",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_yei",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "YEI",
+      "name": "Bursa Yenisehir",
+      "city": "Bursa",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_ckz",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "CKZ",
+      "name": "Canakkale",
+      "city": "Canakkale",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_teq",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "TEQ",
+      "name": "Tekirdag Corlu",
+      "city": "Tekirdag",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_onq",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "ONQ",
+      "name": "Zonguldak Caycuma",
+      "city": "Zonguldak",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_kfs",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "KFS",
+      "name": "Kastamonu",
+      "city": "Kastamonu",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_aoe",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "AOE",
+      "name": "Eskisehir Hasan Polatkan",
+      "city": "Eskisehir",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_adf",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "ADF",
+      "name": "Adiyaman",
+      "city": "Adiyaman",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_bgg",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "BGG",
+      "name": "Bingol",
+      "city": "Bingol",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_msr",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "MSR",
+      "name": "Mus",
+      "city": "Mus",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_sxz",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "SXZ",
+      "name": "Siirt",
+      "city": "Siirt",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_tjk",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "TJK",
+      "name": "Tokat",
+      "city": "Tokat",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_usq",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "USQ",
+      "name": "Usak",
+      "city": "Usak",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_ise",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "ISE",
+      "name": "Isparta Suleyman Demirel",
+      "city": "Isparta",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_kzr",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "KZR",
+      "name": "Kutahya Zafer",
+      "city": "Kutahya",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_ogu",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "OGU",
+      "name": "Ordu-Giresun",
+      "city": "Ordu",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_rzv",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "RZV",
+      "name": "Rize-Artvin",
+      "city": "Rize",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tr_mzh",
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "iata": "MZH",
+      "name": "Amasya Merzifon",
+      "city": "Amasya",
+      "airportClass": "civil",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_tr_dhmi_airports_20260922",
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_ika",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "IKA",
+      "name": "Imam Khomeini International",
+      "city": "Tehran",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_thr",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "THR",
+      "name": "Mehrabad",
+      "city": "Tehran",
+      "airportClass": "domestic",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_mhd",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "MHD",
+      "name": "Mashhad Shahid Hasheminejad",
+      "city": "Mashhad",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_syz",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "SYZ",
+      "name": "Shiraz Shahid Dastgheib",
+      "city": "Shiraz",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_tbz",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "TBZ",
+      "name": "Tabriz",
+      "city": "Tabriz",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_ifn",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "IFN",
+      "name": "Isfahan Shahid Beheshti",
+      "city": "Isfahan",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_awz",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "AWZ",
+      "name": "Ahvaz",
+      "city": "Ahvaz",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_bnd",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "BND",
+      "name": "Bandar Abbas",
+      "city": "Bandar Abbas",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_kih",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "KIH",
+      "name": "Kish International",
+      "city": "Kish",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_gsm",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "GSM",
+      "name": "Qeshm International",
+      "city": "Qeshm",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_ker",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "KER",
+      "name": "Kerman",
+      "city": "Kerman",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_zah",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "ZAH",
+      "name": "Zahedan",
+      "city": "Zahedan",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_buz",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "BUZ",
+      "name": "Bushehr",
+      "city": "Bushehr",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_ras",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "RAS",
+      "name": "Rasht",
+      "city": "Rasht",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_azd",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "AZD",
+      "name": "Yazd",
+      "city": "Yazd",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_ksh",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "KSH",
+      "name": "Kermanshah",
+      "city": "Kermanshah",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_abd",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "ABD",
+      "name": "Abadan",
+      "city": "Abadan",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_lrr",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "LRR",
+      "name": "Lar",
+      "city": "Lar",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_sry",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "SRY",
+      "name": "Sari Dasht-e Naz",
+      "city": "Sari",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_gbt",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "GBT",
+      "name": "Gorgan",
+      "city": "Gorgan",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_omh",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "OMH",
+      "name": "Urmia",
+      "city": "Urmia",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_adu",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "ADU",
+      "name": "Ardabil",
+      "city": "Ardabil",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_hdm",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "HDM",
+      "name": "Hamadan",
+      "city": "Hamadan",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_iil",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "IIL",
+      "name": "Ilam",
+      "city": "Ilam",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_khd",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "KHD",
+      "name": "Khorramabad",
+      "city": "Khorramabad",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_def",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "DEF",
+      "name": "Dezful",
+      "city": "Dezful",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_pgu",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "PGU",
+      "name": "Persian Gulf International",
+      "city": "Asaluyeh",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_yes",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "YES",
+      "name": "Yasuj",
+      "city": "Yasuj",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_bjb",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "BJB",
+      "name": "Bojnord",
+      "city": "Bojnord",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_bxr",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "BXR",
+      "name": "Bam",
+      "city": "Bam",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_rzr",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "RZR",
+      "name": "Ramsar",
+      "city": "Ramsar",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_acz",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "ACZ",
+      "name": "Zabol",
+      "city": "Zabol",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_ckt",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "CKT",
+      "name": "Sarakhs",
+      "city": "Sarakhs",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ir_afz",
+      "countryCode": "IR",
+      "countryName": "Iran",
+      "iata": "AFZ",
+      "name": "Sabzevar",
+      "city": "Sabzevar",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_az_gyd",
+      "countryCode": "AZ",
+      "countryName": "Azerbaijan",
+      "iata": "GYD",
+      "name": "Heydar Aliyev International",
+      "city": "Baku",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_az_gnj",
+      "countryCode": "AZ",
+      "countryName": "Azerbaijan",
+      "iata": "GNJ",
+      "name": "Ganja International",
+      "city": "Ganja",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_az_naj",
+      "countryCode": "AZ",
+      "countryName": "Azerbaijan",
+      "iata": "NAJ",
+      "name": "Nakhchivan International",
+      "city": "Nakhchivan",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_az_llk",
+      "countryCode": "AZ",
+      "countryName": "Azerbaijan",
+      "iata": "LLK",
+      "name": "Lankaran International",
+      "city": "Lankaran",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_az_ztu",
+      "countryCode": "AZ",
+      "countryName": "Azerbaijan",
+      "iata": "ZTU",
+      "name": "Zaqatala International",
+      "city": "Zaqatala",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_az_fzl",
+      "countryCode": "AZ",
+      "countryName": "Azerbaijan",
+      "iata": "FZL",
+      "name": "Fuzuli International",
+      "city": "Fuzuli",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_az_zze",
+      "countryCode": "AZ",
+      "countryName": "Azerbaijan",
+      "iata": "ZZE",
+      "name": "Zangilan International",
+      "city": "Zangilan",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_az_8",
+      "countryCode": "AZ",
+      "countryName": "Azerbaijan",
+      "iata": null,
+      "name": "Lachin International",
+      "city": "Lachin",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_am_evn",
+      "countryCode": "AM",
+      "countryName": "Armenia",
+      "iata": "EVN",
+      "name": "Zvartnots International",
+      "city": "Yerevan",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_am_lwn",
+      "countryCode": "AM",
+      "countryName": "Armenia",
+      "iata": "LWN",
+      "name": "Shirak International",
+      "city": "Gyumri",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_pk_isb",
+      "countryCode": "PK",
+      "countryName": "Pakistan",
+      "iata": "ISB",
+      "name": "Islamabad International",
+      "city": "Islamabad",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_pk_khi",
+      "countryCode": "PK",
+      "countryName": "Pakistan",
+      "iata": "KHI",
+      "name": "Jinnah International",
+      "city": "Karachi",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_pk_lhe",
+      "countryCode": "PK",
+      "countryName": "Pakistan",
+      "iata": "LHE",
+      "name": "Allama Iqbal International",
+      "city": "Lahore",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_pk_pew",
+      "countryCode": "PK",
+      "countryName": "Pakistan",
+      "iata": "PEW",
+      "name": "Bacha Khan International",
+      "city": "Peshawar",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_pk_mux",
+      "countryCode": "PK",
+      "countryName": "Pakistan",
+      "iata": "MUX",
+      "name": "Multan International",
+      "city": "Multan",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_pk_skt",
+      "countryCode": "PK",
+      "countryName": "Pakistan",
+      "iata": "SKT",
+      "name": "Sialkot International",
+      "city": "Sialkot",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_pk_uet",
+      "countryCode": "PK",
+      "countryName": "Pakistan",
+      "iata": "UET",
+      "name": "Quetta International",
+      "city": "Quetta",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_pk_lyp",
+      "countryCode": "PK",
+      "countryName": "Pakistan",
+      "iata": "LYP",
+      "name": "Faisalabad International",
+      "city": "Faisalabad",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_pk_gwd",
+      "countryCode": "PK",
+      "countryName": "Pakistan",
+      "iata": "GWD",
+      "name": "Gwadar International",
+      "city": "Gwadar",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_pk_tuk",
+      "countryCode": "PK",
+      "countryName": "Pakistan",
+      "iata": "TUK",
+      "name": "Turbat International",
+      "city": "Turbat",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_pk_ryk",
+      "countryCode": "PK",
+      "countryName": "Pakistan",
+      "iata": "RYK",
+      "name": "Sheikh Zayed International",
+      "city": "Rahim Yar Khan",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_pk_bhv",
+      "countryCode": "PK",
+      "countryName": "Pakistan",
+      "iata": "BHV",
+      "name": "Bahawalpur",
+      "city": "Bahawalpur",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_pk_dea",
+      "countryCode": "PK",
+      "countryName": "Pakistan",
+      "iata": "DEA",
+      "name": "Dera Ghazi Khan",
+      "city": "Dera Ghazi Khan",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_pk_skz",
+      "countryCode": "PK",
+      "countryName": "Pakistan",
+      "iata": "SKZ",
+      "name": "Sukkur",
+      "city": "Sukkur",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_pk_pjg",
+      "countryCode": "PK",
+      "countryName": "Pakistan",
+      "iata": "PJG",
+      "name": "Panjgur",
+      "city": "Panjgur",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_pk_gil",
+      "countryCode": "PK",
+      "countryName": "Pakistan",
+      "iata": "GIL",
+      "name": "Gilgit",
+      "city": "Gilgit",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_pk_kdu",
+      "countryCode": "PK",
+      "countryName": "Pakistan",
+      "iata": "KDU",
+      "name": "Skardu International",
+      "city": "Skardu",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_pk_cjl",
+      "countryCode": "PK",
+      "countryName": "Pakistan",
+      "iata": "CJL",
+      "name": "Chitral",
+      "city": "Chitral",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tm_asb",
+      "countryCode": "TM",
+      "countryName": "Turkmenistan",
+      "iata": "ASB",
+      "name": "Ashgabat International",
+      "city": "Ashgabat",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tm_krw",
+      "countryCode": "TM",
+      "countryName": "Turkmenistan",
+      "iata": "KRW",
+      "name": "Turkmenbashi International",
+      "city": "Turkmenbashi",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tm_myp",
+      "countryCode": "TM",
+      "countryName": "Turkmenistan",
+      "iata": "MYP",
+      "name": "Mary International",
+      "city": "Mary",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tm_crz",
+      "countryCode": "TM",
+      "countryName": "Turkmenistan",
+      "iata": "CRZ",
+      "name": "Turkmenabat International",
+      "city": "Turkmenabat",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tm_taz",
+      "countryCode": "TM",
+      "countryName": "Turkmenistan",
+      "iata": "TAZ",
+      "name": "Dashoguz International",
+      "city": "Dashoguz",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_tm_kea",
+      "countryCode": "TM",
+      "countryName": "Turkmenistan",
+      "iata": "KEA",
+      "name": "Kerki International",
+      "city": "Kerki",
+      "airportClass": "regional",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ourairports_daily_20260922"
+      ],
+      "note": "Airport presence does not itself prove immigration/transit eligibility.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-09-22"
+    },
+    {
+      "id": "ap_ge_tbs",
+      "countryCode": "GE",
+      "countryName": "Georgia",
+      "iata": "TBS",
+      "name": "Tbilisi International",
+      "city": "Tbilisi",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ge_gnta_customs_checkpoints"
+      ],
+      "note": "Main international gateway of Georgia.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-12-01"
+    },
+    {
+      "id": "ap_ge_bus",
+      "countryCode": "GE",
+      "countryName": "Georgia",
+      "iata": "BUS",
+      "name": "Batumi International",
+      "city": "Batumi",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ge_gnta_customs_checkpoints"
+      ],
+      "note": "Customs point listed by the Georgian National Tourism Administration.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-12-01"
+    },
+    {
+      "id": "ap_ge_kut",
+      "countryCode": "GE",
+      "countryName": "Georgia",
+      "iata": "KUT",
+      "name": "David the Builder Kutaisi International",
+      "city": "Kutaisi",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_ge_gnta_customs_checkpoints"
+      ],
+      "note": "Low-cost international airport; duty-free zone listed by GNTA.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-12-01"
+    },
+    {
+      "id": "ap_sd_pzu",
+      "countryCode": "SD",
+      "countryName": "Sudan",
+      "iata": "PZU",
+      "name": "Port Sudan New International",
+      "city": "Port Sudan",
+      "airportClass": "international",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": false,
+      "sourceRefs": [
+        "src_zawya_port_sudan_hub_2026",
+        "src_sudantribune_khartoum_first_intl_20260428"
+      ],
+      "note": "Most regional/international carriers have operated from Port Sudan since 2023.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-12-01"
+    },
+    {
+      "id": "ap_sd_krt",
+      "countryCode": "SD",
+      "countryName": "Sudan",
+      "iata": "KRT",
+      "name": "Khartoum International",
+      "city": "Khartoum",
+      "airportClass": "status_variable",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_sd_kassala_khartoum_airport_reopen_20260328",
+        "src_sudantribune_khartoum_first_intl_20260428"
+      ],
+      "note": "Reopened 2026 after war damage; drone attacks have caused suspensions. Check live status.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-12-01"
+    },
+    {
+      "id": "ap_ly_mji",
+      "countryCode": "LY",
+      "countryName": "Libya",
+      "iata": "MJI",
+      "name": "Mitiga International",
+      "city": "Tripoli",
+      "airportClass": "status_variable",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_libyaherald_mitiga_air_cairo_2026",
+        "src_ly_mot_icao_restrictions_lifted_20261026"
+      ],
+      "note": "Main Tripoli airport; closures after clashes have occurred. Check live status.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-12-01"
+    },
+    {
+      "id": "ap_ly_ben",
+      "countryCode": "LY",
+      "countryName": "Libya",
+      "iata": "BEN",
+      "name": "Benina International",
+      "city": "Benghazi",
+      "airportClass": "status_variable",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_ly_mot_icao_restrictions_lifted_20261026"
+      ],
+      "note": "Main eastern Libya airport. Check live status.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-12-01"
+    },
+    {
+      "id": "ap_ly_mra",
+      "countryCode": "LY",
+      "countryName": "Libya",
+      "iata": "MRA",
+      "name": "Misrata International",
+      "city": "Misrata",
+      "airportClass": "status_variable",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_libyaherald_mitiga_air_cairo_2026",
+        "src_ly_mot_icao_restrictions_lifted_20261026"
+      ],
+      "note": "Used as alternative to Mitiga during closures. Check live status.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-12-01"
+    },
+    {
+      "id": "ap_ly_seb",
+      "countryCode": "LY",
+      "countryName": "Libya",
+      "iata": "SEB",
+      "name": "Sabha",
+      "city": "Sabha",
+      "airportClass": "status_variable",
+      "civilTravelCandidate": true,
+      "internationalEntryAssumed": false,
+      "requiresLiveInternationalStatusCheck": true,
+      "sourceRefs": [
+        "src_libyaherald_mitiga_air_cairo_2026"
+      ],
+      "note": "Southern Libya; limited international service. Check live status.",
+      "registryVerification": "identity_registry_verified",
+      "legalUseStatus": "evaluate_live_and_country_rules",
+      "lastRegistryAudit": "2026-12-01"
+    }
+  ],
+  "completenessDefinition": "All airport records in the scoped operational/civil-travel inventory are provenance-tagged; legal entry, airside transit and live flight operation remain separate dynamic checks.",
+  "registrySourceIds": [
+    "src_ourairports_daily_20260922"
+  ]
+}
