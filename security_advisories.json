@@ -1,0 +1,30 @@
+{
+ "schemaVersion": 1,
+ "datasetId": "security_advisories",
+ "generatedAt": "2026-11-29",
+ "principleAr": "تحذيرات السفر الحكومية لا تغيّر الحكم القانوني (أخضر/برتقالي/أحمر). كل تحذير موجّه لرعايا الدولة التي أصدرته فقط (الحقل issuer)، فلا يُعرض إلا لمسافر يحمل جنسيتها.",
+ "advisories": [
+  {
+   "country": "IR",
+   "level": "do_not_travel",
+   "issuerAr": "الخارجية البريطانية",
+   "summaryAr": "تنصح بعدم السفر إلى إيران مطلقاً بسبب التصعيد الإقليمي؛ الوضع قد يتدهور بسرعة ودون إنذار.",
+   "lastVerified": "2026-11-28",
+   "sourceIds": [
+    "src_uk_fcdo_iran"
+   ],
+   "issuer": "GB"
+  },
+  {
+   "country": "IQ",
+   "level": "do_not_travel",
+   "issuerAr": "الخارجية البريطانية",
+   "summaryAr": "تنصح بعدم السفر إلى العراق الاتحادي وإقليم كردستان بسبب التصعيد الإقليمي (من منظور الرعايا البريطانيين).",
+   "lastVerified": "2026-11-28",
+   "sourceIds": [
+    "src_uk_fcdo_iraq"
+   ],
+   "issuer": "GB"
+  }
+ ]
+}

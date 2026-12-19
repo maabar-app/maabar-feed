@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "1.0.0",
+  "datasetId": "mabar_update_policy",
+  "generatedAt": "2026-09-12",
+  "app": {
+    "nameAr": "مَعبَر",
+    "taglineAr": "اعرف قبل أن تعبر"
+  },
+  "principleAr": "الحالة الخضراء ليست مجرد وجود بيانات؛ يجب أن تكون القاعدة الحرجة موثقة من مصدر رسمي وغير متجاوزة لحد الحداثة المطلوب للقرار.",
+  "freshnessClasses": {
+    "critical_live": {
+      "normalMaxAgeHours": 24,
+      "finalGreenMaxAgeHours": 6,
+      "ifStale": "needs_official_confirmation"
+    },
+    "critical_legal": {
+      "normalMaxAgeDays": 30,
+      "finalGreenMaxAgeDays": 1,
+      "ifStale": "needs_official_confirmation"
+    },
+    "critical_vehicle_customs": {
+      "normalMaxAgeDays": 30,
+      "finalGreenMaxAgeDays": 3,
+      "ifStale": "needs_official_confirmation"
+    },
+    "official_fee": {
+      "normalMaxAgeDays": 30,
+      "finalGreenMaxAgeDays": 1,
+      "ifStale": "show_amount_as_unverified_or_fetch_live"
+    },
+    "emergency_contact": {
+      "normalMaxAgeDays": 90,
+      "finalGreenMaxAgeDays": 30,
+      "ifStale": "live_official_lookup_before_display_as_trusted"
+    },
+    "consular_contact": {
+      "normalMaxAgeDays": 90,
+      "finalGreenMaxAgeDays": 30,
+      "ifStale": "mission_exists_contact_refresh_required"
+    },
+    "daily_life_dynamic": {
+      "normalMaxAgeHours": 24,
+      "finalGreenMaxAgeHours": 6,
+      "ifStale": "fetch_live_or_show_timestamped_estimate"
+    },
+    "daily_life_static": {
+      "normalMaxAgeDays": 365,
+      "ifStale": "refresh_when_source_changes"
+    },
+    "culture_guidance": {
+      "normalMaxAgeDays": 365,
+      "ifStale": "retain_as_guidance_only_if_source_still_current"
+    }
+  },
+  "datasetPolicies": {
+    "citizen_travel_rules.json": "critical_legal",
+    "travel_documents.json": "critical_legal",
+    "residency_exit_return_rules.json": "critical_legal",
+    "visa_entry_rules.json": "critical_legal",
+    "transit_rules.json": "critical_legal",
+    "border_crossings.json": "critical_live",
+    "vehicle_rules.json": "critical_vehicle_customs",
+    "customs_rules.json": "critical_vehicle_customs",
+    "legal_routes.json": "critical_live",
+    "fees_costs.json": "official_fee",
+    "emergency_contacts.json": "emergency_contact",
+    "embassies_consulates.json": "consular_contact",
+    "culture_customs.json": "culture_guidance",
+    "daily_life.json": "daily_life_dynamic"
+  },
+  "finalGreenPolicy": {
+    "allCriticalRulesMustPass": true,
+    "allCriticalRulesMustBeWithinFreshnessWindow": true,
+    "unresolvedOfficialConflictBlocksGreen": true,
+    "temporarilyUnreachableOfficialSourceBlocksGreenIfNoSecondCurrentPrimarySource": true,
+    "unknownRuleBlocksGreen": true,
+    "cachedRuleCanGuideButCannotOverrideNewerOfficialSource": true,
+    "recheckBeforeDepartureHours": 24
+  },
+  "updateWorkflow": [
+    "detect_source_change",
+    "fetch_official_source",
+    "compare_effective_date_and_scope",
+    "update_source_registry",
+    "update_atomic_rule",
+    "run_json_schema_validation",
+    "run_cross_reference_validation",
+    "run_acceptance_tests",
+    "recalculate_saved_trips",
+    "publish_new_manifest_only_if_all_blocking_tests_pass"
+  ]
+}
