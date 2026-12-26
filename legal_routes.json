@@ -1,0 +1,3881 @@
+{
+ "schemaVersion": 1,
+ "datasetVersion": "2.3.0",
+ "datasetId": "mabar_legal_routes",
+ "generatedAt": "2026-11-29",
+ "requiresDatasets": {
+  "countries": "countries.json",
+  "citizenTravelRules": "citizen_travel_rules.json",
+  "residencyExitReturnRules": "residency_exit_return_rules.json",
+  "visaEntryRules": "visa_entry_rules.json",
+  "transitRules": "transit_rules.json",
+  "borderCrossings": "border_crossings.json",
+  "vehicleRules": "vehicle_rules.json",
+  "travelDocuments": "travel_documents.json",
+  "customsRules": "customs_rules.json",
+  "sourcesRegistry": "sources_registry_v2_0.json"
+ },
+ "app": {
+  "nameAr": "مَعبَر",
+  "taglineAr": "اعرف قبل أن تعبر"
+ },
+ "principleAr": "لا يوجد مسار صالح لمجرد أن الطريق مفتوح؛ يجب أن يكون الشخص والمركبة والوثائق وكل معبر في المسار صالحًا في الوقت نفسه.",
+ "secondaryPrinciplesAr": [
+  "صلاحية الدولة لا تعني صلاحية المنفذ.",
+  "صلاحية التأشيرة لا تعني أنها صالحة لكل وسيلة دخول.",
+  "أهلية المسافر لا تعني أهلية المركبة.",
+  "المسار الخارج يجب ألا يُعتمد دون حساب العودة."
+ ],
+ "safetyPolicy": {
+  "neverTreatRoadAdjacencyAsLegalEligibility": true,
+  "neverTreatOpenBorderAsNationalityEligibility": true,
+  "neverTreatVisaExistenceAsPortEligibility": true,
+  "neverReturnReadyWithCriticalUnconfirmedRule": true,
+  "liveRecheckRequiredBeforeFinalReadyStatus": true
+ },
+ "statusModel": {
+  "ready": {
+   "ui": "✅",
+   "nameAr": "جاهزة",
+   "conditions": [
+    "all_blocking_checks_pass",
+    "no_unresolved_official_conflict",
+    "no_stale_critical_rule",
+    "all_ports_operationally_rechecked",
+    "traveler_vehicle_companions_and_return_all_pass"
+   ]
+  },
+  "conditional": {
+   "ui": "🟠",
+   "nameAr": "ممكنة بشروط",
+   "conditions": [
+    "no_hard_block",
+    "one_or_more_confirmed_requirements_remain_to_be_completed"
+   ]
+  },
+  "blocked": {
+   "ui": "🔴",
+   "nameAr": "غير متاحة",
+   "conditions": [
+    "at_least_one_verified_hard_block"
+   ]
+  },
+  "unconfirmed": {
+   "ui": "⚠️",
+   "nameAr": "لا يمكن تأكيدها رسميًا",
+   "conditions": [
+    "critical_rule_missing_or_conflicting_or_not_current"
+   ]
+  }
+ },
+ "evaluationPipeline": [
+  {
+   "order": 1,
+   "engine": "citizen_travel_rules",
+   "check": "nationality_country_permission",
+   "blocking": true,
+   "messageAr": "هل قانون دولة جنسية المسافر يسمح بالرحلة إلى هذه الوجهة/دولة العبور؟"
+  },
+  {
+   "order": 2,
+   "engine": "citizen_travel_rules",
+   "check": "age_and_travel_permission",
+   "blocking": true,
+   "messageAr": "هل يحتاج المسافر تصريح سفر بسبب العمر أو الوجهة؟"
+  },
+  {
+   "order": 3,
+   "engine": "travel_documents",
+   "check": "travel_document_acceptance",
+   "blocking": true,
+   "messageAr": "هل وثيقة السفر المختارة مقبولة لهذه الدولة وهذا المنفذ؟"
+  },
+  {
+   "order": 4,
+   "engine": "residency_exit_return_rules",
+   "check": "residence_exit_and_return",
+   "blocking": true,
+   "messageAr": "هل يستطيع المقيم مغادرة بلد الإقامة والعودة إليه في تاريخ الرحلة؟"
+  },
+  {
+   "order": 5,
+   "engine": "visa_entry_rules",
+   "check": "destination_entry",
+   "blocking": true,
+   "messageAr": "هل يسمح بلد الوجهة بالدخول بهذه الجنسية/الإقامة/الوثيقة؟"
+  },
+  {
+   "order": 6,
+   "engine": "transit_rules",
+   "check": "each_transit_country",
+   "blocking": true,
+   "messageAr": "هل كل دولة عبور تسمح بهذه الصورة من العبور؟"
+  },
+  {
+   "order": 7,
+   "engine": "border_crossings",
+   "check": "specific_port_and_transport_mode",
+   "blocking": true,
+   "messageAr": "هل المنفذ المحدد يعمل وهل طريقة العبور مقبولة؟"
+  },
+  {
+   "order": 8,
+   "engine": "vehicle_rules",
+   "check": "vehicle_per_leg",
+   "blocking": true,
+   "messageAr": "هل المركبة نفسها مؤهلة لكل دولة ومنفذ في المسار؟"
+  },
+  {
+   "order": 9,
+   "engine": "companions",
+   "check": "each_companion_independently",
+   "blocking": true,
+   "messageAr": "هل كل مرافق مؤهل بصورة مستقلة؟"
+  },
+  {
+   "order": 10,
+   "engine": "return_route",
+   "check": "return_leg_and_reentry",
+   "blocking": true,
+   "messageAr": "هل رحلة العودة وكل إعادة دخول ممكنة؟"
+  },
+  {
+   "order": 11,
+   "engine": "freshness",
+   "check": "all_critical_rules_current",
+   "blocking": true,
+   "messageAr": "هل جميع القواعد الحرجة حديثة ومتحققًا منها رسميًا؟"
+  }
+ ],
+ "firstBlockingPoint": {
+  "enabled": true,
+  "algorithm": "evaluate_pipeline_in_order_then_legs_in_travel_order",
+  "returnObjectFields": [
+   "pipelineOrder",
+   "legIndex",
+   "countryCode",
+   "borderCrossingId",
+   "ruleId",
+   "status",
+   "titleAr",
+   "reasonAr",
+   "requiredAction",
+   "sourceIds",
+   "lastVerified"
+  ],
+  "ruleAr": "يعرض للمستخدم أول عائق مؤثر في ترتيب الرحلة، مع إبقاء بقية النتائج محسوبة في الخلفية حتى يمكن اقتراح بديل قانوني."
+ },
+ "routeGeneration": {
+  "strategy": "runtime_breadth_first_verified_crossing_graph",
+  "maxLegs": 8,
+  "maxCandidateRoutes": 12,
+  "cyclePolicy": "country_simple_paths_only",
+  "ranking": "fewest_legs_first",
+  "restrictedCrossingPolicy": "exclude_restricted_humanitarian_and_closed_from_normal_route_discovery",
+  "permissionPolicy": "graph_connectivity_never_implies_entry_or_vehicle_permission",
+  "modes": [
+   "private_vehicle",
+   "vehicle_ferry_when_crossing_explicitly_supports_private_vehicle"
+  ]
+ },
+ "graph": {
+  "countriesIndexed": 250,
+  "borderObjectsUsed": 36,
+  "directedEdges": [
+   {
+    "borderCrossingId": "bc_sa_bh_king_fahd_causeway",
+    "crossingNameAr": "جسر الملك فهد",
+    "crossingType": "land_bridge",
+    "transportModes": [
+     "private_vehicle",
+     "bus",
+     "public_transport"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_kfca_live_2026",
+     "src_sa_zatca_land_ports_transit_list"
+    ],
+    "fromCountry": "SA",
+    "toCountry": "BH"
+   },
+   {
+    "borderCrossingId": "bc_sa_bh_king_fahd_causeway",
+    "crossingNameAr": "جسر الملك فهد",
+    "crossingType": "land_bridge",
+    "transportModes": [
+     "private_vehicle",
+     "bus",
+     "public_transport"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_kfca_live_2026",
+     "src_sa_zatca_land_ports_transit_list"
+    ],
+    "fromCountry": "BH",
+    "toCountry": "SA"
+   },
+   {
+    "borderCrossingId": "bc_sa_kw_khafji_nuwaiseeb",
+    "crossingNameAr": "الخفجي / النويصيب",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_kw_customs_nuwaiseeb_2026",
+     "src_sa_zatca_land_ports_transit_list"
+    ],
+    "fromCountry": "SA",
+    "toCountry": "KW"
+   },
+   {
+    "borderCrossingId": "bc_sa_kw_khafji_nuwaiseeb",
+    "crossingNameAr": "الخفجي / النويصيب",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_kw_customs_nuwaiseeb_2026",
+     "src_sa_zatca_land_ports_transit_list"
+    ],
+    "fromCountry": "KW",
+    "toCountry": "SA"
+   },
+   {
+    "borderCrossingId": "bc_sa_kw_ruqai_salmi",
+    "crossingNameAr": "الرقعي / السالمي",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_infrastructure_and_passenger_role_confirmed",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_sa_zatca_report_2025_land_ports",
+     "src_sa_zatca_land_ports_transit_list"
+    ],
+    "fromCountry": "SA",
+    "toCountry": "KW"
+   },
+   {
+    "borderCrossingId": "bc_sa_kw_ruqai_salmi",
+    "crossingNameAr": "الرقعي / السالمي",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_infrastructure_and_passenger_role_confirmed",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_sa_zatca_report_2025_land_ports",
+     "src_sa_zatca_land_ports_transit_list"
+    ],
+    "fromCountry": "KW",
+    "toCountry": "SA"
+   },
+   {
+    "borderCrossingId": "bc_kw_iq_abdali_safwan",
+    "crossingNameAr": "العبدلي / سفوان",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "reopened_active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_kw_customs_abdali_20260723",
+     "src_iq_ina_abdali_reopen_20260726"
+    ],
+    "fromCountry": "KW",
+    "toCountry": "IQ"
+   },
+   {
+    "borderCrossingId": "bc_kw_iq_abdali_safwan",
+    "crossingNameAr": "العبدلي / سفوان",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "reopened_active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_kw_customs_abdali_20260723",
+     "src_iq_ina_abdali_reopen_20260726"
+    ],
+    "fromCountry": "IQ",
+    "toCountry": "KW"
+   },
+   {
+    "borderCrossingId": "bc_sa_iq_jadidat_arar_arar",
+    "crossingNameAr": "جديدة عرعر / عرعر",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_sa_zatca_jadidat_arar_hajj_20260426",
+     "src_iq_ina_arar_20260308",
+     "src_sa_zatca_land_ports_transit_list"
+    ],
+    "fromCountry": "SA",
+    "toCountry": "IQ"
+   },
+   {
+    "borderCrossingId": "bc_sa_iq_jadidat_arar_arar",
+    "crossingNameAr": "جديدة عرعر / عرعر",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_sa_zatca_jadidat_arar_hajj_20260426",
+     "src_iq_ina_arar_20260308",
+     "src_sa_zatca_land_ports_transit_list"
+    ],
+    "fromCountry": "IQ",
+    "toCountry": "SA"
+   },
+   {
+    "borderCrossingId": "bc_sa_jo_haditha_omari",
+    "crossingNameAr": "الحديثة / العمري",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_current_official_center_and_port_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_jo_customs_omari",
+     "src_sa_zatca_land_ports_transit_list"
+    ],
+    "fromCountry": "SA",
+    "toCountry": "JO"
+   },
+   {
+    "borderCrossingId": "bc_sa_jo_haditha_omari",
+    "crossingNameAr": "الحديثة / العمري",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_current_official_center_and_port_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_jo_customs_omari",
+     "src_sa_zatca_land_ports_transit_list"
+    ],
+    "fromCountry": "JO",
+    "toCountry": "SA"
+   },
+   {
+    "borderCrossingId": "bc_sa_jo_halat_ammar_mudawwara",
+    "crossingNameAr": "حالة عمار / المدورة",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_current_official_center_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_jo_customs_mudawwara",
+     "src_sa_zatca_report_2025_land_ports"
+    ],
+    "fromCountry": "SA",
+    "toCountry": "JO"
+   },
+   {
+    "borderCrossingId": "bc_sa_jo_halat_ammar_mudawwara",
+    "crossingNameAr": "حالة عمار / المدورة",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_current_official_center_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_jo_customs_mudawwara",
+     "src_sa_zatca_report_2025_land_ports"
+    ],
+    "fromCountry": "JO",
+    "toCountry": "SA"
+   },
+   {
+    "borderCrossingId": "bc_sa_jo_durra",
+    "crossingNameAr": "الدرة",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_jo_customs_durra_2026"
+    ],
+    "fromCountry": "SA",
+    "toCountry": "JO"
+   },
+   {
+    "borderCrossingId": "bc_sa_jo_durra",
+    "crossingNameAr": "الدرة",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_jo_customs_durra_2026"
+    ],
+    "fromCountry": "JO",
+    "toCountry": "SA"
+   },
+   {
+    "borderCrossingId": "bc_jo_iq_karamah_trebil",
+    "crossingNameAr": "الكرامة / طريبيل",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_current_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_jo_customs_karamah",
+     "src_iq_ina_trebil_2026"
+    ],
+    "fromCountry": "JO",
+    "toCountry": "IQ"
+   },
+   {
+    "borderCrossingId": "bc_jo_iq_karamah_trebil",
+    "crossingNameAr": "الكرامة / طريبيل",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_current_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_jo_customs_karamah",
+     "src_iq_ina_trebil_2026"
+    ],
+    "fromCountry": "IQ",
+    "toCountry": "JO"
+   },
+   {
+    "borderCrossingId": "bc_ae_om_hatta_wajajah",
+    "crossingNameAr": "حتا / الوجاجة",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_ae_dubai_customs_hatta_2026",
+     "src_om_rop_land_border_posts_2026"
+    ],
+    "fromCountry": "AE",
+    "toCountry": "OM"
+   },
+   {
+    "borderCrossingId": "bc_ae_om_hatta_wajajah",
+    "crossingNameAr": "حتا / الوجاجة",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_ae_dubai_customs_hatta_2026",
+     "src_om_rop_land_border_posts_2026"
+    ],
+    "fromCountry": "OM",
+    "toCountry": "AE"
+   },
+   {
+    "borderCrossingId": "bc_iq_tr_ibrahim_khalil_habur",
+    "crossingNameAr": "إبراهيم الخليل / هابور",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_tr_trade_habur_2026"
+    ],
+    "fromCountry": "IQ",
+    "toCountry": "TR"
+   },
+   {
+    "borderCrossingId": "bc_iq_tr_ibrahim_khalil_habur",
+    "crossingNameAr": "إبراهيم الخليل / هابور",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_tr_trade_habur_2026"
+    ],
+    "fromCountry": "TR",
+    "toCountry": "IQ"
+   },
+   {
+    "borderCrossingId": "bc_ae_om_khatmat_malaha",
+    "crossingNameAr": "خطمة ملاحة",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_ae_sharjah_khatmat_malaha_2026",
+     "src_om_customs_khatmat_malaha_2026"
+    ],
+    "fromCountry": "AE",
+    "toCountry": "OM"
+   },
+   {
+    "borderCrossingId": "bc_ae_om_khatmat_malaha",
+    "crossingNameAr": "خطمة ملاحة",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_ae_sharjah_khatmat_malaha_2026",
+     "src_om_customs_khatmat_malaha_2026"
+    ],
+    "fromCountry": "OM",
+    "toCountry": "AE"
+   },
+   {
+    "borderCrossingId": "bc_ae_om_mezyad_hafeet",
+    "crossingNameAr": "مزيد / حفيت",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "documented_customs_crossing",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_ae_ad_customs_land_centres_2026",
+     "src_om_customs_hafeet_2026"
+    ],
+    "fromCountry": "AE",
+    "toCountry": "OM"
+   },
+   {
+    "borderCrossingId": "bc_ae_om_mezyad_hafeet",
+    "crossingNameAr": "مزيد / حفيت",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "documented_customs_crossing",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_ae_ad_customs_land_centres_2026",
+     "src_om_customs_hafeet_2026"
+    ],
+    "fromCountry": "OM",
+    "toCountry": "AE"
+   },
+   {
+    "borderCrossingId": "bc_sa_qa_salwa_abu_samra",
+    "crossingNameAr": "سلوى / أبو سمرة",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus",
+     "public_transport"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_qa_moi_abu_samra_2026",
+     "src_sa_zatca_land_ports_transit_list"
+    ],
+    "fromCountry": "SA",
+    "toCountry": "QA"
+   },
+   {
+    "borderCrossingId": "bc_sa_qa_salwa_abu_samra",
+    "crossingNameAr": "سلوى / أبو سمرة",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus",
+     "public_transport"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_qa_moi_abu_samra_2026",
+     "src_sa_zatca_land_ports_transit_list"
+    ],
+    "fromCountry": "QA",
+    "toCountry": "SA"
+   },
+   {
+    "borderCrossingId": "bc_sa_om_rub_al_khali",
+    "crossingNameAr": "الربع الخالي",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_sa_zatca_rub_al_khali_2021"
+    ],
+    "fromCountry": "SA",
+    "toCountry": "OM"
+   },
+   {
+    "borderCrossingId": "bc_sa_om_rub_al_khali",
+    "crossingNameAr": "الربع الخالي",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_sa_zatca_rub_al_khali_2021"
+    ],
+    "fromCountry": "OM",
+    "toCountry": "SA"
+   },
+   {
+    "borderCrossingId": "bc_sa_ae_batha_ghuwaifat",
+    "crossingNameAr": "البطحاء / الغويفات",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_sa_zatca_batha_2026",
+     "src_ae_adcustoms_ghuwaifat_2026"
+    ],
+    "fromCountry": "SA",
+    "toCountry": "AE"
+   },
+   {
+    "borderCrossingId": "bc_sa_ae_batha_ghuwaifat",
+    "crossingNameAr": "البطحاء / الغويفات",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_sa_zatca_batha_2026",
+     "src_ae_adcustoms_ghuwaifat_2026"
+    ],
+    "fromCountry": "AE",
+    "toCountry": "SA"
+   },
+   {
+    "borderCrossingId": "bc_iq_ir_shalamcheh",
+    "crossingNameAr": "الشلامجة / شلمچه",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "needs_official_confirmation",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_iq_ina_iran_passenger_ports_2026"
+    ],
+    "fromCountry": "IQ",
+    "toCountry": "IR"
+   },
+   {
+    "borderCrossingId": "bc_iq_ir_shalamcheh",
+    "crossingNameAr": "الشلامجة / شلمچه",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "needs_official_confirmation",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_iq_ina_iran_passenger_ports_2026"
+    ],
+    "fromCountry": "IR",
+    "toCountry": "IQ"
+   },
+   {
+    "borderCrossingId": "bc_iq_ir_zurbatiyah_mehran",
+    "crossingNameAr": "زرباطية / مهران",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_iq_ina_iran_passenger_ports_2026"
+    ],
+    "fromCountry": "IQ",
+    "toCountry": "IR"
+   },
+   {
+    "borderCrossingId": "bc_iq_ir_zurbatiyah_mehran",
+    "crossingNameAr": "زرباطية / مهران",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_iq_ina_iran_passenger_ports_2026"
+    ],
+    "fromCountry": "IR",
+    "toCountry": "IQ"
+   },
+   {
+    "borderCrossingId": "bc_iq_ir_al_shib_chazabeh",
+    "crossingNameAr": "الشيب / چذابة",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_iq_ina_iran_passenger_ports_2026"
+    ],
+    "fromCountry": "IQ",
+    "toCountry": "IR"
+   },
+   {
+    "borderCrossingId": "bc_iq_ir_al_shib_chazabeh",
+    "crossingNameAr": "الشيب / چذابة",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_iq_ina_iran_passenger_ports_2026"
+    ],
+    "fromCountry": "IR",
+    "toCountry": "IQ"
+   },
+   {
+    "borderCrossingId": "bc_iq_ir_mundhiriya_khosravi",
+    "crossingNameAr": "المنذرية / خسروي",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_iq_ina_mundhiriya_2026"
+    ],
+    "fromCountry": "IQ",
+    "toCountry": "IR"
+   },
+   {
+    "borderCrossingId": "bc_iq_ir_mundhiriya_khosravi",
+    "crossingNameAr": "المنذرية / خسروي",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_iq_ina_mundhiriya_2026"
+    ],
+    "fromCountry": "IR",
+    "toCountry": "IQ"
+   },
+   {
+    "borderCrossingId": "bc_iq_ir_mandali_sumar",
+    "crossingNameAr": "مندلي / سومار",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "needs_official_confirmation",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_iq_ina_mandali_mundhiriya_2026"
+    ],
+    "fromCountry": "IQ",
+    "toCountry": "IR"
+   },
+   {
+    "borderCrossingId": "bc_iq_ir_mandali_sumar",
+    "crossingNameAr": "مندلي / سومار",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "needs_official_confirmation",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_iq_ina_mandali_mundhiriya_2026"
+    ],
+    "fromCountry": "IR",
+    "toCountry": "IQ"
+   },
+   {
+    "borderCrossingId": "bc_iq_ir_haji_omran_tamarchin",
+    "crossingNameAr": "حاجي عمران / تمرچين",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_erbil_haji_omran_2026",
+     "src_krg_iran_official_crossings"
+    ],
+    "fromCountry": "IQ",
+    "toCountry": "IR"
+   },
+   {
+    "borderCrossingId": "bc_iq_ir_haji_omran_tamarchin",
+    "crossingNameAr": "حاجي عمران / تمرچين",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_erbil_haji_omran_2026",
+     "src_krg_iran_official_crossings"
+    ],
+    "fromCountry": "IR",
+    "toCountry": "IQ"
+   },
+   {
+    "borderCrossingId": "bc_iq_ir_bashmakh",
+    "crossingNameAr": "باشماخ / مريوان",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_krg_iran_official_crossings"
+    ],
+    "fromCountry": "IQ",
+    "toCountry": "IR"
+   },
+   {
+    "borderCrossingId": "bc_iq_ir_bashmakh",
+    "crossingNameAr": "باشماخ / مريوان",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_krg_iran_official_crossings"
+    ],
+    "fromCountry": "IR",
+    "toCountry": "IQ"
+   },
+   {
+    "borderCrossingId": "bc_iq_ir_parviz_khan",
+    "crossingNameAr": "برويزخان / قصر شيرين",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_krg_iran_official_crossings"
+    ],
+    "fromCountry": "IQ",
+    "toCountry": "IR"
+   },
+   {
+    "borderCrossingId": "bc_iq_ir_parviz_khan",
+    "crossingNameAr": "برويزخان / قصر شيرين",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_krg_iran_official_crossings"
+    ],
+    "fromCountry": "IR",
+    "toCountry": "IQ"
+   },
+   {
+    "borderCrossingId": "bc_iq_ir_qaladiza_sardasht",
+    "crossingNameAr": "قلعة دزة / سردشت",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "needs_official_confirmation",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_krg_iran_official_crossings"
+    ],
+    "fromCountry": "IQ",
+    "toCountry": "IR"
+   },
+   {
+    "borderCrossingId": "bc_iq_ir_qaladiza_sardasht",
+    "crossingNameAr": "قلعة دزة / سردشت",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "needs_official_confirmation",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_krg_iran_official_crossings"
+    ],
+    "fromCountry": "IR",
+    "toCountry": "IQ"
+   },
+   {
+    "borderCrossingId": "bc_iq_sy_alqaim_albukamal",
+    "crossingNameAr": "القائم / البوكمال",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "needs_official_confirmation",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_iq_ina_syria_ports_2026"
+    ],
+    "fromCountry": "IQ",
+    "toCountry": "SY"
+   },
+   {
+    "borderCrossingId": "bc_iq_sy_alqaim_albukamal",
+    "crossingNameAr": "القائم / البوكمال",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "needs_official_confirmation",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_iq_ina_syria_ports_2026"
+    ],
+    "fromCountry": "SY",
+    "toCountry": "IQ"
+   },
+   {
+    "borderCrossingId": "bc_iq_sy_rabia_yarubiyah",
+    "crossingNameAr": "ربيعة / اليعربية",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "needs_official_confirmation",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_iq_ina_rabia_2026",
+     "src_iq_ina_syria_ports_2026"
+    ],
+    "fromCountry": "IQ",
+    "toCountry": "SY"
+   },
+   {
+    "borderCrossingId": "bc_iq_sy_rabia_yarubiyah",
+    "crossingNameAr": "ربيعة / اليعربية",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "needs_official_confirmation",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_iq_ina_rabia_2026",
+     "src_iq_ina_syria_ports_2026"
+    ],
+    "fromCountry": "SY",
+    "toCountry": "IQ"
+   },
+   {
+    "borderCrossingId": "bc_iq_sy_walid_tanf",
+    "crossingNameAr": "الوليد / التنف",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "needs_official_confirmation",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_iq_ina_syria_ports_2026"
+    ],
+    "fromCountry": "IQ",
+    "toCountry": "SY"
+   },
+   {
+    "borderCrossingId": "bc_iq_sy_walid_tanf",
+    "crossingNameAr": "الوليد / التنف",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "needs_official_confirmation",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_iq_ina_syria_ports_2026"
+    ],
+    "fromCountry": "SY",
+    "toCountry": "IQ"
+   },
+   {
+    "borderCrossingId": "bc_sa_ye_tuwal_haradh",
+    "crossingNameAr": "الطوال / حرض",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "needs_official_confirmation",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_sa_zatca_procurement_ports_2026"
+    ],
+    "fromCountry": "SA",
+    "toCountry": "YE"
+   },
+   {
+    "borderCrossingId": "bc_sa_ye_tuwal_haradh",
+    "crossingNameAr": "الطوال / حرض",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "needs_official_confirmation",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_sa_zatca_procurement_ports_2026"
+    ],
+    "fromCountry": "YE",
+    "toCountry": "SA"
+   },
+   {
+    "borderCrossingId": "bc_sa_ye_wadiah_alabr",
+    "crossingNameAr": "الوديعة / العبر",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "needs_official_confirmation",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_sa_zatca_ports_2026",
+     "src_sa_zatca_procurement_ports_2026"
+    ],
+    "fromCountry": "SA",
+    "toCountry": "YE"
+   },
+   {
+    "borderCrossingId": "bc_sa_ye_wadiah_alabr",
+    "crossingNameAr": "الوديعة / العبر",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "needs_official_confirmation",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_sa_zatca_ports_2026",
+     "src_sa_zatca_procurement_ports_2026"
+    ],
+    "fromCountry": "YE",
+    "toCountry": "SA"
+   },
+   {
+    "borderCrossingId": "bc_sa_ye_khadra_albuqa",
+    "crossingNameAr": "الخضراء / البقع",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "needs_official_confirmation",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_sa_zatca_ports_2026",
+     "src_sa_zatca_procurement_ports_2026"
+    ],
+    "fromCountry": "SA",
+    "toCountry": "YE"
+   },
+   {
+    "borderCrossingId": "bc_sa_ye_khadra_albuqa",
+    "crossingNameAr": "الخضراء / البقع",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "needs_official_confirmation",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_sa_zatca_ports_2026",
+     "src_sa_zatca_procurement_ports_2026"
+    ],
+    "fromCountry": "YE",
+    "toCountry": "SA"
+   },
+   {
+    "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+    "crossingNameAr": "نويبع / العقبة (عبّارة)",
+    "crossingType": "sea_ferry",
+    "transportModes": [
+     "passenger_ferry",
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_abm_aqaba_nuweiba_passenger_vehicle_20260922",
+     "src_eg_mts_nuweiba_port_20260922"
+    ],
+    "fromCountry": "EG",
+    "toCountry": "JO"
+   },
+   {
+    "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+    "crossingNameAr": "نويبع / العقبة (عبّارة)",
+    "crossingType": "sea_ferry",
+    "transportModes": [
+     "passenger_ferry",
+     "private_vehicle",
+     "bus"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_abm_aqaba_nuweiba_passenger_vehicle_20260922",
+     "src_eg_mts_nuweiba_port_20260922"
+    ],
+    "fromCountry": "JO",
+    "toCountry": "EG"
+   },
+   {
+    "borderCrossingId": "bc_eg_sa_safaga_neom_ferry",
+    "crossingNameAr": "سفاجا / نيوم (عبّارة)",
+    "crossingType": "sea_ferry",
+    "transportModes": [
+     "passenger_ferry"
+    ],
+    "operationalStatus": "limited_passenger_service_confirmed",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_eg_sa_safaga_neom_ferry_20260519"
+    ],
+    "fromCountry": "EG",
+    "toCountry": "SA"
+   },
+   {
+    "borderCrossingId": "bc_eg_sa_safaga_neom_ferry",
+    "crossingNameAr": "سفاجا / نيوم (عبّارة)",
+    "crossingType": "sea_ferry",
+    "transportModes": [
+     "passenger_ferry"
+    ],
+    "operationalStatus": "limited_passenger_service_confirmed",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_eg_sa_safaga_neom_ferry_20260519"
+    ],
+    "fromCountry": "SA",
+    "toCountry": "EG"
+   },
+   {
+    "borderCrossingId": "bc_eg_ps_rafah",
+    "crossingNameAr": "رفح",
+    "crossingType": "land_border",
+    "transportModes": [
+     "special_authorized_passenger"
+    ],
+    "operationalStatus": "restricted_not_general_travel",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_eg_rafah_status_20260917"
+    ],
+    "fromCountry": "EG",
+    "toCountry": "PS"
+   },
+   {
+    "borderCrossingId": "bc_eg_ps_rafah",
+    "crossingNameAr": "رفح",
+    "crossingType": "land_border",
+    "transportModes": [
+     "special_authorized_passenger"
+    ],
+    "operationalStatus": "restricted_not_general_travel",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_eg_rafah_status_20260917"
+    ],
+    "fromCountry": "PS",
+    "toCountry": "EG"
+   },
+   {
+    "borderCrossingId": "bc_jo_sy_jaber_nasib",
+    "crossingNameAr": "جابر / نصيب",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus",
+     "public_transport"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_jo_jaber_passengers_20260915"
+    ],
+    "fromCountry": "JO",
+    "toCountry": "SY"
+   },
+   {
+    "borderCrossingId": "bc_jo_sy_jaber_nasib",
+    "crossingNameAr": "جابر / نصيب",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus",
+     "public_transport"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_jo_jaber_passengers_20260915"
+    ],
+    "fromCountry": "SY",
+    "toCountry": "JO"
+   },
+   {
+    "borderCrossingId": "bc_sy_lb_jdeidet_yabous_masnaa",
+    "crossingNameAr": "جديدة يابوس / المصنع",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus",
+     "public_transport"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_sy_lb_jdeidet_yabous_20260802"
+    ],
+    "fromCountry": "SY",
+    "toCountry": "LB"
+   },
+   {
+    "borderCrossingId": "bc_sy_lb_jdeidet_yabous_masnaa",
+    "crossingNameAr": "جديدة يابوس / المصنع",
+    "crossingType": "land_border",
+    "transportModes": [
+     "private_vehicle",
+     "bus",
+     "public_transport"
+    ],
+    "operationalStatus": "active_as_of_last_official_evidence",
+    "requiresLiveCheckBeforeTrip": true,
+    "eligibilityStatus": "must_be_computed_for_traveler_and_vehicle",
+    "sourceIds": [
+     "src_sy_lb_jdeidet_yabous_20260802"
+    ],
+    "fromCountry": "LB",
+    "toCountry": "SY"
+   }
+  ]
+ },
+ "routeTemplates": [
+  {
+   "id": "route_bh_iq_via_kw",
+   "nameAr": "البحرين → السعودية → الكويت → العراق",
+   "originCountry": "BH",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "BH",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_bh_king_fahd_causeway"
+    },
+    {
+     "from": "SA",
+     "to": "KW",
+     "borderCrossingId": "bc_sa_kw_khafji_nuwaiseeb"
+    },
+    {
+     "from": "KW",
+     "to": "IQ",
+     "borderCrossingId": "bc_kw_iq_abdali_safwan"
+    }
+   ],
+   "knownCriticalChecks": [
+    {
+     "ruleId": "ver_kw_iq_gcc_resident_land_guard",
+     "reasonAr": "العراقي المقيم في الخليج يحتاج سمة دخول كويتية صالحة قبل دخول الكويت برًا؛ هذه متطلب معروف وليست فجوة معلومات عامة."
+    }
+   ],
+   "routeVerdictPolicy": "possible_with_conditions_when_required_visas_and_vehicle_documents_are_satisfied",
+   "currentReferenceStatus": "possible_with_known_document_conditions"
+  },
+  {
+   "id": "route_bh_iq_via_arar",
+   "nameAr": "البحرين → السعودية → العراق عبر جديدة عرعر",
+   "originCountry": "BH",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "BH",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_bh_king_fahd_causeway"
+    },
+    {
+     "from": "SA",
+     "to": "IQ",
+     "borderCrossingId": "bc_sa_iq_jadidat_arar_arar"
+    }
+   ],
+   "knownCriticalChecks": [
+    {
+     "ruleId": "ver_sa_tourist_evisa_gcc_residents",
+     "reasonAr": "أهلية مقيم الخليج لمسار التأشيرة السعودية لا تعني تلقائيًا قبول الدخول البري بالمنفذ المختار."
+    },
+    {
+     "ruleId": "tr_sa_land_transit_requires_land_visa_check",
+     "reasonAr": "إذا كان المستخدم يعبر السعودية برًا إلى العراق فيجب فحص مسار العبور البري/الدخول الصحيح."
+    },
+    {
+     "ruleId": "veh_sa_departing_neighbor_non_gcc_cpd_or_triptyque",
+     "reasonAr": "المركبة السعودية المغادرة لدولة مجاورة غير خليجية لها متطلبات جمركية مستقلة؛ المركبة البحرينية أو غير السعودية تحتاج قواعدها الخاصة أيضًا."
+    }
+   ],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "preferred_fallback_candidate_when_kw_leg_is_unavailable_but_requires_sa_land_and_vehicle_checks"
+  },
+  {
+   "id": "route_bh_iq_via_jo",
+   "nameAr": "البحرين → السعودية → الأردن → العراق",
+   "originCountry": "BH",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "BH",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_bh_king_fahd_causeway"
+    },
+    {
+     "from": "SA",
+     "to": "JO",
+     "borderCrossingId": "bc_sa_jo_haditha_omari"
+    },
+    {
+     "from": "JO",
+     "to": "IQ",
+     "borderCrossingId": "bc_jo_iq_karamah_trebil"
+    }
+   ],
+   "knownCriticalChecks": [
+    {
+     "ruleId": "ver_jo_iq_prior_approval",
+     "reasonAr": "العراقي يحتاج في الأصل موافقة مسبقة للأردن ما لم ينطبق استثناء رسمي."
+    },
+    {
+     "ruleId": "ver_jo_restricted_nationality_evisa_exception",
+     "reasonAr": "قد توجد أهلية لمسار إلكتروني إذا تحققت شروط الإقامة/التأشيرة المؤهلة."
+    },
+    {
+     "ruleId": "veh_jo_foreign_core_temp_entry",
+     "reasonAr": "دخول المركبة الأجنبية إلى الأردن له شروط تسجيل وتأمين وإدخال مؤقت."
+    }
+   ],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "secondary_fallback_candidate_subject_to_jordan_entry_and_vehicle_rules"
+  },
+  {
+   "id": "route_sa_kw_khafji",
+   "nameAr": "السعودية → الكويت عبر الخفجي/النويصيب",
+   "originCountry": "SA",
+   "destinationCountry": "KW",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "KW",
+     "borderCrossingId": "bc_sa_kw_khafji_nuwaiseeb"
+    }
+   ],
+   "routeVerdictPolicy": "candidate_only_never_preapproved"
+  },
+  {
+   "id": "route_sa_kw_ruqai",
+   "nameAr": "السعودية → الكويت عبر الرقعي/السالمي",
+   "originCountry": "SA",
+   "destinationCountry": "KW",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "KW",
+     "borderCrossingId": "bc_sa_kw_ruqai_salmi"
+    }
+   ],
+   "routeVerdictPolicy": "candidate_only_never_preapproved"
+  },
+  {
+   "id": "route_sa_jo_haditha",
+   "nameAr": "السعودية → الأردن عبر الحديثة/العمري",
+   "originCountry": "SA",
+   "destinationCountry": "JO",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "JO",
+     "borderCrossingId": "bc_sa_jo_haditha_omari"
+    }
+   ],
+   "routeVerdictPolicy": "candidate_only_never_preapproved"
+  },
+  {
+   "id": "route_sa_jo_mudawwara",
+   "nameAr": "السعودية → الأردن عبر حالة عمار/المدورة",
+   "originCountry": "SA",
+   "destinationCountry": "JO",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "JO",
+     "borderCrossingId": "bc_sa_jo_halat_ammar_mudawwara"
+    }
+   ],
+   "routeVerdictPolicy": "candidate_only_never_preapproved"
+  },
+  {
+   "id": "route_jo_iq_karamah_trebil",
+   "nameAr": "الأردن → العراق عبر الكرامة/طريبيل",
+   "originCountry": "JO",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "JO",
+     "to": "IQ",
+     "borderCrossingId": "bc_jo_iq_karamah_trebil"
+    }
+   ],
+   "routeVerdictPolicy": "candidate_only_never_preapproved"
+  },
+  {
+   "id": "route_sa_iq_via_kw",
+   "nameAr": "السعودية → الكويت → العراق",
+   "originCountry": "SA",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "KW",
+     "borderCrossingId": "bc_sa_kw_khafji_nuwaiseeb"
+    },
+    {
+     "from": "KW",
+     "to": "IQ",
+     "borderCrossingId": "bc_kw_iq_abdali_safwan"
+    }
+   ],
+   "knownCriticalChecks": [
+    {
+     "ruleId": "ver_iq_sa_ordinary_passport_visa_required",
+     "reasonAr": "الجواز السعودي العادي يحتاج سمة دخول عراقية مناسبة قبل الرحلة."
+    }
+   ],
+   "routeVerdictPolicy": "possible_with_conditions_when_entry_documents_are_satisfied",
+   "currentReferenceStatus": "land_route_operational_reference_available_subject_to_visa_vehicle_and_live_port_status"
+  },
+  {
+   "id": "route_ae_om_hatta",
+   "nameAr": "الإمارات → عُمان عبر حتا / الوجاجة",
+   "originCountry": "AE",
+   "destinationCountry": "OM",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "AE",
+     "to": "OM",
+     "borderCrossingId": "bc_ae_om_hatta_wajajah"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_om_ae_hatta",
+   "nameAr": "عُمان → الإمارات عبر الوجاجة / حتا",
+   "originCountry": "OM",
+   "destinationCountry": "AE",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "OM",
+     "to": "AE",
+     "borderCrossingId": "bc_ae_om_hatta_wajajah"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_iq_tr_habur",
+   "nameAr": "العراق → تركيا عبر إبراهيم الخليل / هابور",
+   "originCountry": "IQ",
+   "destinationCountry": "TR",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IQ",
+     "to": "TR",
+     "borderCrossingId": "bc_iq_tr_ibrahim_khalil_habur"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_turkey_entry_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_tr_iq_habur",
+   "nameAr": "تركيا → العراق عبر هابور / إبراهيم الخليل",
+   "originCountry": "TR",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "TR",
+     "to": "IQ",
+     "borderCrossingId": "bc_iq_tr_ibrahim_khalil_habur"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_iraq_entry_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_ae_om_khatmat_malaha",
+   "nameAr": "الإمارات → عُمان عبر خطمة ملاحة",
+   "originCountry": "AE",
+   "destinationCountry": "OM",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "AE",
+     "to": "OM",
+     "borderCrossingId": "bc_ae_om_khatmat_malaha"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_om_ae_khatmat_malaha",
+   "nameAr": "عُمان → الإمارات عبر خطمة ملاحة",
+   "originCountry": "OM",
+   "destinationCountry": "AE",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "OM",
+     "to": "AE",
+     "borderCrossingId": "bc_ae_om_khatmat_malaha"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_ae_om_mezyad_hafeet",
+   "nameAr": "الإمارات → عُمان عبر مزيد / حفيت",
+   "originCountry": "AE",
+   "destinationCountry": "OM",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "AE",
+     "to": "OM",
+     "borderCrossingId": "bc_ae_om_mezyad_hafeet"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_om_ae_hafeet_mezyad",
+   "nameAr": "عُمان → الإمارات عبر حفيت / مزيد",
+   "originCountry": "OM",
+   "destinationCountry": "AE",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "OM",
+     "to": "AE",
+     "borderCrossingId": "bc_ae_om_mezyad_hafeet"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_sa_qa_salwa",
+   "nameAr": "السعودية → قطر عبر سلوى / أبو سمرة",
+   "originCountry": "SA",
+   "destinationCountry": "QA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "QA",
+     "borderCrossingId": "bc_sa_qa_salwa_abu_samra"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_qa_sa_abu_samra",
+   "nameAr": "قطر → السعودية عبر أبو سمرة / سلوى",
+   "originCountry": "QA",
+   "destinationCountry": "SA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "QA",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_qa_salwa_abu_samra"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_sa_om_rub_al_khali",
+   "nameAr": "السعودية → عُمان عبر الربع الخالي",
+   "originCountry": "SA",
+   "destinationCountry": "OM",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "OM",
+     "borderCrossingId": "bc_sa_om_rub_al_khali"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_om_sa_rub_al_khali",
+   "nameAr": "عُمان → السعودية عبر الربع الخالي",
+   "originCountry": "OM",
+   "destinationCountry": "SA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "OM",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_om_rub_al_khali"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_sa_ae_batha",
+   "nameAr": "السعودية → الإمارات عبر البطحاء / الغويفات",
+   "originCountry": "SA",
+   "destinationCountry": "AE",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "AE",
+     "borderCrossingId": "bc_sa_ae_batha_ghuwaifat"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_ae_sa_ghuwaifat",
+   "nameAr": "الإمارات → السعودية عبر الغويفات / البطحاء",
+   "originCountry": "AE",
+   "destinationCountry": "SA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "AE",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_ae_batha_ghuwaifat"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_jo_sa_omari",
+   "nameAr": "الأردن → السعودية عبر العمري/الحديثة",
+   "originCountry": "JO",
+   "destinationCountry": "SA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "JO",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_jo_haditha_omari"
+    }
+   ],
+   "routeVerdictPolicy": "candidate_only_never_preapproved"
+  },
+  {
+   "id": "route_jo_sa_mudawwara",
+   "nameAr": "الأردن → السعودية عبر المدورة/حالة عمار",
+   "originCountry": "JO",
+   "destinationCountry": "SA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "JO",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_jo_halat_ammar_mudawwara"
+    }
+   ],
+   "routeVerdictPolicy": "candidate_only_never_preapproved"
+  },
+  {
+   "id": "route_sa_jo_durra",
+   "nameAr": "السعودية → الأردن عبر الدرة",
+   "originCountry": "SA",
+   "destinationCountry": "JO",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "JO",
+     "borderCrossingId": "bc_sa_jo_durra"
+    }
+   ],
+   "routeVerdictPolicy": "candidate_only_never_preapproved"
+  },
+  {
+   "id": "route_jo_sa_durra",
+   "nameAr": "الأردن → السعودية عبر الدرة",
+   "originCountry": "JO",
+   "destinationCountry": "SA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "JO",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_jo_durra"
+    }
+   ],
+   "routeVerdictPolicy": "candidate_only_never_preapproved"
+  },
+  {
+   "id": "route_iq_jo_trebil_karamah",
+   "nameAr": "العراق → الأردن عبر طريبيل/الكرامة",
+   "originCountry": "IQ",
+   "destinationCountry": "JO",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IQ",
+     "to": "JO",
+     "borderCrossingId": "bc_jo_iq_karamah_trebil"
+    }
+   ],
+   "routeVerdictPolicy": "candidate_only_never_preapproved"
+  },
+  {
+   "id": "route_sa_tr_via_kw_iq",
+   "nameAr": "السعودية → الكويت → العراق → تركيا",
+   "originCountry": "SA",
+   "destinationCountry": "TR",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "KW",
+     "borderCrossingId": "bc_sa_kw_khafji_nuwaiseeb"
+    },
+    {
+     "from": "KW",
+     "to": "IQ",
+     "borderCrossingId": "bc_kw_iq_abdali_safwan"
+    },
+    {
+     "from": "IQ",
+     "to": "TR",
+     "borderCrossingId": "bc_iq_tr_ibrahim_khalil_habur"
+    }
+   ],
+   "knownCriticalChecks": [
+    {
+     "ruleId": "tr_kw_non_gcc_land_entry_visa_required",
+     "reasonAr": "دخول الكويت أو عبورها برًا لغير الخليجي يجب أن يُحسم وفق جنسية المسافر وإقامته قبل مواصلة الطريق."
+    },
+    {
+     "ruleId": "veh_iq_cpd_required_private_vehicle",
+     "reasonAr": "دخول المركبة إلى العراق يخضع لمتطلبات الإدخال المؤقت والتربتك/دفتر المرور عند انطباقها."
+    },
+    {
+     "ruleId": "ver_tr_ye_land_prior_visa_required",
+     "reasonAr": "أهلية التأشيرة الإلكترونية التركية المشروطة لا تعني صلاحيتها تلقائيًا للوصول البري؛ شروط المسافر وطريقة الوصول تُفحص مستقلًا."
+    }
+   ],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "evaluate_sequentially_and_stop_at_first_blocker"
+  },
+  {
+   "id": "route_sa_bh_sa_bh_king_fahd_causeway",
+   "nameAr": "المملكة العربية السعودية → البحرين عبر جسر الملك فهد",
+   "originCountry": "SA",
+   "destinationCountry": "BH",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "BH",
+     "borderCrossingId": "bc_sa_bh_king_fahd_causeway"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_bh_sa_sa_bh_king_fahd_causeway",
+   "nameAr": "البحرين → المملكة العربية السعودية عبر جسر الملك فهد",
+   "originCountry": "BH",
+   "destinationCountry": "SA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "BH",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_bh_king_fahd_causeway"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_sa_kw_sa_kw_khafji_nuwaiseeb",
+   "nameAr": "المملكة العربية السعودية → الكويت عبر الخفجي / النويصيب",
+   "originCountry": "SA",
+   "destinationCountry": "KW",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "KW",
+     "borderCrossingId": "bc_sa_kw_khafji_nuwaiseeb"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_kw_sa_sa_kw_khafji_nuwaiseeb",
+   "nameAr": "الكويت → المملكة العربية السعودية عبر الخفجي / النويصيب",
+   "originCountry": "KW",
+   "destinationCountry": "SA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "KW",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_kw_khafji_nuwaiseeb"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_sa_kw_sa_kw_ruqai_salmi",
+   "nameAr": "المملكة العربية السعودية → الكويت عبر الرقعي / السالمي",
+   "originCountry": "SA",
+   "destinationCountry": "KW",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "KW",
+     "borderCrossingId": "bc_sa_kw_ruqai_salmi"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_kw_sa_sa_kw_ruqai_salmi",
+   "nameAr": "الكويت → المملكة العربية السعودية عبر الرقعي / السالمي",
+   "originCountry": "KW",
+   "destinationCountry": "SA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "KW",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_kw_ruqai_salmi"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_kw_iq_kw_iq_abdali_safwan",
+   "nameAr": "الكويت → العراق عبر العبدلي / سفوان",
+   "originCountry": "KW",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "KW",
+     "to": "IQ",
+     "borderCrossingId": "bc_kw_iq_abdali_safwan"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_iq_kw_kw_iq_abdali_safwan",
+   "nameAr": "العراق → الكويت عبر العبدلي / سفوان",
+   "originCountry": "IQ",
+   "destinationCountry": "KW",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IQ",
+     "to": "KW",
+     "borderCrossingId": "bc_kw_iq_abdali_safwan"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_sa_iq_sa_iq_jadidat_arar_arar",
+   "nameAr": "المملكة العربية السعودية → العراق عبر جديدة عرعر / عرعر",
+   "originCountry": "SA",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "IQ",
+     "borderCrossingId": "bc_sa_iq_jadidat_arar_arar"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_iq_sa_sa_iq_jadidat_arar_arar",
+   "nameAr": "العراق → المملكة العربية السعودية عبر جديدة عرعر / عرعر",
+   "originCountry": "IQ",
+   "destinationCountry": "SA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IQ",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_iq_jadidat_arar_arar"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_sa_jo_sa_jo_haditha_omari",
+   "nameAr": "المملكة العربية السعودية → الأردن عبر الحديثة / العمري",
+   "originCountry": "SA",
+   "destinationCountry": "JO",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "JO",
+     "borderCrossingId": "bc_sa_jo_haditha_omari"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_jo_sa_sa_jo_haditha_omari",
+   "nameAr": "الأردن → المملكة العربية السعودية عبر الحديثة / العمري",
+   "originCountry": "JO",
+   "destinationCountry": "SA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "JO",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_jo_haditha_omari"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_sa_jo_sa_jo_halat_ammar_mudawwara",
+   "nameAr": "المملكة العربية السعودية → الأردن عبر حالة عمار / المدورة",
+   "originCountry": "SA",
+   "destinationCountry": "JO",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "JO",
+     "borderCrossingId": "bc_sa_jo_halat_ammar_mudawwara"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_jo_sa_sa_jo_halat_ammar_mudawwara",
+   "nameAr": "الأردن → المملكة العربية السعودية عبر حالة عمار / المدورة",
+   "originCountry": "JO",
+   "destinationCountry": "SA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "JO",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_jo_halat_ammar_mudawwara"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_sa_jo_sa_jo_durra",
+   "nameAr": "المملكة العربية السعودية → الأردن عبر الدرة",
+   "originCountry": "SA",
+   "destinationCountry": "JO",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "JO",
+     "borderCrossingId": "bc_sa_jo_durra"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_jo_sa_sa_jo_durra",
+   "nameAr": "الأردن → المملكة العربية السعودية عبر الدرة",
+   "originCountry": "JO",
+   "destinationCountry": "SA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "JO",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_jo_durra"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_jo_iq_jo_iq_karamah_trebil",
+   "nameAr": "الأردن → العراق عبر الكرامة / طريبيل",
+   "originCountry": "JO",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "JO",
+     "to": "IQ",
+     "borderCrossingId": "bc_jo_iq_karamah_trebil"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_iq_jo_jo_iq_karamah_trebil",
+   "nameAr": "العراق → الأردن عبر الكرامة / طريبيل",
+   "originCountry": "IQ",
+   "destinationCountry": "JO",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IQ",
+     "to": "JO",
+     "borderCrossingId": "bc_jo_iq_karamah_trebil"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_iq_tr_iq_tr_ibrahim_khalil_habur",
+   "nameAr": "العراق → تركيا عبر إبراهيم الخليل / هابور",
+   "originCountry": "IQ",
+   "destinationCountry": "TR",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IQ",
+     "to": "TR",
+     "borderCrossingId": "bc_iq_tr_ibrahim_khalil_habur"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_tr_iq_iq_tr_ibrahim_khalil_habur",
+   "nameAr": "تركيا → العراق عبر إبراهيم الخليل / هابور",
+   "originCountry": "TR",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "TR",
+     "to": "IQ",
+     "borderCrossingId": "bc_iq_tr_ibrahim_khalil_habur"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_sa_qa_sa_qa_salwa_abu_samra",
+   "nameAr": "المملكة العربية السعودية → قطر عبر سلوى / أبو سمرة",
+   "originCountry": "SA",
+   "destinationCountry": "QA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "QA",
+     "borderCrossingId": "bc_sa_qa_salwa_abu_samra"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_qa_sa_sa_qa_salwa_abu_samra",
+   "nameAr": "قطر → المملكة العربية السعودية عبر سلوى / أبو سمرة",
+   "originCountry": "QA",
+   "destinationCountry": "SA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "QA",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_qa_salwa_abu_samra"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_sa_om_sa_om_rub_al_khali",
+   "nameAr": "المملكة العربية السعودية → عُمان عبر الربع الخالي",
+   "originCountry": "SA",
+   "destinationCountry": "OM",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "OM",
+     "borderCrossingId": "bc_sa_om_rub_al_khali"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_om_sa_sa_om_rub_al_khali",
+   "nameAr": "عُمان → المملكة العربية السعودية عبر الربع الخالي",
+   "originCountry": "OM",
+   "destinationCountry": "SA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "OM",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_om_rub_al_khali"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_sa_ae_sa_ae_batha_ghuwaifat",
+   "nameAr": "المملكة العربية السعودية → الإمارات العربية المتحدة عبر البطحاء / الغويفات",
+   "originCountry": "SA",
+   "destinationCountry": "AE",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "AE",
+     "borderCrossingId": "bc_sa_ae_batha_ghuwaifat"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_ae_sa_sa_ae_batha_ghuwaifat",
+   "nameAr": "الإمارات العربية المتحدة → المملكة العربية السعودية عبر البطحاء / الغويفات",
+   "originCountry": "AE",
+   "destinationCountry": "SA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "AE",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_ae_batha_ghuwaifat"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_iq_ir_iq_ir_shalamcheh",
+   "nameAr": "العراق → إيران عبر الشلامجة / شلمچه",
+   "originCountry": "IQ",
+   "destinationCountry": "IR",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IQ",
+     "to": "IR",
+     "borderCrossingId": "bc_iq_ir_shalamcheh"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_ir_iq_iq_ir_shalamcheh",
+   "nameAr": "إيران → العراق عبر الشلامجة / شلمچه",
+   "originCountry": "IR",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IR",
+     "to": "IQ",
+     "borderCrossingId": "bc_iq_ir_shalamcheh"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_iq_ir_iq_ir_zurbatiyah_mehran",
+   "nameAr": "العراق → إيران عبر زرباطية / مهران",
+   "originCountry": "IQ",
+   "destinationCountry": "IR",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IQ",
+     "to": "IR",
+     "borderCrossingId": "bc_iq_ir_zurbatiyah_mehran"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_ir_iq_iq_ir_zurbatiyah_mehran",
+   "nameAr": "إيران → العراق عبر زرباطية / مهران",
+   "originCountry": "IR",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IR",
+     "to": "IQ",
+     "borderCrossingId": "bc_iq_ir_zurbatiyah_mehran"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_iq_ir_iq_ir_al_shib_chazabeh",
+   "nameAr": "العراق → إيران عبر الشيب / چذابة",
+   "originCountry": "IQ",
+   "destinationCountry": "IR",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IQ",
+     "to": "IR",
+     "borderCrossingId": "bc_iq_ir_al_shib_chazabeh"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_ir_iq_iq_ir_al_shib_chazabeh",
+   "nameAr": "إيران → العراق عبر الشيب / چذابة",
+   "originCountry": "IR",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IR",
+     "to": "IQ",
+     "borderCrossingId": "bc_iq_ir_al_shib_chazabeh"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_iq_ir_iq_ir_mundhiriya_khosravi",
+   "nameAr": "العراق → إيران عبر المنذرية / خسروي",
+   "originCountry": "IQ",
+   "destinationCountry": "IR",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IQ",
+     "to": "IR",
+     "borderCrossingId": "bc_iq_ir_mundhiriya_khosravi"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_ir_iq_iq_ir_mundhiriya_khosravi",
+   "nameAr": "إيران → العراق عبر المنذرية / خسروي",
+   "originCountry": "IR",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IR",
+     "to": "IQ",
+     "borderCrossingId": "bc_iq_ir_mundhiriya_khosravi"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_iq_ir_iq_ir_mandali_sumar",
+   "nameAr": "العراق → إيران عبر مندلي / سومار",
+   "originCountry": "IQ",
+   "destinationCountry": "IR",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IQ",
+     "to": "IR",
+     "borderCrossingId": "bc_iq_ir_mandali_sumar"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_ir_iq_iq_ir_mandali_sumar",
+   "nameAr": "إيران → العراق عبر مندلي / سومار",
+   "originCountry": "IR",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IR",
+     "to": "IQ",
+     "borderCrossingId": "bc_iq_ir_mandali_sumar"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_iq_ir_iq_ir_haji_omran_tamarchin",
+   "nameAr": "العراق → إيران عبر حاجي عمران / تمرچين",
+   "originCountry": "IQ",
+   "destinationCountry": "IR",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IQ",
+     "to": "IR",
+     "borderCrossingId": "bc_iq_ir_haji_omran_tamarchin"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_ir_iq_iq_ir_haji_omran_tamarchin",
+   "nameAr": "إيران → العراق عبر حاجي عمران / تمرچين",
+   "originCountry": "IR",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IR",
+     "to": "IQ",
+     "borderCrossingId": "bc_iq_ir_haji_omran_tamarchin"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_iq_ir_iq_ir_bashmakh",
+   "nameAr": "العراق → إيران عبر باشماخ / مريوان",
+   "originCountry": "IQ",
+   "destinationCountry": "IR",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IQ",
+     "to": "IR",
+     "borderCrossingId": "bc_iq_ir_bashmakh"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_ir_iq_iq_ir_bashmakh",
+   "nameAr": "إيران → العراق عبر باشماخ / مريوان",
+   "originCountry": "IR",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IR",
+     "to": "IQ",
+     "borderCrossingId": "bc_iq_ir_bashmakh"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_iq_ir_iq_ir_parviz_khan",
+   "nameAr": "العراق → إيران عبر برويزخان / قصر شيرين",
+   "originCountry": "IQ",
+   "destinationCountry": "IR",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IQ",
+     "to": "IR",
+     "borderCrossingId": "bc_iq_ir_parviz_khan"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_ir_iq_iq_ir_parviz_khan",
+   "nameAr": "إيران → العراق عبر برويزخان / قصر شيرين",
+   "originCountry": "IR",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IR",
+     "to": "IQ",
+     "borderCrossingId": "bc_iq_ir_parviz_khan"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_iq_ir_iq_ir_qaladiza_sardasht",
+   "nameAr": "العراق → إيران عبر قلعة دزة / سردشت",
+   "originCountry": "IQ",
+   "destinationCountry": "IR",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IQ",
+     "to": "IR",
+     "borderCrossingId": "bc_iq_ir_qaladiza_sardasht"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_ir_iq_iq_ir_qaladiza_sardasht",
+   "nameAr": "إيران → العراق عبر قلعة دزة / سردشت",
+   "originCountry": "IR",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IR",
+     "to": "IQ",
+     "borderCrossingId": "bc_iq_ir_qaladiza_sardasht"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_iq_sy_iq_sy_alqaim_albukamal",
+   "nameAr": "العراق → سوريا عبر القائم / البوكمال",
+   "originCountry": "IQ",
+   "destinationCountry": "SY",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IQ",
+     "to": "SY",
+     "borderCrossingId": "bc_iq_sy_alqaim_albukamal"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_sy_iq_iq_sy_alqaim_albukamal",
+   "nameAr": "سوريا → العراق عبر القائم / البوكمال",
+   "originCountry": "SY",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SY",
+     "to": "IQ",
+     "borderCrossingId": "bc_iq_sy_alqaim_albukamal"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_iq_sy_iq_sy_rabia_yarubiyah",
+   "nameAr": "العراق → سوريا عبر ربيعة / اليعربية",
+   "originCountry": "IQ",
+   "destinationCountry": "SY",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IQ",
+     "to": "SY",
+     "borderCrossingId": "bc_iq_sy_rabia_yarubiyah"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_sy_iq_iq_sy_rabia_yarubiyah",
+   "nameAr": "سوريا → العراق عبر ربيعة / اليعربية",
+   "originCountry": "SY",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SY",
+     "to": "IQ",
+     "borderCrossingId": "bc_iq_sy_rabia_yarubiyah"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_iq_sy_iq_sy_walid_tanf",
+   "nameAr": "العراق → سوريا عبر الوليد / التنف",
+   "originCountry": "IQ",
+   "destinationCountry": "SY",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "IQ",
+     "to": "SY",
+     "borderCrossingId": "bc_iq_sy_walid_tanf"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_sy_iq_iq_sy_walid_tanf",
+   "nameAr": "سوريا → العراق عبر الوليد / التنف",
+   "originCountry": "SY",
+   "destinationCountry": "IQ",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SY",
+     "to": "IQ",
+     "borderCrossingId": "bc_iq_sy_walid_tanf"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_sa_ye_sa_ye_tuwal_haradh",
+   "nameAr": "المملكة العربية السعودية → اليمن عبر الطوال / حرض",
+   "originCountry": "SA",
+   "destinationCountry": "YE",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "YE",
+     "borderCrossingId": "bc_sa_ye_tuwal_haradh"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_ye_sa_sa_ye_tuwal_haradh",
+   "nameAr": "اليمن → المملكة العربية السعودية عبر الطوال / حرض",
+   "originCountry": "YE",
+   "destinationCountry": "SA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "YE",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_ye_tuwal_haradh"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_sa_ye_sa_ye_wadiah_alabr",
+   "nameAr": "المملكة العربية السعودية → اليمن عبر الوديعة / العبر",
+   "originCountry": "SA",
+   "destinationCountry": "YE",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "YE",
+     "borderCrossingId": "bc_sa_ye_wadiah_alabr"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_ye_sa_sa_ye_wadiah_alabr",
+   "nameAr": "اليمن → المملكة العربية السعودية عبر الوديعة / العبر",
+   "originCountry": "YE",
+   "destinationCountry": "SA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "YE",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_ye_wadiah_alabr"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_sa_ye_sa_ye_khadra_albuqa",
+   "nameAr": "المملكة العربية السعودية → اليمن عبر الخضراء / البقع",
+   "originCountry": "SA",
+   "destinationCountry": "YE",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "YE",
+     "borderCrossingId": "bc_sa_ye_khadra_albuqa"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_ye_sa_sa_ye_khadra_albuqa",
+   "nameAr": "اليمن → المملكة العربية السعودية عبر الخضراء / البقع",
+   "originCountry": "YE",
+   "destinationCountry": "SA",
+   "transportMode": "private_vehicle",
+   "legs": [
+    {
+     "from": "YE",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_ye_khadra_albuqa"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_subject_to_person_vehicle_and_live_border_checks",
+   "currentReferenceStatus": "documented_candidate_route"
+  },
+  {
+   "id": "route_eg_jo_sea_gateway",
+   "nameAr": "مصر → الأردن بحرًا عبر نويبع/العقبة",
+   "originCountry": "EG",
+   "destinationCountry": "JO",
+   "transportMode": "ship",
+   "legs": [
+    {
+     "from": "EG",
+     "to": "JO",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "requires_live_schedule_and_person_vehicle_entry_checks"
+  },
+  {
+   "id": "route_jo_eg_sea_gateway",
+   "nameAr": "الأردن → مصر بحرًا عبر العقبة/نويبع",
+   "originCountry": "JO",
+   "destinationCountry": "EG",
+   "transportMode": "ship",
+   "legs": [
+    {
+     "from": "JO",
+     "to": "EG",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "requires_live_schedule_and_person_vehicle_entry_checks"
+  },
+  {
+   "id": "route_eg_sa_sea_gateway",
+   "nameAr": "مصر → السعودية بحرًا عبر سفاجا/نيوم",
+   "originCountry": "EG",
+   "destinationCountry": "SA",
+   "transportMode": "ship",
+   "legs": [
+    {
+     "from": "EG",
+     "to": "SA",
+     "borderCrossingId": "bc_eg_sa_safaga_neom_ferry",
+     "legMode": "sea_ferry"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "requires_live_schedule_and_person_vehicle_entry_checks"
+  },
+  {
+   "id": "route_sa_eg_sea_gateway",
+   "nameAr": "السعودية → مصر بحرًا عبر نيوم/سفاجا",
+   "originCountry": "SA",
+   "destinationCountry": "EG",
+   "transportMode": "ship",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "EG",
+     "borderCrossingId": "bc_eg_sa_safaga_neom_ferry",
+     "legMode": "sea_ferry"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "requires_live_schedule_and_person_vehicle_entry_checks"
+  },
+  {
+   "id": "route_eg_ae_dynamic_network",
+   "nameAr": "مصر → الأردن → المملكة العربية السعودية → الإمارات العربية المتحدة",
+   "originCountry": "EG",
+   "destinationCountry": "AE",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "EG",
+     "to": "JO",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    },
+    {
+     "from": "JO",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_jo_haditha_omari",
+     "legMode": "land"
+    },
+    {
+     "from": "SA",
+     "to": "AE",
+     "borderCrossingId": "bc_sa_ae_batha_ghuwaifat",
+     "legMode": "land"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_ae_eg_dynamic_network",
+   "nameAr": "الإمارات العربية المتحدة → مصر عبر الشبكة الإقليمية",
+   "originCountry": "AE",
+   "destinationCountry": "EG",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "AE",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_ae_batha_ghuwaifat",
+     "legMode": "land"
+    },
+    {
+     "from": "SA",
+     "to": "JO",
+     "borderCrossingId": "bc_sa_jo_haditha_omari",
+     "legMode": "land"
+    },
+    {
+     "from": "JO",
+     "to": "EG",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_eg_bh_dynamic_network",
+   "nameAr": "مصر → الأردن → المملكة العربية السعودية → البحرين",
+   "originCountry": "EG",
+   "destinationCountry": "BH",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "EG",
+     "to": "JO",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    },
+    {
+     "from": "JO",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_jo_haditha_omari",
+     "legMode": "land"
+    },
+    {
+     "from": "SA",
+     "to": "BH",
+     "borderCrossingId": "bc_sa_bh_king_fahd_causeway",
+     "legMode": "land"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_bh_eg_dynamic_network",
+   "nameAr": "البحرين → مصر عبر الشبكة الإقليمية",
+   "originCountry": "BH",
+   "destinationCountry": "EG",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "BH",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_bh_king_fahd_causeway",
+     "legMode": "land"
+    },
+    {
+     "from": "SA",
+     "to": "JO",
+     "borderCrossingId": "bc_sa_jo_haditha_omari",
+     "legMode": "land"
+    },
+    {
+     "from": "JO",
+     "to": "EG",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_eg_iq_dynamic_network",
+   "nameAr": "مصر → الأردن → العراق",
+   "originCountry": "EG",
+   "destinationCountry": "IQ",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "EG",
+     "to": "JO",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    },
+    {
+     "from": "JO",
+     "to": "IQ",
+     "borderCrossingId": "bc_jo_iq_karamah_trebil",
+     "legMode": "land"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_iq_eg_dynamic_network",
+   "nameAr": "العراق → مصر عبر الشبكة الإقليمية",
+   "originCountry": "IQ",
+   "destinationCountry": "EG",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "IQ",
+     "to": "JO",
+     "borderCrossingId": "bc_jo_iq_karamah_trebil",
+     "legMode": "land"
+    },
+    {
+     "from": "JO",
+     "to": "EG",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_eg_ir_dynamic_network",
+   "nameAr": "مصر → الأردن → العراق → إيران",
+   "originCountry": "EG",
+   "destinationCountry": "IR",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "EG",
+     "to": "JO",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    },
+    {
+     "from": "JO",
+     "to": "IQ",
+     "borderCrossingId": "bc_jo_iq_karamah_trebil",
+     "legMode": "land"
+    },
+    {
+     "from": "IQ",
+     "to": "IR",
+     "borderCrossingId": "bc_iq_ir_shalamcheh",
+     "legMode": "land"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_ir_eg_dynamic_network",
+   "nameAr": "إيران → مصر عبر الشبكة الإقليمية",
+   "originCountry": "IR",
+   "destinationCountry": "EG",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "IR",
+     "to": "IQ",
+     "borderCrossingId": "bc_iq_ir_shalamcheh",
+     "legMode": "land"
+    },
+    {
+     "from": "IQ",
+     "to": "JO",
+     "borderCrossingId": "bc_jo_iq_karamah_trebil",
+     "legMode": "land"
+    },
+    {
+     "from": "JO",
+     "to": "EG",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_eg_jo_dynamic_network",
+   "nameAr": "مصر → الأردن",
+   "originCountry": "EG",
+   "destinationCountry": "JO",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "EG",
+     "to": "JO",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_jo_eg_dynamic_network",
+   "nameAr": "الأردن → مصر عبر الشبكة الإقليمية",
+   "originCountry": "JO",
+   "destinationCountry": "EG",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "JO",
+     "to": "EG",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_eg_kw_dynamic_network",
+   "nameAr": "مصر → الأردن → المملكة العربية السعودية → الكويت",
+   "originCountry": "EG",
+   "destinationCountry": "KW",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "EG",
+     "to": "JO",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    },
+    {
+     "from": "JO",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_jo_haditha_omari",
+     "legMode": "land"
+    },
+    {
+     "from": "SA",
+     "to": "KW",
+     "borderCrossingId": "bc_sa_kw_khafji_nuwaiseeb",
+     "legMode": "land"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_kw_eg_dynamic_network",
+   "nameAr": "الكويت → مصر عبر الشبكة الإقليمية",
+   "originCountry": "KW",
+   "destinationCountry": "EG",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "KW",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_kw_khafji_nuwaiseeb",
+     "legMode": "land"
+    },
+    {
+     "from": "SA",
+     "to": "JO",
+     "borderCrossingId": "bc_sa_jo_haditha_omari",
+     "legMode": "land"
+    },
+    {
+     "from": "JO",
+     "to": "EG",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_eg_lb_dynamic_network",
+   "nameAr": "مصر → الأردن → سوريا → لبنان",
+   "originCountry": "EG",
+   "destinationCountry": "LB",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "EG",
+     "to": "JO",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    },
+    {
+     "from": "JO",
+     "to": "SY",
+     "borderCrossingId": "bc_jo_sy_jaber_nasib",
+     "legMode": "land"
+    },
+    {
+     "from": "SY",
+     "to": "LB",
+     "borderCrossingId": "bc_sy_lb_jdeidet_yabous_masnaa",
+     "legMode": "land"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_lb_eg_dynamic_network",
+   "nameAr": "لبنان → مصر عبر الشبكة الإقليمية",
+   "originCountry": "LB",
+   "destinationCountry": "EG",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "LB",
+     "to": "SY",
+     "borderCrossingId": "bc_sy_lb_jdeidet_yabous_masnaa",
+     "legMode": "land"
+    },
+    {
+     "from": "SY",
+     "to": "JO",
+     "borderCrossingId": "bc_jo_sy_jaber_nasib",
+     "legMode": "land"
+    },
+    {
+     "from": "JO",
+     "to": "EG",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_eg_om_dynamic_network",
+   "nameAr": "مصر → الأردن → المملكة العربية السعودية → عُمان",
+   "originCountry": "EG",
+   "destinationCountry": "OM",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "EG",
+     "to": "JO",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    },
+    {
+     "from": "JO",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_jo_haditha_omari",
+     "legMode": "land"
+    },
+    {
+     "from": "SA",
+     "to": "OM",
+     "borderCrossingId": "bc_sa_om_rub_al_khali",
+     "legMode": "land"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_om_eg_dynamic_network",
+   "nameAr": "عُمان → مصر عبر الشبكة الإقليمية",
+   "originCountry": "OM",
+   "destinationCountry": "EG",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "OM",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_om_rub_al_khali",
+     "legMode": "land"
+    },
+    {
+     "from": "SA",
+     "to": "JO",
+     "borderCrossingId": "bc_sa_jo_haditha_omari",
+     "legMode": "land"
+    },
+    {
+     "from": "JO",
+     "to": "EG",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_eg_qa_dynamic_network",
+   "nameAr": "مصر → الأردن → المملكة العربية السعودية → قطر",
+   "originCountry": "EG",
+   "destinationCountry": "QA",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "EG",
+     "to": "JO",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    },
+    {
+     "from": "JO",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_jo_haditha_omari",
+     "legMode": "land"
+    },
+    {
+     "from": "SA",
+     "to": "QA",
+     "borderCrossingId": "bc_sa_qa_salwa_abu_samra",
+     "legMode": "land"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_qa_eg_dynamic_network",
+   "nameAr": "قطر → مصر عبر الشبكة الإقليمية",
+   "originCountry": "QA",
+   "destinationCountry": "EG",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "QA",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_qa_salwa_abu_samra",
+     "legMode": "land"
+    },
+    {
+     "from": "SA",
+     "to": "JO",
+     "borderCrossingId": "bc_sa_jo_haditha_omari",
+     "legMode": "land"
+    },
+    {
+     "from": "JO",
+     "to": "EG",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_eg_sa_dynamic_network",
+   "nameAr": "مصر → الأردن → المملكة العربية السعودية",
+   "originCountry": "EG",
+   "destinationCountry": "SA",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "EG",
+     "to": "JO",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    },
+    {
+     "from": "JO",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_jo_haditha_omari",
+     "legMode": "land"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_sa_eg_dynamic_network",
+   "nameAr": "المملكة العربية السعودية → مصر عبر الشبكة الإقليمية",
+   "originCountry": "SA",
+   "destinationCountry": "EG",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "SA",
+     "to": "JO",
+     "borderCrossingId": "bc_sa_jo_haditha_omari",
+     "legMode": "land"
+    },
+    {
+     "from": "JO",
+     "to": "EG",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_eg_sy_dynamic_network",
+   "nameAr": "مصر → الأردن → سوريا",
+   "originCountry": "EG",
+   "destinationCountry": "SY",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "EG",
+     "to": "JO",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    },
+    {
+     "from": "JO",
+     "to": "SY",
+     "borderCrossingId": "bc_jo_sy_jaber_nasib",
+     "legMode": "land"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_sy_eg_dynamic_network",
+   "nameAr": "سوريا → مصر عبر الشبكة الإقليمية",
+   "originCountry": "SY",
+   "destinationCountry": "EG",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "SY",
+     "to": "JO",
+     "borderCrossingId": "bc_jo_sy_jaber_nasib",
+     "legMode": "land"
+    },
+    {
+     "from": "JO",
+     "to": "EG",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_eg_tr_dynamic_network",
+   "nameAr": "مصر → الأردن → العراق → تركيا",
+   "originCountry": "EG",
+   "destinationCountry": "TR",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "EG",
+     "to": "JO",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    },
+    {
+     "from": "JO",
+     "to": "IQ",
+     "borderCrossingId": "bc_jo_iq_karamah_trebil",
+     "legMode": "land"
+    },
+    {
+     "from": "IQ",
+     "to": "TR",
+     "borderCrossingId": "bc_iq_tr_ibrahim_khalil_habur",
+     "legMode": "land"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_tr_eg_dynamic_network",
+   "nameAr": "تركيا → مصر عبر الشبكة الإقليمية",
+   "originCountry": "TR",
+   "destinationCountry": "EG",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "TR",
+     "to": "IQ",
+     "borderCrossingId": "bc_iq_tr_ibrahim_khalil_habur",
+     "legMode": "land"
+    },
+    {
+     "from": "IQ",
+     "to": "JO",
+     "borderCrossingId": "bc_jo_iq_karamah_trebil",
+     "legMode": "land"
+    },
+    {
+     "from": "JO",
+     "to": "EG",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_eg_ye_dynamic_network",
+   "nameAr": "مصر → الأردن → المملكة العربية السعودية → اليمن",
+   "originCountry": "EG",
+   "destinationCountry": "YE",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "EG",
+     "to": "JO",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    },
+    {
+     "from": "JO",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_jo_haditha_omari",
+     "legMode": "land"
+    },
+    {
+     "from": "SA",
+     "to": "YE",
+     "borderCrossingId": "bc_sa_ye_tuwal_haradh",
+     "legMode": "land"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  },
+  {
+   "id": "route_ye_eg_dynamic_network",
+   "nameAr": "اليمن → مصر عبر الشبكة الإقليمية",
+   "originCountry": "YE",
+   "destinationCountry": "EG",
+   "transportMode": "multimodal_private_vehicle",
+   "legs": [
+    {
+     "from": "YE",
+     "to": "SA",
+     "borderCrossingId": "bc_sa_ye_tuwal_haradh",
+     "legMode": "land"
+    },
+    {
+     "from": "SA",
+     "to": "JO",
+     "borderCrossingId": "bc_sa_jo_haditha_omari",
+     "legMode": "land"
+    },
+    {
+     "from": "JO",
+     "to": "EG",
+     "borderCrossingId": "bc_eg_jo_nuweiba_aqaba_ferry",
+     "legMode": "sea_ferry"
+    }
+   ],
+   "knownCriticalChecks": [],
+   "routeVerdictPolicy": "candidate_only_never_preapproved",
+   "currentReferenceStatus": "network_candidate_requires_each_country_border_person_vehicle_check"
+  }
+ ],
+ "primaryTestCases": [
+  {
+   "id": "test_iq_resident_bh_private_car_to_iq",
+   "descriptionAr": "مواطن عراقي مقيم في البحرين يريد السفر بسيارة خاصة من البحرين إلى العراق والعودة.",
+   "profile": {
+    "citizenship": "IQ",
+    "residenceCountry": "BH",
+    "travelDocumentType": "ordinary_passport",
+    "transportMode": "private_vehicle"
+   },
+   "candidateRouteIds": [
+    "route_bh_iq_via_kw",
+    "route_bh_iq_via_arar",
+    "route_bh_iq_via_jo"
+   ],
+   "expectedEngineBehavior": {
+    "route_bh_iq_via_kw": {
+     "statusCeiling": "conditional",
+     "firstKnownCriticalRuleId": "ver_kw_iq_gcc_resident_land_guard",
+     "reasonAr": "المسار يبقى ممكنًا بشروط عند استيفاء سمة الكويت والدخول/العبور السعودي ووثائق المركبة؛ لا يُرفع إلى تحقق رسمي عام لمجرد هذه الشروط المعروفة."
+    },
+    "route_bh_iq_via_arar": {
+     "statusCeiling": "conditional_or_unconfirmed_until_live_checks",
+     "reasonAr": "منفذ جديدة عرعر مثبت التشغيل حديثًا، لكن يجب حسم مسار دخول/عبور السعودية برًا وأهلية المركبة والعودة قبل اعتماد المسار."
+    },
+    "route_bh_iq_via_jo": {
+     "statusCeiling": "conditional_or_unconfirmed_until_jordan_rules_satisfied",
+     "reasonAr": "يتطلب فحص قاعدة الأردن للعراقي والاستثناءات المحتملة، ثم الإدخال المؤقت للمركبة."
+    }
+   }
+  }
+ ],
+ "globalExpansion": {
+  "release": "MABAR_GLOBAL_2026-09-12",
+  "noteAr": "المحرك يستخدم القواعد العالمية، وشبكة المنافذ الموثقة تشمل الآن الخليج/العراق/الأردن إضافة إلى الإمارات↔عُمان والعراق↔تركيا. أي مسار بلا منفذ موثق لا يُنشأ قانونيًا من الخريطة وحدها.",
+  "middleEastLandGraph": "expanded_saudi_iraq_kri_iran_2026_09_21"
+ },
+ "modeOrchestration": {
+  "air_direct": {
+   "requiresSpecificLandBorderObject": false,
+   "requiredEngines": [
+    "citizen_travel_rules",
+    "travel_documents",
+    "residency_exit_return_rules",
+    "visa_entry_rules",
+    "customs_rules",
+    "fees_costs"
+   ],
+   "conditionalEngines": [
+    "airport_or_carrier_specific_entry_rules",
+    "return_route"
+   ],
+   "decisionRuleAr": "الرحلة الجوية المباشرة لا تحتاج سجل منفذ بري، لكن لا تصبح خضراء إذا كان حكم الدخول أو وثيقة السفر أو المطار/الناقل المطلوب غير محسوم."
+  },
+  "air_connecting": {
+   "requiresSpecificLandBorderObject": false,
+   "requiredEngines": [
+    "citizen_travel_rules",
+    "travel_documents",
+    "residency_exit_return_rules",
+    "transit_rules",
+    "visa_entry_rules",
+    "customs_rules",
+    "fees_costs"
+   ],
+   "evaluateEachConnectionSeparately": true,
+   "decisionRuleAr": "كل محطة ترانزيت تُفحص مستقلة: Airside/Landside، تغيير المطار، الأمتعة، وثيقة السفر، تأشيرة العبور، والوجهة التالية."
+  },
+  "land_private_vehicle": {
+   "requiresSpecificBorderCrossingObject": true,
+   "requiredEngines": [
+    "citizen_travel_rules",
+    "travel_documents",
+    "residency_exit_return_rules",
+    "visa_entry_rules",
+    "transit_rules",
+    "border_crossings",
+    "vehicle_rules",
+    "customs_rules",
+    "fees_costs",
+    "return_route"
+   ],
+   "decisionRuleAr": "غياب منفذ حدودي موثق يمنع اعتماد المسار البري قانونيًا؛ لا تُنشأ أهلية من بيانات الخرائط وحدها."
+  },
+  "land_bus_train": {
+   "requiresSpecificBorderCrossingObject": true,
+   "requiredEngines": [
+    "citizen_travel_rules",
+    "travel_documents",
+    "residency_exit_return_rules",
+    "visa_entry_rules",
+    "transit_rules",
+    "border_crossings",
+    "customs_rules",
+    "fees_costs"
+   ],
+   "operatorRuleMayBeAdditional": true,
+   "decisionRuleAr": "العبور بالحافلة أو القطار يحتاج منفذًا صالحًا وقواعد مشغل وسيلة النقل إن وُجدت."
+  },
+  "sea": {
+   "requiresPortSpecificEligibilityWhenEntryOrDisembarkation": true,
+   "requiredEngines": [
+    "citizen_travel_rules",
+    "travel_documents",
+    "residency_exit_return_rules",
+    "visa_entry_rules",
+    "transit_rules",
+    "customs_rules",
+    "fees_costs"
+   ],
+   "decisionRuleAr": "إذا كان النزول أو الدخول عبر ميناء محدد شرطًا للرحلة، يجب توفر حكم رسمي لذلك الميناء؛ غيابه يعطي needs_official_confirmation."
+  },
+  "globalFallback": {
+   "unknownPortOrCrossing": "needs_official_confirmation",
+   "unknownLegalRule": "needs_official_confirmation",
+   "neverUseMapReachabilityAsLegalPermission": true
+  }
+ }
+}

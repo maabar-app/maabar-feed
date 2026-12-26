@@ -1,0 +1,4052 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2.3.0",
+  "datasetId": "mabar_vehicle_rules",
+  "generatedAt": "2026-11-29",
+  "sourceRegistryRequired": "1.5.0",
+  "app": {
+    "nameAr": "مَعبَر",
+    "taglineAr": "اعرف قبل أن تعبر"
+  },
+  "principleAr": "لا توجد معلومة قانونية دائمة؛ توجد معلومة صحيحة حتى آخر تحقق.",
+  "purposeAr": "قواعد أهلية المركبات للسفر البري والإدخال المؤقت والتأمين والتفويض ودفتر المرور الجمركي.",
+  "safetyPolicy": {
+    "whenNoMatchingVerifiedRule": "needs_official_confirmation",
+    "personEligibilityDoesNotImplyVehicleEligibility": true,
+    "vehicleEligibilityDoesNotImplyPersonEligibility": true,
+    "cpdNeverAssumedRequiredGlobally": true,
+    "cpdNeverAssumedSufficientByItself": true,
+    "rentalCompanyFinancedVehicleRequiresSpecificCheck": true,
+    "greenDecisionRequiresCurrentOfficialSupport": true
+  },
+  "requiredVehicleInputs": [
+    "vehicleType",
+    "registrationCountry",
+    "registrationExpiryDate",
+    "driverLicenseExpiryDate",
+    "driverIsOwner",
+    "ownershipType"
+  ],
+  "conditionalInputs": [
+    "authorizationExists",
+    "authorizationExpiryDate",
+    "authorizationCoversForeignTravel",
+    "insuranceCountries",
+    "insuranceExpiryDate",
+    "cpdExists",
+    "cpdExpiryDate",
+    "vehicleIsRightHandDrive",
+    "driverResidenceCountry"
+  ],
+  "coverage": {
+    "countriesIndexed": 250,
+    "verifiedJurisdictions": [
+      "BH",
+      "JO",
+      "KW",
+      "SA",
+      "IQ",
+      "TR"
+    ],
+    "countryCoverage": [
+      {
+        "countryCode": "IS",
+        "nameAr": "آيسلندا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AZ",
+        "nameAr": "أذربيجان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AM",
+        "nameAr": "أرمينيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AW",
+        "nameAr": "أروبا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AU",
+        "nameAr": "أستراليا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AF",
+        "nameAr": "أفغانستان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AL",
+        "nameAr": "ألبانيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "DE",
+        "nameAr": "ألمانيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AQ",
+        "nameAr": "أنتاركتيكا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AG",
+        "nameAr": "أنتيغوا وبربودا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AD",
+        "nameAr": "أندورا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AO",
+        "nameAr": "أنغولا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AI",
+        "nameAr": "أنغويلا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "UY",
+        "nameAr": "أورغواي",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "UZ",
+        "nameAr": "أوزبكستان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "UG",
+        "nameAr": "أوغندا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "UA",
+        "nameAr": "أوكرانيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IE",
+        "nameAr": "أيرلندا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ET",
+        "nameAr": "إثيوبيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ER",
+        "nameAr": "إريتريا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ES",
+        "nameAr": "إسبانيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "EE",
+        "nameAr": "إستونيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IL",
+        "nameAr": "إسرائيل",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SZ",
+        "nameAr": "إسواتيني",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ID",
+        "nameAr": "إندونيسيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IR",
+        "nameAr": "إيران",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IT",
+        "nameAr": "إيطاليا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AR",
+        "nameAr": "الأرجنتين",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "JO",
+        "nameAr": "الأردن",
+        "status": "detailed_temporary_import_rules",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TF",
+        "nameAr": "الأقاليم الجنوبية الفرنسية",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IO",
+        "nameAr": "الإقليم البريطاني في المحيط الهندي",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "EC",
+        "nameAr": "الإكوادور",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AE",
+        "nameAr": "الإمارات العربية المتحدة",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BH",
+        "nameAr": "البحرين",
+        "status": "causeway_insurance_service_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BR",
+        "nameAr": "البرازيل",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PT",
+        "nameAr": "البرتغال",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BA",
+        "nameAr": "البوسنة والهرسك",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CZ",
+        "nameAr": "التشيك",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ME",
+        "nameAr": "الجبل الأسود",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "DZ",
+        "nameAr": "الجزائر",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "DK",
+        "nameAr": "الدانمرك",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CV",
+        "nameAr": "الرأس الأخضر",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SV",
+        "nameAr": "السلفادور",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SN",
+        "nameAr": "السنغال",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SD",
+        "nameAr": "السودان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SE",
+        "nameAr": "السويد",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "EH",
+        "nameAr": "الصحراء الغربية",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SO",
+        "nameAr": "الصومال",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CN",
+        "nameAr": "الصين",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IQ",
+        "nameAr": "العراق",
+        "status": "verified_temporary_entry_and_cpd_core_rules",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GA",
+        "nameAr": "الغابون",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VA",
+        "nameAr": "الفاتيكان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PH",
+        "nameAr": "الفلبين",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CM",
+        "nameAr": "الكاميرون",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KW",
+        "nameAr": "الكويت",
+        "status": "verified_cpd_authenticity_rule",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MA",
+        "nameAr": "المغرب",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MX",
+        "nameAr": "المكسيك",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SA",
+        "nameAr": "المملكة العربية السعودية",
+        "status": "detailed_entry_exit_and_temporary_import_rules",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GB",
+        "nameAr": "المملكة المتحدة",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NO",
+        "nameAr": "النرويج",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AT",
+        "nameAr": "النمسا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NE",
+        "nameAr": "النيجر",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IN",
+        "nameAr": "الهند",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "US",
+        "nameAr": "الولايات المتحدة",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "JP",
+        "nameAr": "اليابان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "YE",
+        "nameAr": "اليمن",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GR",
+        "nameAr": "اليونان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PG",
+        "nameAr": "بابوا غينيا الجديدة",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PY",
+        "nameAr": "باراغواي",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PK",
+        "nameAr": "باكستان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PW",
+        "nameAr": "بالاو",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BB",
+        "nameAr": "بربادوس",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BM",
+        "nameAr": "برمودا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BN",
+        "nameAr": "بروناي",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BE",
+        "nameAr": "بلجيكا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BG",
+        "nameAr": "بلغاريا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BZ",
+        "nameAr": "بليز",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BD",
+        "nameAr": "بنغلاديش",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PA",
+        "nameAr": "بنما",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BJ",
+        "nameAr": "بنين",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BT",
+        "nameAr": "بوتان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BW",
+        "nameAr": "بوتسوانا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PR",
+        "nameAr": "بورتوريكو",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BF",
+        "nameAr": "بوركينا فاسو",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BI",
+        "nameAr": "بوروندي",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PL",
+        "nameAr": "بولندا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BO",
+        "nameAr": "بوليفيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PF",
+        "nameAr": "بولينيزيا الفرنسية",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PE",
+        "nameAr": "بيرو",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BY",
+        "nameAr": "بيلاروس",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TH",
+        "nameAr": "تايلاند",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TW",
+        "nameAr": "تايوان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TM",
+        "nameAr": "تركمانستان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TR",
+        "nameAr": "تركيا",
+        "status": "verified_temporary_entry_core_rules",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TT",
+        "nameAr": "ترينيداد وتوباغو",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TD",
+        "nameAr": "تشاد",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CL",
+        "nameAr": "تشيلي",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TZ",
+        "nameAr": "تنزانيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TG",
+        "nameAr": "توغو",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TV",
+        "nameAr": "توفالو",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TK",
+        "nameAr": "توكيلاو",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TN",
+        "nameAr": "تونس",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TO",
+        "nameAr": "تونغا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TL",
+        "nameAr": "تيمور الشرقية",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "JM",
+        "nameAr": "جامايكا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GI",
+        "nameAr": "جبل طارق",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AX",
+        "nameAr": "جزر آلاند",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BS",
+        "nameAr": "جزر البهاما",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KM",
+        "nameAr": "جزر القمر",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MQ",
+        "nameAr": "جزر المارتينيك",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MV",
+        "nameAr": "جزر المالديف",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "UM",
+        "nameAr": "جزر الولايات المتحدة النائية",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PN",
+        "nameAr": "جزر بيتكيرن",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TC",
+        "nameAr": "جزر توركس وكايكوس",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SB",
+        "nameAr": "جزر سليمان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "FO",
+        "nameAr": "جزر فارو",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "FK",
+        "nameAr": "جزر فوكلاند",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VI",
+        "nameAr": "جزر فيرجن الأمريكية",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VG",
+        "nameAr": "جزر فيرجن البريطانية",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KY",
+        "nameAr": "جزر كايمان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CK",
+        "nameAr": "جزر كوك",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CC",
+        "nameAr": "جزر كوكوس (كيلينغ)",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MH",
+        "nameAr": "جزر مارشال",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MP",
+        "nameAr": "جزر ماريانا الشمالية",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "WF",
+        "nameAr": "جزر والس وفوتونا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BV",
+        "nameAr": "جزيرة بوفيه",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CX",
+        "nameAr": "جزيرة كريسماس",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IM",
+        "nameAr": "جزيرة مان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NF",
+        "nameAr": "جزيرة نورفولك",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "HM",
+        "nameAr": "جزيرة هيرد وجزر ماكدونالد",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CF",
+        "nameAr": "جمهورية أفريقيا الوسطى",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "DO",
+        "nameAr": "جمهورية الدومينيكان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CG",
+        "nameAr": "جمهورية الكونغو",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CD",
+        "nameAr": "جمهورية الكونغو الديمقراطية",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ZA",
+        "nameAr": "جنوب أفريقيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SS",
+        "nameAr": "جنوب السودان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GE",
+        "nameAr": "جورجيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GS",
+        "nameAr": "جورجيا الجنوبية وجزر ساندويتش الجنوبية",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "DJ",
+        "nameAr": "جيبوتي",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "JE",
+        "nameAr": "جيرسي",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "DM",
+        "nameAr": "دومينيكا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "RW",
+        "nameAr": "رواندا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "RU",
+        "nameAr": "روسيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "RO",
+        "nameAr": "رومانيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "RE",
+        "nameAr": "روينيون",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ZM",
+        "nameAr": "زامبيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ZW",
+        "nameAr": "زيمبابوي",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CI",
+        "nameAr": "ساحل العاج",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "WS",
+        "nameAr": "ساموا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AS",
+        "nameAr": "ساموا الأمريكية",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BL",
+        "nameAr": "سان بارتليمي",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PM",
+        "nameAr": "سان بيير ومكويلون",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MF",
+        "nameAr": "سان مارتن",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SM",
+        "nameAr": "سان مارينو",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VC",
+        "nameAr": "سانت فنسنت وجزر غرينادين",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KN",
+        "nameAr": "سانت كيتس ونيفيس",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LC",
+        "nameAr": "سانت لوسيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SX",
+        "nameAr": "سانت مارتن",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SH",
+        "nameAr": "سانت هيلينا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ST",
+        "nameAr": "ساو تومي وبرينسيبي",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LK",
+        "nameAr": "سريلانكا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SJ",
+        "nameAr": "سفالبارد وجان ماين",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SK",
+        "nameAr": "سلوفاكيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SI",
+        "nameAr": "سلوفينيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SG",
+        "nameAr": "سنغافورة",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SY",
+        "nameAr": "سوريا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SR",
+        "nameAr": "سورينام",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CH",
+        "nameAr": "سويسرا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SL",
+        "nameAr": "سيراليون",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SC",
+        "nameAr": "سيشل",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "RS",
+        "nameAr": "صربيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TJ",
+        "nameAr": "طاجيكستان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "OM",
+        "nameAr": "عُمان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GM",
+        "nameAr": "غامبيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GH",
+        "nameAr": "غانا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GD",
+        "nameAr": "غرينادا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GL",
+        "nameAr": "غرينلاند",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GT",
+        "nameAr": "غواتيمالا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GP",
+        "nameAr": "غوادلوب",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GU",
+        "nameAr": "غوام",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GF",
+        "nameAr": "غويانا الفرنسية",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GY",
+        "nameAr": "غيانا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GG",
+        "nameAr": "غيرنزي",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GN",
+        "nameAr": "غينيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GQ",
+        "nameAr": "غينيا الاستوائية",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GW",
+        "nameAr": "غينيا بيساو",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VU",
+        "nameAr": "فانواتو",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "FR",
+        "nameAr": "فرنسا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PS",
+        "nameAr": "فلسطين",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VE",
+        "nameAr": "فنزويلا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "FI",
+        "nameAr": "فنلندا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VN",
+        "nameAr": "فيتنام",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "FJ",
+        "nameAr": "فيجي",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CY",
+        "nameAr": "قبرص",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "QA",
+        "nameAr": "قطر",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KG",
+        "nameAr": "قيرغيزستان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KZ",
+        "nameAr": "كازاخستان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NC",
+        "nameAr": "كاليدونيا الجديدة",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "HR",
+        "nameAr": "كرواتيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KH",
+        "nameAr": "كمبوديا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CA",
+        "nameAr": "كندا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CU",
+        "nameAr": "كوبا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CW",
+        "nameAr": "كوراساو",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KR",
+        "nameAr": "كوريا الجنوبية",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KP",
+        "nameAr": "كوريا الشمالية",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CR",
+        "nameAr": "كوستاريكا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "XK",
+        "nameAr": "كوسوفو",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CO",
+        "nameAr": "كولومبيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KI",
+        "nameAr": "كيريباتي",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KE",
+        "nameAr": "كينيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LV",
+        "nameAr": "لاتفيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LA",
+        "nameAr": "لاوس",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LB",
+        "nameAr": "لبنان",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LU",
+        "nameAr": "لوكسمبورغ",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LY",
+        "nameAr": "ليبيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LR",
+        "nameAr": "ليبيريا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LT",
+        "nameAr": "ليتوانيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LI",
+        "nameAr": "ليختنشتاين",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LS",
+        "nameAr": "ليسوتو",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MT",
+        "nameAr": "مالطا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ML",
+        "nameAr": "مالي",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MY",
+        "nameAr": "ماليزيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "YT",
+        "nameAr": "مايوت",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MG",
+        "nameAr": "مدغشقر",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "EG",
+        "nameAr": "مصر",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MK",
+        "nameAr": "مقدونيا الشمالية",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MW",
+        "nameAr": "ملاوي",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MO",
+        "nameAr": "منطقة ماكاو الإدارية الخاصة",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MN",
+        "nameAr": "منغوليا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MR",
+        "nameAr": "موريتانيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MU",
+        "nameAr": "موريشيوس",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MZ",
+        "nameAr": "موزمبيق",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MD",
+        "nameAr": "مولدوفا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MC",
+        "nameAr": "موناكو",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MS",
+        "nameAr": "مونتسرات",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MM",
+        "nameAr": "ميانمار",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "FM",
+        "nameAr": "ميكرونيزيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NA",
+        "nameAr": "ناميبيا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NR",
+        "nameAr": "ناورو",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NP",
+        "nameAr": "نيبال",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NG",
+        "nameAr": "نيجيريا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NI",
+        "nameAr": "نيكاراغوا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NZ",
+        "nameAr": "نيوزيلندا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NU",
+        "nameAr": "نيوي",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "HT",
+        "nameAr": "هايتي",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "HN",
+        "nameAr": "هندوراس",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "HU",
+        "nameAr": "هنغاريا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NL",
+        "nameAr": "هولندا",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BQ",
+        "nameAr": "هولندا الكاريبية",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "HK",
+        "nameAr": "هونغ كونغ الصينية (منطقة إدارية خاصة)",
+        "status": "safe_fallback_only_vehicle_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      }
+    ]
+  },
+  "ruleEvaluation": {
+    "sortBy": [
+      "priority_desc",
+      "specificity_desc"
+    ],
+    "fallbackStatus": "needs_official_confirmation",
+    "mustEvaluateEveryBorderLeg": true,
+    "mustEvaluateOwnershipAndAuthorization": true,
+    "mustEvaluateInsuranceTerritoryAndDates": true,
+    "mustEvaluateTemporaryImportDuration": true
+  },
+  "rules": [
+    {
+      "id": "veh_sa_departing_sa_registered_core",
+      "country": "SA",
+      "direction": "exit",
+      "ruleType": "sa_registered_vehicle_exit_core",
+      "priority": 300,
+      "appliesTo": {
+        "vehicleRegistrationCountry": "SA",
+        "transportMode": "land"
+      },
+      "requirements": {
+        "vehicleOfficiallyRegistered": true,
+        "vehicleRegistrationValid": true,
+        "exportPlatesNotAccepted": true,
+        "driverLicenseValid": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "SA_REGISTERED_VEHICLE_EXIT_CORE",
+        "messageAr": "للمركبة السعودية المغادرة برًا يجب أن تكون مسجلة رسميًا، وترخيصها ساريًا، وألا تحمل لوحات تصدير، وأن تكون رخصة السائق سارية."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_sa_zatca_traveler_customs"
+      ]
+    },
+    {
+      "id": "veh_sa_departing_non_owner_authorization",
+      "country": "SA",
+      "direction": "exit",
+      "ruleType": "driver_authorization",
+      "priority": 400,
+      "appliesTo": {
+        "vehicleRegistrationCountry": "SA",
+        "driverIsOwner": false,
+        "vehicleOwnershipTypes": [
+          "individual_other_person",
+          "company",
+          "institution",
+          "rental"
+        ]
+      },
+      "requirements": {
+        "validAuthorizationRequired": true,
+        "authorizationMustCoverExternalDriving": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "SA_EXTERNAL_VEHICLE_AUTHORIZATION_REQUIRED",
+        "messageAr": "إذا كانت المركبة مستأجرة أو مملوكة لشركة/مؤسسة أو لشخص آخر، يجب وجود تفويض ساري يجيز قيادتها خارج المملكة وفق الحالة."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_sa_zatca_traveler_customs",
+        "src_sa_absher_vehicle_authorization"
+      ]
+    },
+    {
+      "id": "veh_sa_departing_neighbor_non_gcc_cpd_or_triptyque",
+      "country": "SA",
+      "direction": "exit",
+      "ruleType": "customs_guarantee_for_neighbor_non_gcc",
+      "priority": 450,
+      "appliesTo": {
+        "vehicleRegistrationCountry": "SA",
+        "destinationRelation": "neighboring_non_gcc_country"
+      },
+      "requirements": {
+        "recognizedCpdOrTriptyque": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "SA_NON_GCC_NEIGHBOR_CPD_OR_TRIPTYQUE",
+        "messageAr": "تطلب زاتكا للمركبة السعودية المغادرة إلى دولة مجاورة غير خليجية دفتر تربتك/دفتر مكث معترفًا به ضمن إجراءات ضمان الرسوم الجمركية."
+      },
+      "engineBehavior": {
+        "doNotApplyAutomaticallyToGccDestination": true,
+        "mustCheckDestinationTemporaryImportRuleToo": true
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_sa_zatca_traveler_customs"
+      ]
+    },
+    {
+      "id": "veh_sa_incoming_foreign_core",
+      "country": "SA",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 500,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_SA",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "vehicleOfficiallyRegisteredInRegistrationCountry": true,
+        "vehicleRegistrationValid": true,
+        "saudiTerritoryInsuranceRequired": true,
+        "driverMustBeOwnerOrProperlyAuthorized": true,
+        "driverLicenseValid": true,
+        "rightHandDriveNotAccepted": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "SA_FOREIGN_VEHICLE_TEMP_ENTRY_CORE",
+        "messageAr": "لدخول مركبة أجنبية مؤقتًا إلى السعودية يلزم تسجيل وترخيص ساريان، وتأمين يغطي السعودية، وأن يكون السائق مالكًا أو مفوضًا أصولًا، مع رخصة قيادة سارية؛ وتمنع المركبات ذات المقود الأيمن."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_sa_zatca_traveler_customs"
+      ]
+    },
+    {
+      "id": "veh_sa_incoming_foreign_driver_residence_link",
+      "country": "SA",
+      "direction": "entry",
+      "ruleType": "registration_country_residence_link",
+      "priority": 520,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_SA",
+        "driverNotCitizenOfVehicleRegistrationCountry": true
+      },
+      "requirements": {
+        "validResidenceInVehicleRegistrationCountry": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "SA_FOREIGN_VEHICLE_DRIVER_RESIDENCE_IN_REGISTRATION_COUNTRY",
+        "messageAr": "إذا لم يكن السائق مواطنًا للدولة المسجلة فيها المركبة، تشترط زاتكا إقامة صالحة له في بلد تسجيل المركبة."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_sa_zatca_traveler_customs"
+      ]
+    },
+    {
+      "id": "veh_sa_non_gcc_foreign_cpd_180_days",
+      "country": "SA",
+      "direction": "entry",
+      "ruleType": "temporary_entry_duration",
+      "priority": 550,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "NON_GCC",
+        "entryPurpose": "temporary",
+        "cpdStatus": "valid_recognized"
+      },
+      "requirements": {
+        "temporaryAdmissionDays": 180
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "SA_FOREIGN_NON_GCC_CPD_180_DAYS",
+        "messageAr": "السيارة السياحية الأجنبية غير المسجلة في دولة خليجية والمضمونة بدفتر مرور دولي ساري تمنح إدخالًا مؤقتًا لمدة 180 يومًا وفق الدليل الجمركي."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_sa_zatca_temp_foreign_vehicle"
+      ]
+    },
+    {
+      "id": "veh_sa_non_gcc_foreign_no_cpd_90_days",
+      "country": "SA",
+      "direction": "entry",
+      "ruleType": "temporary_entry_duration",
+      "priority": 540,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "NON_GCC",
+        "entryPurpose": "temporary",
+        "cpdStatus": "none"
+      },
+      "requirements": {
+        "temporaryAdmissionDays": 90,
+        "possibleEquivalentExtensionWithGuarantee": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "SA_FOREIGN_NON_GCC_NO_CPD_90_DAYS",
+        "messageAr": "السيارة السياحية الأجنبية غير الخليجية غير المضمونة بدفتر مرور دولي تمنح 90 يومًا، ويمكن تمديد مدة مماثلة عند تقديم ضمان مصرفي أو تأمين نقدي بقيمة الرسوم الجمركية وفق الدليل المنشور."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_sa_zatca_temp_foreign_vehicle"
+      ]
+    },
+    {
+      "id": "veh_sa_gcc_registered_90_of_365_specific_owners",
+      "country": "SA",
+      "direction": "entry",
+      "ruleType": "gcc_registered_vehicle_stay_limit",
+      "priority": 650,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "GCC_EXCEPT_SA",
+        "vehicleOwnerOrAuthorizedDriverStatus": [
+          "saudi_citizen",
+          "saudi_resident_non_gcc"
+        ]
+      },
+      "requirements": {
+        "maximumDaysInSaudiWithin365": 90,
+        "daysMayBeConsecutiveOrNonConsecutive": true,
+        "effectiveFrom": "2026-08-26",
+        "extensionMaxDays": 30,
+        "finesSar": [
+          1000,
+          2000
+        ]
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "SA_GCC_VEHICLE_90_DAYS_IN_365",
+        "messageAr": "اعتباراً من 26 أغسطس 2026: المركبة المسجلة في دولة خليجية ويملكها مواطن سعودي أو مقيم في السعودية (غير خليجي)، أو يفوّض أحدهما بقيادتها، تبقى في السعودية 90 يوماً كحد أقصى، متصلة أو منفصلة، خلال 365 يوماً من أول دخول. يمكن طلب تمديد حتى 30 يوماً إلكترونياً من وزارة الداخلية قبل انتهاء المدة، بشرط سريان رخصة السير والتأمين (لا يُقبل الطلب بعد انتهائها). المخالفة: غرامة من 1000 إلى 2000 ريال وحجز المركبة حتى تُسجَّل في السعودية أو يُتعهد بإخراجها بعد السداد."
+      },
+      "lastVerified": "2026-12-01",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_sa_zatca_gcc_vehicle_90d_20260821",
+        "src_sa_uqn_gcc_vehicle_stay_procedures_20260821"
+      ]
+    },
+    {
+      "id": "veh_sa_bh_causeway_insurance_service",
+      "country": "SA",
+      "destinationCountry": "BH",
+      "direction": "exit",
+      "ruleType": "border_vehicle_insurance_service",
+      "priority": 300,
+      "appliesTo": {
+        "borderCrossingId": "bc_sa_bh_king_fahd_causeway"
+      },
+      "decision": {
+        "status": "service_available",
+        "code": "KFCA_VEHICLE_INSURANCE_PURCHASE_AVAILABLE",
+        "messageAr": "يمكن للمسافر شراء أو تمديد تأمين المركبة قبل المغادرة إلى البحرين عبر تطبيق جسر."
+      },
+      "engineBehavior": {
+        "doNotInferCoverageFromPurchaseAvailability": true,
+        "mustCheckPolicyDatesAndVehicle": true
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_kfca_vehicle_insurance_eservices"
+      ]
+    },
+    {
+      "id": "veh_jo_foreign_core_temp_entry",
+      "country": "JO",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 500,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_JO",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "vehicleOfficiallyRegistered": true,
+        "vehicleRegistrationValid": true,
+        "exportPlatesNotAccepted": true,
+        "localJordanInsuranceRequired": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "JO_FOREIGN_VEHICLE_TEMP_ENTRY_CORE",
+        "messageAr": "لإدخال سيارة ركوب أجنبية مؤقتًا إلى الأردن يجب أن تكون مسجلة ومرخصة أصولًا وألا تحمل لوحات تصدير وأن تكون مؤمنة محليًا بما يغطي الأراضي الأردنية. يمكن طلب رخصة الإدخال المؤقت أو تجديدها إلكترونياً عبر موقع الجمارك الأردنية (services.customs.gov.jo/ForeignCarLice) وتصلك النتيجة برسالة نصية، وقسم السيارات الأجنبية صار في مركز جمرك عمّان/الماضونة منذ سبتمبر 2026."
+      },
+      "lastVerified": "2026-12-01",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_jo_customs_temp_vehicle_manual",
+        "src_jo_customs_foreign_car_licence_eservice",
+        "src_mamlaka_jo_foreign_cars_section_madouneh_20260916"
+      ]
+    },
+    {
+      "id": "veh_jo_cpd_six_months",
+      "country": "JO",
+      "direction": "entry",
+      "ruleType": "temporary_entry_duration",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_JO",
+        "cpdStatus": "valid"
+      },
+      "requirements": {
+        "temporaryAdmissionMonths": 6
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "JO_CPD_TEMP_ENTRY_6_MONTHS",
+        "messageAr": "تمنح السيارة الأجنبية المضمونة بدفتر مرور دولي رخصة إدخال مؤقت لمدة 6 أشهر وفق الدليل الجمركي الأردني."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_jo_customs_temp_vehicle_manual"
+      ]
+    },
+    {
+      "id": "veh_jo_no_cpd_three_plus_three",
+      "country": "JO",
+      "direction": "entry",
+      "ruleType": "temporary_entry_duration",
+      "priority": 550,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_JO",
+        "cpdStatus": "none"
+      },
+      "requirements": {
+        "initialTemporaryAdmissionMonths": 3,
+        "possibleAdditionalMonths": 3,
+        "extensionGuaranteeType": "bank_guarantee"
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "JO_NO_CPD_3_MONTHS_PLUS_GUARANTEE_EXTENSION",
+        "messageAr": "تمنح السيارة الأجنبية غير المضمونة بدفتر مرور دولي 3 أشهر، ويمكن تمديدها 3 أشهر أخرى لقاء كفالة بنكية وفق الدليل الجمركي الأردني."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_jo_customs_temp_vehicle_manual"
+      ]
+    },
+    {
+      "id": "veh_jo_authorized_driver_supported",
+      "country": "JO",
+      "direction": "entry",
+      "ruleType": "authorized_driver",
+      "priority": 530,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_JO",
+        "driverIsOwner": false
+      },
+      "requirements": {
+        "authorizedDriverMustBeRecordedOrProperlyAuthorized": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "JO_FOREIGN_VEHICLE_AUTHORIZED_DRIVER",
+        "messageAr": "يدعم نظام الجمارك الأردني إضافة موكل على رخصة الإدخال المؤقت، لذلك يجب التحقق من الوكالة/التفويض إذا لم يكن السائق هو المالك."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_jo_customs_temp_vehicle_services"
+      ]
+    },
+    {
+      "id": "veh_kw_non_gcc_temp_entry_cpd_6_months",
+      "country": "KW",
+      "direction": "entry_exit",
+      "ruleType": "temporary_entry_duration",
+      "priority": 570,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "NON_GCC",
+        "entryPurpose": "temporary",
+        "cpdStatus": [
+          "valid",
+          "valid_recognized"
+        ]
+      },
+      "requirements": {
+        "temporaryAdmissionMonths": 6,
+        "cpdMustRemainValidForAdmissionPeriod": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "KW_NON_GCC_CPD_TEMP_ENTRY_6_MONTHS",
+        "messageAr": "للمركبة السياحية الأجنبية غير المسجلة في دولة خليجية، تمنح الكويت إدخالًا مؤقتًا لمدة 6 أشهر إذا كانت مغطاة بدفتر مرور دولي معتمد وساري."
+      },
+      "lastVerified": "2026-09-17",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_kw_customs_temp_vehicle_rules"
+      ]
+    },
+    {
+      "id": "veh_kw_non_gcc_temp_entry_no_cpd_3_months",
+      "country": "KW",
+      "direction": "entry_exit",
+      "ruleType": "temporary_entry_duration",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "NON_GCC",
+        "entryPurpose": "temporary",
+        "cpdStatus": "none"
+      },
+      "requirements": {
+        "temporaryAdmissionMonths": 3,
+        "renewableForSimilarPeriodWithGuarantee": true,
+        "guaranteeMayBeBankOrCashEquivalentToCustomsDuties": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "KW_NON_GCC_NO_CPD_TEMP_ENTRY_3_MONTHS",
+        "messageAr": "للمركبة السياحية الأجنبية غير الخليجية غير المغطاة بدفتر مرور دولي، تمنح الكويت إدخالًا مؤقتًا لمدة 3 أشهر، ويمكن التجديد لمدة مماثلة بضمان مصرفي أو تأمين نقدي يعادل الرسوم الجمركية."
+      },
+      "lastVerified": "2026-09-17",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_kw_customs_temp_vehicle_rules"
+      ]
+    },
+    {
+      "id": "veh_kw_non_gcc_temp_entry_core_documents_insurance",
+      "country": "KW",
+      "direction": "entry_exit",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 580,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "NON_GCC",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "vehicleOfficiallyRegistered": true,
+        "vehicleLicenceValid": true,
+        "exportPlatesNotAccepted": true,
+        "kuwaitApprovedInsuranceRequired": true,
+        "driverMustBeOwnerOrDulyAuthorized": true,
+        "validDrivingLicenceRequired": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "KW_NON_GCC_TEMP_ENTRY_CORE",
+        "messageAr": "لإدخال المركبة السياحية الأجنبية غير الخليجية مؤقتًا إلى الكويت يجب أن تكون مسجلة ومرخصة أصولًا، وألا تحمل لوحات تصدير، وأن يكون لديها تأمين معتمد يغطي الكويت، وأن يكون السائق مالكًا أو مفوضًا أصولًا ويحمل رخصة قيادة سارية."
+      },
+      "lastVerified": "2026-09-17",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_kw_customs_temp_vehicle_rules"
+      ]
+    },
+    {
+      "id": "veh_kw_cpd_authenticity_ait_fia",
+      "country": "KW",
+      "direction": "entry_exit",
+      "ruleType": "cpd_authenticity",
+      "priority": 500,
+      "appliesTo": {
+        "cpdPresented": true
+      },
+      "requirements": {
+        "mustBeIssuedWithinAITFIAGuaranteeNetwork": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "KW_CPD_MUST_BE_AIT_FIA_GUARANTEED",
+        "messageAr": "إذا كان معك دفتر عبور جمركي للسيارة (كارنيه)، فيجب أن يكون صادرًا من نادي سيارات معتمد دوليًا؛ جمارك الكويت لا تقبل غير ذلك."
+      },
+      "engineBehavior": {
+        "doesNotMeanCpdRequiredForEveryVehicle": true
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_kw_customs_cpd_auth_20260519"
+      ]
+    },
+    {
+      "id": "veh_iq_foreign_private_vehicle_lawful_temp_entry",
+      "country": "IQ",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 545,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_IQ",
+        "entryPurpose": "temporary",
+        "vehicleTypes": [
+          "car",
+          "motorcycle"
+        ]
+      },
+      "requirements": {
+        "vehicleMustEnterThroughLawfulBorderProcedure": true,
+        "registrationAndOwnershipDocumentsRequired": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "IQ_FOREIGN_VEHICLE_LAWFUL_TEMP_ENTRY",
+        "messageAr": "أدخل سيارتك إلى العراق بصورة رسمية عبر إجراءات المنفذ (لا تدخل من طرق غير رسمية)، واحمل رخصة سير المركبة، وما يثبت ملكيتها لك أو تفويضاً ساري المفعول من مالكها."
+      },
+      "lastVerified": "2026-12-01",
+      "verificationStatus": "verified_current",
+      "confidence": "official_operationally_verified",
+      "sourceIds": [
+        "src_iq_ina_vehicle_legal_entry_20260422"
+      ]
+    },
+    {
+      "id": "veh_iq_cpd_required_private_vehicle",
+      "country": "IQ",
+      "direction": "entry_exit",
+      "ruleType": "cpd_requirement",
+      "priority": 540,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_IQ",
+        "entryPurpose": "temporary",
+        "vehicleTypes": [
+          "car",
+          "motorcycle"
+        ]
+      },
+      "requirements": {
+        "recognizedCpdRequired": true,
+        "mustBeValidForTrip": true,
+        "mustBeStampedOnEntryAndExit": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "IQ_CPD_REQUIRED_FOR_TEMP_PRIVATE_VEHICLE",
+        "messageAr": "لدخول العراق بسيارتك تحتاج دفتر عبور جمركي للسيارة (كارنيه) ساري المفعول، يُختم عند الدخول وعند الخروج. استخرجه قبل السفر من نادي السيارات في بلدك."
+      },
+      "engineBehavior": {
+        "missingCpdIsActionRequiredNotOfficialGap": true,
+        "doesNotInventFeeOrAdmissionDuration": true
+      },
+      "lastVerified": "2026-09-17",
+      "verificationStatus": "verified_current",
+      "confidence": "official_operational_reference",
+      "sourceIds": [
+        "src_it_aci_cpd_iraq_2026",
+        "src_fia_cpd_system"
+      ]
+    },
+    {
+      "id": "veh_global_cpd_definition",
+      "countryScope": "GLOBAL",
+      "ruleType": "cpd_definition",
+      "priority": 50,
+      "appliesTo": {
+        "cpdPresented": true
+      },
+      "decision": {
+        "status": "informational",
+        "code": "CPD_INTERNATIONAL_TEMPORARY_IMPORT_GUARANTEE",
+        "messageAr": "دفتر العبور الجمركي للسيارة (كارنيه) وثيقة دولية تسمح بإدخال سيارتك مؤقتًا دون دفع الجمارك، بشرط أن تخرج بها."
+      },
+      "engineBehavior": {
+        "neverInferCountryRequirementFromGlobalDefinition": true,
+        "countrySpecificRuleRequired": true
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "confidence": "international_operational_reference",
+      "sourceIds": [
+        "src_fia_cpd_system"
+      ]
+    },
+    {
+      "id": "veh_global_rental_company_financed_guard",
+      "countryScope": "GLOBAL",
+      "ruleType": "ownership_restriction_guard",
+      "priority": 900,
+      "appliesTo": {
+        "vehicleOwnershipTypes": [
+          "rental",
+          "company",
+          "financed_or_leased",
+          "other_person"
+        ]
+      },
+      "decision": {
+        "status": "needs_official_confirmation",
+        "code": "NON_SELF_OWNED_VEHICLE_REQUIRES_COUNTRY_SPECIFIC_AUTHORIZATION_CHECK",
+        "messageAr": "المركبات المستأجرة أو التابعة لشركة أو الممولة/المؤجرة تمويليًا أو المملوكة لشخص آخر لا تحصل على أهلية خضراء تلقائيًا؛ يجب التحقق من التفويض وشروط شركة التأجير/التمويل وقانون دولة التسجيل ودول العبور."
+      },
+      "engineBehavior": {
+        "blockGreenUntilSpecificAuthorizationRuleSatisfied": true,
+        "doNotAssumeOwnerConsentEqualsBorderAuthorization": true
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "safety_guard",
+      "confidence": "guard_not_substantive_country_rule",
+      "sourceIds": [
+        "src_sa_zatca_traveler_customs",
+        "src_sa_absher_vehicle_authorization"
+      ]
+    },
+    {
+      "id": "veh_global_trailer_motorcycle_guard",
+      "countryScope": "GLOBAL",
+      "ruleType": "special_vehicle_guard",
+      "priority": 900,
+      "appliesTo": {
+        "vehicleTypes": [
+          "motorcycle",
+          "trailer",
+          "caravan",
+          "semi_trailer"
+        ]
+      },
+      "decision": {
+        "status": "needs_official_confirmation",
+        "code": "SPECIAL_VEHICLE_REQUIRES_SPECIFIC_BORDER_RULE",
+        "messageAr": "الدراجة النارية أو المقطورة أو الكرفان لا تُعامل تلقائيًا كسيارة ركوب خاصة؛ يجب فحص قواعد التسجيل والتأمين والإدخال المؤقت لكل دولة ومنفذ."
+      },
+      "engineBehavior": {
+        "blockGenericPassengerCarRuleFromAutoGreen": true
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "safety_guard",
+      "confidence": "guard_against_overgeneralization",
+      "sourceIds": [
+        "src_fia_cpd_system"
+      ]
+    },
+    {
+      "id": "veh_qa_non_gcc_temp_entry_core",
+      "country": "QA",
+      "direction": "entry_exit",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 570,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "NON_GCC",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "vehicleOfficiallyRegistered": true,
+        "vehicleLicenceValid": true,
+        "exportPlatesNotAccepted": true,
+        "destinationApprovedInsuranceRequired": true,
+        "driverMustBeOwnerOrDulyAuthorized": true,
+        "validDrivingLicenceRequired": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_QA_NON_GCC_TEMP_ENTRY_CORE",
+        "messageAr": "لإدخال المركبة السياحية الأجنبية غير الخليجية مؤقتًا إلى قطر يجب أن تكون مسجلة ومرخصة أصولًا، وألا تحمل لوحات تصدير، وأن يغطيها تأمين معتمد في الدولة، وأن يكون السائق مالكًا أو مفوضًا أصولًا ويحمل رخصة قيادة سارية."
+      },
+      "engineBehavior": {
+        "appliesOnlyToNonGccRegisteredTouristVehicles": true,
+        "doesNotGeneralizeToTrailerOrCaravanWithoutSpecificRule": true
+      },
+      "lastVerified": "2026-09-18",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_gcc_unified_customs_foreign_tourist_vehicle_2026"
+      ]
+    },
+    {
+      "id": "veh_qa_non_gcc_temp_entry_cpd_6_months",
+      "country": "QA",
+      "direction": "entry_exit",
+      "ruleType": "temporary_entry_duration",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "NON_GCC",
+        "entryPurpose": "temporary",
+        "cpdStatus": [
+          "valid",
+          "valid_recognized"
+        ]
+      },
+      "requirements": {
+        "temporaryAdmissionMonths": 6,
+        "recognizedCpdRequired": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_QA_NON_GCC_TEMP_ENTRY_CPD_6_MONTHS",
+        "messageAr": "المركبة السياحية الأجنبية غير الخليجية المضمونة بدفتر مرور دولي ساري ومعترف به يمكن أن تحصل في قطر على إدخال مؤقت لمدة 6 أشهر وفق الضوابط الجمركية الموحدة."
+      },
+      "engineBehavior": {
+        "appliesOnlyToNonGccRegisteredTouristVehicles": true,
+        "doesNotGeneralizeToTrailerOrCaravanWithoutSpecificRule": true
+      },
+      "lastVerified": "2026-09-18",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_gcc_unified_customs_foreign_tourist_vehicle_2026"
+      ]
+    },
+    {
+      "id": "veh_qa_non_gcc_temp_entry_no_cpd_3_months",
+      "country": "QA",
+      "direction": "entry_exit",
+      "ruleType": "temporary_entry_duration",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "NON_GCC",
+        "entryPurpose": "temporary",
+        "cpdStatus": "none"
+      },
+      "requirements": {
+        "temporaryAdmissionMonths": 3,
+        "renewableForSimilarPeriodWithGuarantee": true,
+        "guaranteeMayBeBankOrCashEquivalentToCustomsDuties": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_QA_NON_GCC_TEMP_ENTRY_NO_CPD_3_MONTHS",
+        "messageAr": "المركبة السياحية الأجنبية غير الخليجية غير المضمونة بدفتر مرور دولي يمكن أن تحصل في قطر على إدخال مؤقت لمدة 3 أشهر، قابلة للتمديد لمدة مماثلة عند تقديم الضمان الجمركي المطلوب."
+      },
+      "engineBehavior": {
+        "appliesOnlyToNonGccRegisteredTouristVehicles": true,
+        "doesNotGeneralizeToTrailerOrCaravanWithoutSpecificRule": true
+      },
+      "lastVerified": "2026-09-18",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_gcc_unified_customs_foreign_tourist_vehicle_2026"
+      ]
+    },
+    {
+      "id": "veh_ae_non_gcc_temp_entry_core",
+      "country": "AE",
+      "direction": "entry_exit",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 570,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "NON_GCC",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "vehicleOfficiallyRegistered": true,
+        "vehicleLicenceValid": true,
+        "exportPlatesNotAccepted": true,
+        "destinationApprovedInsuranceRequired": true,
+        "driverMustBeOwnerOrDulyAuthorized": true,
+        "validDrivingLicenceRequired": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_AE_NON_GCC_TEMP_ENTRY_CORE",
+        "messageAr": "لإدخال المركبة السياحية الأجنبية غير الخليجية مؤقتًا إلى الإمارات يجب أن تكون مسجلة ومرخصة أصولًا، وألا تحمل لوحات تصدير، وأن يغطيها تأمين معتمد في الدولة، وأن يكون السائق مالكًا أو مفوضًا أصولًا ويحمل رخصة قيادة سارية."
+      },
+      "engineBehavior": {
+        "appliesOnlyToNonGccRegisteredTouristVehicles": true,
+        "doesNotGeneralizeToTrailerOrCaravanWithoutSpecificRule": true
+      },
+      "lastVerified": "2026-09-18",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_gcc_unified_customs_foreign_tourist_vehicle_2026"
+      ]
+    },
+    {
+      "id": "veh_ae_non_gcc_temp_entry_cpd_6_months",
+      "country": "AE",
+      "direction": "entry_exit",
+      "ruleType": "temporary_entry_duration",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "NON_GCC",
+        "entryPurpose": "temporary",
+        "cpdStatus": [
+          "valid",
+          "valid_recognized"
+        ]
+      },
+      "requirements": {
+        "temporaryAdmissionMonths": 6,
+        "recognizedCpdRequired": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_AE_NON_GCC_TEMP_ENTRY_CPD_6_MONTHS",
+        "messageAr": "المركبة السياحية الأجنبية غير الخليجية المضمونة بدفتر مرور دولي ساري ومعترف به يمكن أن تحصل في الإمارات على إدخال مؤقت لمدة 6 أشهر وفق الضوابط الجمركية الموحدة."
+      },
+      "engineBehavior": {
+        "appliesOnlyToNonGccRegisteredTouristVehicles": true,
+        "doesNotGeneralizeToTrailerOrCaravanWithoutSpecificRule": true
+      },
+      "lastVerified": "2026-09-18",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_gcc_unified_customs_foreign_tourist_vehicle_2026"
+      ]
+    },
+    {
+      "id": "veh_ae_non_gcc_temp_entry_no_cpd_3_months",
+      "country": "AE",
+      "direction": "entry_exit",
+      "ruleType": "temporary_entry_duration",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "NON_GCC",
+        "entryPurpose": "temporary",
+        "cpdStatus": "none"
+      },
+      "requirements": {
+        "temporaryAdmissionMonths": 3,
+        "renewableForSimilarPeriodWithGuarantee": true,
+        "guaranteeMayBeBankOrCashEquivalentToCustomsDuties": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_AE_NON_GCC_TEMP_ENTRY_NO_CPD_3_MONTHS",
+        "messageAr": "المركبة السياحية الأجنبية غير الخليجية غير المضمونة بدفتر مرور دولي يمكن أن تحصل في الإمارات على إدخال مؤقت لمدة 3 أشهر، قابلة للتمديد لمدة مماثلة عند تقديم الضمان الجمركي المطلوب."
+      },
+      "engineBehavior": {
+        "appliesOnlyToNonGccRegisteredTouristVehicles": true,
+        "doesNotGeneralizeToTrailerOrCaravanWithoutSpecificRule": true
+      },
+      "lastVerified": "2026-09-18",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_gcc_unified_customs_foreign_tourist_vehicle_2026"
+      ]
+    },
+    {
+      "id": "veh_om_non_gcc_temp_entry_core",
+      "country": "OM",
+      "direction": "entry_exit",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 570,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "NON_GCC",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "vehicleOfficiallyRegistered": true,
+        "vehicleLicenceValid": true,
+        "exportPlatesNotAccepted": true,
+        "destinationApprovedInsuranceRequired": true,
+        "driverMustBeOwnerOrDulyAuthorized": true,
+        "validDrivingLicenceRequired": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_OM_NON_GCC_TEMP_ENTRY_CORE",
+        "messageAr": "لإدخال المركبة السياحية الأجنبية غير الخليجية مؤقتًا إلى عُمان يجب أن تكون مسجلة ومرخصة أصولًا، وألا تحمل لوحات تصدير، وأن يغطيها تأمين معتمد في الدولة، وأن يكون السائق مالكًا أو مفوضًا أصولًا ويحمل رخصة قيادة سارية."
+      },
+      "engineBehavior": {
+        "appliesOnlyToNonGccRegisteredTouristVehicles": true,
+        "doesNotGeneralizeToTrailerOrCaravanWithoutSpecificRule": true
+      },
+      "lastVerified": "2026-09-18",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_gcc_unified_customs_foreign_tourist_vehicle_2026"
+      ]
+    },
+    {
+      "id": "veh_om_non_gcc_temp_entry_cpd_6_months",
+      "country": "OM",
+      "direction": "entry_exit",
+      "ruleType": "temporary_entry_duration",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "NON_GCC",
+        "entryPurpose": "temporary",
+        "cpdStatus": [
+          "valid",
+          "valid_recognized"
+        ]
+      },
+      "requirements": {
+        "temporaryAdmissionMonths": 6,
+        "recognizedCpdRequired": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_OM_NON_GCC_TEMP_ENTRY_CPD_6_MONTHS",
+        "messageAr": "المركبة السياحية الأجنبية غير الخليجية المضمونة بدفتر مرور دولي ساري ومعترف به يمكن أن تحصل في عُمان على إدخال مؤقت لمدة 6 أشهر وفق الضوابط الجمركية الموحدة."
+      },
+      "engineBehavior": {
+        "appliesOnlyToNonGccRegisteredTouristVehicles": true,
+        "doesNotGeneralizeToTrailerOrCaravanWithoutSpecificRule": true
+      },
+      "lastVerified": "2026-09-18",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_gcc_unified_customs_foreign_tourist_vehicle_2026"
+      ]
+    },
+    {
+      "id": "veh_om_non_gcc_temp_entry_no_cpd_3_months",
+      "country": "OM",
+      "direction": "entry_exit",
+      "ruleType": "temporary_entry_duration",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "NON_GCC",
+        "entryPurpose": "temporary",
+        "cpdStatus": "none"
+      },
+      "requirements": {
+        "temporaryAdmissionMonths": 3,
+        "renewableForSimilarPeriodWithGuarantee": true,
+        "guaranteeMayBeBankOrCashEquivalentToCustomsDuties": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_OM_NON_GCC_TEMP_ENTRY_NO_CPD_3_MONTHS",
+        "messageAr": "المركبة السياحية الأجنبية غير الخليجية غير المضمونة بدفتر مرور دولي يمكن أن تحصل في عُمان على إدخال مؤقت لمدة 3 أشهر، قابلة للتمديد لمدة مماثلة عند تقديم الضمان الجمركي المطلوب."
+      },
+      "engineBehavior": {
+        "appliesOnlyToNonGccRegisteredTouristVehicles": true,
+        "doesNotGeneralizeToTrailerOrCaravanWithoutSpecificRule": true
+      },
+      "lastVerified": "2026-09-18",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_gcc_unified_customs_foreign_tourist_vehicle_2026"
+      ]
+    },
+    {
+      "id": "veh_bh_non_gcc_temp_entry_core",
+      "country": "BH",
+      "direction": "entry_exit",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 570,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "NON_GCC",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "vehicleOfficiallyRegistered": true,
+        "vehicleLicenceValid": true,
+        "exportPlatesNotAccepted": true,
+        "destinationApprovedInsuranceRequired": true,
+        "driverMustBeOwnerOrDulyAuthorized": true,
+        "validDrivingLicenceRequired": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_BH_NON_GCC_TEMP_ENTRY_CORE",
+        "messageAr": "لإدخال المركبة السياحية الأجنبية غير الخليجية مؤقتًا إلى البحرين يجب أن تكون مسجلة ومرخصة أصولًا، وألا تحمل لوحات تصدير، وأن يغطيها تأمين معتمد في الدولة، وأن يكون السائق مالكًا أو مفوضًا أصولًا ويحمل رخصة قيادة سارية."
+      },
+      "engineBehavior": {
+        "appliesOnlyToNonGccRegisteredTouristVehicles": true,
+        "doesNotGeneralizeToTrailerOrCaravanWithoutSpecificRule": true
+      },
+      "lastVerified": "2026-09-18",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_gcc_unified_customs_foreign_tourist_vehicle_2026"
+      ]
+    },
+    {
+      "id": "veh_bh_non_gcc_temp_entry_cpd_6_months",
+      "country": "BH",
+      "direction": "entry_exit",
+      "ruleType": "temporary_entry_duration",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "NON_GCC",
+        "entryPurpose": "temporary",
+        "cpdStatus": [
+          "valid",
+          "valid_recognized"
+        ]
+      },
+      "requirements": {
+        "temporaryAdmissionMonths": 6,
+        "recognizedCpdRequired": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_BH_NON_GCC_TEMP_ENTRY_CPD_6_MONTHS",
+        "messageAr": "المركبة السياحية الأجنبية غير الخليجية المضمونة بدفتر مرور دولي ساري ومعترف به يمكن أن تحصل في البحرين على إدخال مؤقت لمدة 6 أشهر وفق الضوابط الجمركية الموحدة."
+      },
+      "engineBehavior": {
+        "appliesOnlyToNonGccRegisteredTouristVehicles": true,
+        "doesNotGeneralizeToTrailerOrCaravanWithoutSpecificRule": true
+      },
+      "lastVerified": "2026-09-18",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_gcc_unified_customs_foreign_tourist_vehicle_2026"
+      ]
+    },
+    {
+      "id": "veh_bh_non_gcc_temp_entry_no_cpd_3_months",
+      "country": "BH",
+      "direction": "entry_exit",
+      "ruleType": "temporary_entry_duration",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "NON_GCC",
+        "entryPurpose": "temporary",
+        "cpdStatus": "none"
+      },
+      "requirements": {
+        "temporaryAdmissionMonths": 3,
+        "renewableForSimilarPeriodWithGuarantee": true,
+        "guaranteeMayBeBankOrCashEquivalentToCustomsDuties": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_BH_NON_GCC_TEMP_ENTRY_NO_CPD_3_MONTHS",
+        "messageAr": "المركبة السياحية الأجنبية غير الخليجية غير المضمونة بدفتر مرور دولي يمكن أن تحصل في البحرين على إدخال مؤقت لمدة 3 أشهر، قابلة للتمديد لمدة مماثلة عند تقديم الضمان الجمركي المطلوب."
+      },
+      "engineBehavior": {
+        "appliesOnlyToNonGccRegisteredTouristVehicles": true,
+        "doesNotGeneralizeToTrailerOrCaravanWithoutSpecificRule": true
+      },
+      "lastVerified": "2026-09-18",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_gcc_unified_customs_foreign_tourist_vehicle_2026"
+      ]
+    },
+    {
+      "id": "veh_tr_foreign_private_temp_entry_core",
+      "country": "TR",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 500,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_TR",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "privateUseOnly": true,
+        "registeredInCountryOfResidence": true,
+        "singleVehiclePerPerson": true,
+        "insuranceValidInTurkeyRequiredAtEntry": true,
+        "borderInsuranceAvailable": true,
+        "minimumDaysOutsideTurkeyLast12Months": 185,
+        "maxDaysPer180ForNonResidentForeigners": 90,
+        "maxDaysResidents": 730
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "TR_FOREIGN_VEHICLE_TEMP_ENTRY_CORE",
+        "messageAr": "لإدخال مركبتك مؤقتاً إلى تركيا: للاستخدام الخاص، مسجلة في بلد إقامتك، مركبة واحدة فقط، مع تأمين ساري في تركيا (يمكن إصداره قرب حدود الدخول)، وأن تكون قد أقمت خارج تركيا 185 يوماً على الأقل خلال آخر 12 شهراً. المدة: إن لم تكن لديك إقامة في تركيا فالحد الأقصى 90 يوماً خلال 180 يوماً (ولا تتجاوز مدة بقائك)؛ وإن كانت لديك إقامة فحسب مدة الإقامة دون تجاوز 730 يوماً. المدة الممنوحة تُختم في جوازك، وتعرف المتبقي منها وأي مخالفة عبر موقع ypti.ticaret.gov.tr. التصريح المسبق للمركبة (Taşıt Önbeyan على e-Devlet) يختصر وقت المنفذ. تجاوز المدة أو قيادة غير المخوّل للسيارة يعرّضك لغرامة (11,952 ليرة تركية في 2026)."
+      },
+      "lastVerified": "2026-12-01",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_tr_trade_foreign_vehicle_faq_20261015",
+        "src_tr_mfa_consulate_vehicle_guide_90_180",
+        "src_tr_trade_faq_accompanied_vehicles_fine_2026"
+      ]
+    },
+    {
+      "id": "veh_ae_gcc_registered_entry",
+      "country": "AE",
+      "direction": "entry",
+      "ruleType": "gcc_registered_vehicle_temporary_entry",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "GCC",
+        "vehicleRegistrationCountryScope": "NON_AE",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "vehicleRegistrationValid": true,
+        "driverMustBeOwnerOrDulyAuthorized": true,
+        "insuranceCoveringDestinationRequired": true,
+        "gccResidentLicenceAccepted": true,
+        "internationalDrivingPermitForVisitors": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_AE_GCC_REGISTERED_ENTRY",
+        "messageAr": "سيارتك المسجلة في دولة خليجية تدخل الإمارات مؤقتاً بشرط: رخصة سير (استمارة) سارية للمركبة، وأن يكون السائق مالكها أو معه تفويض ساري من المالك، ورخصة قيادة سارية. ويلزم تأمين ساري يغطي الإمارات (تحقق أن تأمينك يشمل الإمارات أو اشترِ تأميناً قبل العبور). إن كنت مقيماً في دولة خليجية فرخصة قيادة تلك الدولة كافية؛ وإن كنت زائراً من خارج الخليج فتلزمك رخصة قيادة دولية."
+      },
+      "lastVerified": "2026-12-01",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_ae_uae_portal_getting_in_by_road"
+      ]
+    },
+    {
+      "id": "veh_om_gcc_registered_entry",
+      "country": "OM",
+      "direction": "entry",
+      "ruleType": "gcc_registered_vehicle_temporary_entry",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "GCC",
+        "vehicleRegistrationCountryScope": "NON_OM",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "vehicleRegistrationValid": true,
+        "driverMustBeOwnerOrDulyAuthorized": true,
+        "insuranceCoveringDestinationRequired": true,
+        "orangeCardAccepted": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_OM_GCC_REGISTERED_ENTRY",
+        "messageAr": "سيارتك المسجلة في دولة خليجية تدخل عُمان مؤقتاً بشرط: رخصة سير (استمارة) سارية للمركبة، وأن يكون السائق مالكها أو معه تفويض ساري من المالك، ورخصة قيادة سارية. ويلزم تأمين يغطي سلطنة عُمان: إما «البطاقة البرتقالية» (بطاقة التأمين العربية الموحدة) من شركة تأمينك قبل السفر، أو تأمين يُشترى عند المنفذ."
+      },
+      "lastVerified": "2026-12-01",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_om_qanoon_arab_insurance_card_77"
+      ]
+    },
+    {
+      "id": "veh_qa_gcc_registered_entry",
+      "country": "QA",
+      "direction": "entry",
+      "ruleType": "gcc_registered_vehicle_temporary_entry",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "GCC",
+        "vehicleRegistrationCountryScope": "NON_QA",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "vehicleRegistrationValid": true,
+        "driverMustBeOwnerOrDulyAuthorized": true,
+        "qatarInsuranceRequired": true,
+        "shortTermInsuranceOnlineOnlyFrom": "2026-02-01",
+        "metrashPreRegistrationOptional": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_QA_GCC_REGISTERED_ENTRY",
+        "messageAr": "سيارتك المسجلة خارج قطر (ومنها الخليجية) تدخل عبر منفذ أبو سمرة بشرط: رخصة سير (استمارة) سارية للمركبة، وأن يكون السائق مالكها أو معه تفويض ساري من المالك، ورخصة قيادة سارية. والتأمين القطري إلزامي: منذ 1 فبراير 2026 يُشترى إلكترونياً قبل الوصول عبر نظام «مسار» (تطبيق وموقع المكتب الموحد القطري للتأمين)؛ المنفذ لم يعد يبيع تأميناً لأقل من شهر، ويبيع فقط لشهر فأكثر. ويمكنك تسريع العبور بالتسجيل المسبق في تطبيق مطراش (السفر ← التسجيل المسبق لمنفذ أبو سمرة)، وهو اختياري."
+      },
+      "lastVerified": "2026-12-01",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_qa_qna_msar_vehicle_insurance_20260119",
+        "src_qa_raya_msar_details_20260117",
+        "src_qa_peninsula_moi_metrash_abu_samra_20260526"
+      ]
+    },
+    {
+      "id": "veh_bh_gcc_registered_entry",
+      "country": "BH",
+      "direction": "entry",
+      "ruleType": "gcc_registered_vehicle_temporary_entry",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "GCC",
+        "vehicleRegistrationCountryScope": "NON_BH",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "vehicleRegistrationValid": true,
+        "driverMustBeOwnerOrDulyAuthorized": true,
+        "insuranceCoveringDestinationRequired": true,
+        "insuranceAvailableInJesrApp": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_BH_GCC_REGISTERED_ENTRY",
+        "messageAr": "سيارتك المسجلة في دولة خليجية تدخل البحرين عبر جسر الملك فهد بشرط: رخصة سير (استمارة) سارية للمركبة، وأن يكون السائق مالكها أو معه تفويض ساري من المالك، ورخصة قيادة سارية. ويلزم تأمين يغطي البحرين؛ يمكنك شراؤه مسبقاً من تطبيق «جسر» (المؤسسة العامة لجسر الملك فهد) قبل المغادرة، ومنه أيضاً تذكرة العبور والمسار السريع."
+      },
+      "lastVerified": "2026-12-01",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_kfca_service_hours_jesr_app_20261130"
+      ]
+    },
+    {
+      "id": "veh_eg_foreign_private_temp_release",
+      "country": "EG",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_EG",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "maxMonthsPerYear": 6,
+        "notBeyondForeignerResidencePeriod": true,
+        "taxSuspensionFeeUsd": true,
+        "triptyqueAccepted": true,
+        "driverMustBeOwnerOrDulyAuthorized": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_EG_FOREIGN_TEMP_RELEASE",
+        "messageAr": "مصر تفرج مؤقتاً عن سيارة الركوب الخاصة المسجلة خارجها (للمصري المقيم بالخارج والأجنبي والسائح والعابر) لمدة أقصاها 6 أشهر في السنة، وللأجنبي بما لا يتجاوز مدة إقامته المثبتة في جوازه. يلزم سداد «مقابل تعليق أداء الضريبة» بالدولار عند الدخول؛ يتحدد بالمدة (أول 3 أشهر ثم 3 أشهر تالية) وبسعة المحرك، ويزيد 50% عند مد صلاحية السير — تأكد من المبلغ في المنفذ. يُقبل دفتر التربتك (دفتر المرور الجمركي). تُركّب لوحات مؤقتة صفراء وتُسلَّم قبل المغادرة."
+      },
+      "lastVerified": "2026-12-01",
+      "verificationStatus": "reported_official_statement",
+      "confidence": "secondary_relay_of_official",
+      "sourceIds": [
+        "src_cnbcarabia_eg_customs_temp_car_release_20230429",
+        "src_youm7_eg_customs_temp_car_release_fees_20230429"
+      ]
+    },
+    {
+      "id": "veh_ir_foreign_private_temp_entry_cpd",
+      "country": "IR",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_IR",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "cpdOrAlternativeGuarantee": true,
+        "originalPlatesAcceptedSince": "2024-03",
+        "maxMonths": 3,
+        "customsMayShorten": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_IR_FOREIGN_TEMP_ENTRY_CPD",
+        "messageAr": "لإدخال سيارتك المسجلة خارج إيران مؤقتاً يلزم «دفتر المرور الجمركي» (CPD/كارنيه) يصدره نادي السيارات في بلد إقامتك، أو ضمان بديل (وديعة أو كفالة) عند المنفذ. منذ مارس 2024 تُقبل لوحات سيارتك الأصلية. المدة حتى 3 أشهر، وقد تقصّرها الجمارك عند الوصول، ويجب ختم دخول السيارة وخروجها من الجمارك."
+      },
+      "lastVerified": "2026-12-01",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_fia_taci_iran_foreign_plates_cpd_2024",
+        "src_taci_cpd_definition",
+        "src_tehrantimes_taci_cpd_period_20251214"
+      ]
+    },
+    {
+      "id": "veh_kw_gcc_registered_entry",
+      "country": "KW",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "GCC",
+        "vehicleRegistrationCountryScope": "NON_KW",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "vehicleRegistrationValid": true,
+        "driverMustBeOwnerOrDulyAuthorized": true,
+        "kuwaitApprovedInsuranceRequired": true,
+        "insuranceMaxDays": 365
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_KW_GCC_REGISTERED_ENTRY",
+        "messageAr": "سيارتك المسجلة في دولة خليجية تدخل الكويت مؤقتاً بشرط: رخصة سير سارية، وأن تكون مالكها أو معك تفويض ساري من المالك، ورخصة قيادة سارية. والتأمين الكويتي إلزامي: يُشترى عند المنفذ البري من شركات تأمين كويتية معتمدة بأسعار محددة ولمدة حتى سنة، ولا تدخل المركبة دون تأمين معتمد."
+      },
+      "lastVerified": "2026-12-01",
+      "verificationStatus": "verified_current",
+      "confidence": "secondary_relay_of_official",
+      "sourceIds": [
+        "src_alrai_kw_iru_foreign_vehicle_insurance_2025"
+      ]
+    },
+    {
+      "id": "veh_ge_foreign_private_temp_entry",
+      "country": "GE",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_GE",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "maxDays": 90,
+        "compulsoryLiabilityInsurance": true,
+        "insurancePeriodsDays": [
+          15,
+          30,
+          90,
+          365
+        ]
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_GE_FOREIGN_PRIVATE_TEMP_ENTRY",
+        "messageAr": "سيارتك المسجلة خارج جورجيا تبقى فيها 90 يوماً كحد أقصى من تاريخ الدخول (هيئة الإيرادات الجورجية). وتأمين المسؤولية المدنية الجورجي إلزامي للمركبات المسجلة في الخارج: يُشترى عند المنفذ أو مسبقاً عبر الإنترنت، لمدة 15 أو 30 أو 90 أو 365 يوماً، والسعر حسب نوع المركبة والمدة. احمل رخصة سير المركبة ورخصة قيادة سارية."
+      },
+      "lastVerified": "2026-12-01",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_ge_rs_temp_admission_vehicles_90d",
+        "src_jamnews_ge_foreign_vehicle_insurance_2018"
+      ]
+    },
+    {
+      "id": "veh_am_foreign_private_temp_entry",
+      "country": "AM",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_AM",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "maxMonths": 12,
+        "noExtension": true,
+        "firstVehicleDutyExemptForForeigners": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_AM_FOREIGN_PRIVATE_TEMP_ENTRY",
+        "messageAr": "يمكنك إدخال سيارتك الشخصية المسجلة خارج أرمينيا (ومن خارج دول الاتحاد الاقتصادي الأوراسي) مؤقتاً لمدة لا تتجاوز سنة، ولا تُمدد بعدها (لجنة الإيرادات الحكومية). يُصرَّح بها عند المنفذ، وأول مركبة يدخلها الأجنبي معفاة من الرسوم الجمركية. لا تسلّم السيارة لغيرك دون إذن كتابي من الجمارك."
+      },
+      "lastVerified": "2026-12-01",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_am_src_temp_import_vehicles_guide_2024",
+        "src_azattv_am_src_no_extension_2025"
+      ]
+    },
+    {
+      "id": "veh_eu_temp_admission_non_eu_vehicle",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 540,
+      "appliesTo": {
+        "vehicleRegistrationCountryGroup": "NON_EU",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "maxMonthsPer12": 6,
+        "dutyFree": true,
+        "insurance": "green_card_or_frontier"
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_EU_TEMP_ADMISSION_NON_EU_VEHICLE",
+        "messageAr": "سيارتك مسجلة خارج الاتحاد الأوروبي: يمكنك إدخالها مؤقتاً للاستعمال الشخصي بلا رسوم جمركية ولا ضريبة، بثلاثة شروط: أن تكون مقيماً خارج الاتحاد، وألا تبيعها أو تؤجرها أو تعيرها لمقيم هناك، وألا تتجاوز 6 أشهر خلال 12 شهراً، تُحسب من يوم أول دخول لأي دولة في الاتحاد. التأمين إلزامي: إن كانت دولة تسجيل سيارتك عضواً في نظام «البطاقة الخضراء» للتأمين الدولي (مثل تركيا والمغرب وتونس) فاحمل بطاقة خضراء صالحة لهذه الدولة. وإن لم تكن عضواً فاشترِ «تأمين الحدود» عند أول منفذ تدخله، ويصدر لمدة تصل إلى سنة. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_de_zoll_temp_import_vehicle",
+        "src_fi_tulli_temp_admission_6m",
+        "src_eu_directive_83_182_temp_import",
+        "src_unece_frontier_insurance_eea",
+        "src_uk_mib_green_card_frontier",
+        "src_hu_mabisz_green_card_members"
+      ],
+      "scope": "EU"
+    },
+    {
+      "id": "veh_gb_temp_import_non_resident",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 540,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_GB",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "maxMonths": 6,
+        "dutyFree": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_GB_TEMP_IMPORT_NON_RESIDENT",
+        "messageAr": "يمكنك إدخال سيارتك إلى بريطانيا مؤقتاً بلا ضريبة ولا رسوم جمركية إن كانت للاستعمال الشخصي، ولست مقيماً في بريطانيا، ولن تبيعها أو تعيرها أو تؤجرها هناك. إن بقيت أكثر من 6 أشهر أو أصبحت مقيماً يلزم تسجيلها وترخيصها في بريطانيا. التأمين إلزامي: إن كانت دولة تسجيل سيارتك عضواً في نظام «البطاقة الخضراء» للتأمين الدولي (مثل تركيا والمغرب وتونس) فاحمل بطاقة خضراء صالحة لهذه الدولة. وإن لم تكن عضواً فاشترِ «تأمين الحدود» عند أول منفذ تدخله، ويصدر لمدة تصل إلى سنة. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_uk_govuk_temporary_vehicle_imports",
+        "src_uk_mib_green_card_frontier"
+      ],
+      "country": "GB"
+    },
+    {
+      "id": "veh_xk_border_insurance_required",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_XK",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "frontierInsuranceMandatory": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_XK_BORDER_INSURANCE_REQUIRED",
+        "messageAr": "كوسوفو ليست عضواً في نظام البطاقة الخضراء، فلا تُقبل فيها: يلزم شراء تأمين حدود كوسوفي عند المنفذ (أو مسبقاً من مكتب التأمين الكوسوفي) لكل سيارة بلوحات أجنبية. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_ch_nbi_kosovo_frontier_insurance",
+        "src_generali_ch_green_card_countries"
+      ],
+      "country": "XK"
+    },
+    {
+      "id": "veh_al_insurance_green_card_or_frontier",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 520,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_AL",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "insurance": "green_card_or_frontier"
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_AL_INSURANCE_GREEN_CARD_OR_FRONTIER",
+        "messageAr": "لدخول ألبانيا بسيارتك: التأمين إلزامي: إن كانت دولة تسجيل سيارتك عضواً في نظام «البطاقة الخضراء» للتأمين الدولي (مثل تركيا والمغرب وتونس) فاحمل بطاقة خضراء صالحة لهذه الدولة. وإن لم تكن عضواً فاشترِ «تأمين الحدود» عند أول منفذ تدخله، ويصدر لمدة تصل إلى سنة. مدة بقاء السيارة المسموحة يحددها جمارك المنفذ؛ اسأل عنها عند الدخول واحتفظ بأي ورقة إدخال يعطونك إياها. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_uk_mib_green_card_frontier",
+        "src_unece_frontier_insurance_eea",
+        "src_generali_ch_green_card_countries",
+        "src_hu_mabisz_green_card_members"
+      ],
+      "country": "AL"
+    },
+    {
+      "id": "veh_mk_insurance_green_card_or_frontier",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 520,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_MK",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "insurance": "green_card_or_frontier"
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_MK_INSURANCE_GREEN_CARD_OR_FRONTIER",
+        "messageAr": "لدخول مقدونيا الشمالية بسيارتك: التأمين إلزامي: إن كانت دولة تسجيل سيارتك عضواً في نظام «البطاقة الخضراء» للتأمين الدولي (مثل تركيا والمغرب وتونس) فاحمل بطاقة خضراء صالحة لهذه الدولة. وإن لم تكن عضواً فاشترِ «تأمين الحدود» عند أول منفذ تدخله، ويصدر لمدة تصل إلى سنة. مدة بقاء السيارة المسموحة يحددها جمارك المنفذ؛ اسأل عنها عند الدخول واحتفظ بأي ورقة إدخال يعطونك إياها. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_uk_mib_green_card_frontier",
+        "src_unece_frontier_insurance_eea",
+        "src_generali_ch_green_card_countries",
+        "src_hu_mabisz_green_card_members"
+      ],
+      "country": "MK"
+    },
+    {
+      "id": "veh_me_insurance_green_card_or_frontier",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 520,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_ME",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "insurance": "green_card_or_frontier"
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_ME_INSURANCE_GREEN_CARD_OR_FRONTIER",
+        "messageAr": "لدخول الجبل الأسود بسيارتك: التأمين إلزامي: إن كانت دولة تسجيل سيارتك عضواً في نظام «البطاقة الخضراء» للتأمين الدولي (مثل تركيا والمغرب وتونس) فاحمل بطاقة خضراء صالحة لهذه الدولة. وإن لم تكن عضواً فاشترِ «تأمين الحدود» عند أول منفذ تدخله، ويصدر لمدة تصل إلى سنة. مدة بقاء السيارة المسموحة يحددها جمارك المنفذ؛ اسأل عنها عند الدخول واحتفظ بأي ورقة إدخال يعطونك إياها. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_uk_mib_green_card_frontier",
+        "src_unece_frontier_insurance_eea",
+        "src_generali_ch_green_card_countries",
+        "src_hu_mabisz_green_card_members"
+      ],
+      "country": "ME"
+    },
+    {
+      "id": "veh_md_insurance_green_card_or_frontier",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 520,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_MD",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "insurance": "green_card_or_frontier"
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_MD_INSURANCE_GREEN_CARD_OR_FRONTIER",
+        "messageAr": "لدخول مولدوفا بسيارتك: التأمين إلزامي: إن كانت دولة تسجيل سيارتك عضواً في نظام «البطاقة الخضراء» للتأمين الدولي (مثل تركيا والمغرب وتونس) فاحمل بطاقة خضراء صالحة لهذه الدولة. وإن لم تكن عضواً فاشترِ «تأمين الحدود» عند أول منفذ تدخله، ويصدر لمدة تصل إلى سنة. مدة بقاء السيارة المسموحة يحددها جمارك المنفذ؛ اسأل عنها عند الدخول واحتفظ بأي ورقة إدخال يعطونك إياها. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_uk_mib_green_card_frontier",
+        "src_unece_frontier_insurance_eea",
+        "src_generali_ch_green_card_countries",
+        "src_hu_mabisz_green_card_members"
+      ],
+      "country": "MD"
+    },
+    {
+      "id": "veh_ba_insurance_green_card_or_frontier",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 520,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_BA",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "insurance": "green_card_or_frontier"
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_BA_INSURANCE_GREEN_CARD_OR_FRONTIER",
+        "messageAr": "لدخول البوسنة والهرسك بسيارتك: التأمين إلزامي: إن كانت دولة تسجيل سيارتك عضواً في نظام «البطاقة الخضراء» للتأمين الدولي (مثل تركيا والمغرب وتونس) فاحمل بطاقة خضراء صالحة لهذه الدولة. وإن لم تكن عضواً فاشترِ «تأمين الحدود» عند أول منفذ تدخله، ويصدر لمدة تصل إلى سنة. مدة بقاء السيارة المسموحة يحددها جمارك المنفذ؛ اسأل عنها عند الدخول واحتفظ بأي ورقة إدخال يعطونك إياها. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_uk_mib_green_card_frontier",
+        "src_unece_frontier_insurance_eea",
+        "src_generali_ch_green_card_countries",
+        "src_hu_mabisz_green_card_members"
+      ],
+      "country": "BA"
+    },
+    {
+      "id": "veh_rs_insurance_green_card_or_frontier",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 520,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_RS",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "insurance": "green_card_or_frontier"
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_RS_INSURANCE_GREEN_CARD_OR_FRONTIER",
+        "messageAr": "لدخول صربيا بسيارتك: التأمين إلزامي: إن كانت دولة تسجيل سيارتك عضواً في نظام «البطاقة الخضراء» للتأمين الدولي (مثل تركيا والمغرب وتونس) فاحمل بطاقة خضراء صالحة لهذه الدولة. وإن لم تكن عضواً فاشترِ «تأمين الحدود» عند أول منفذ تدخله، ويصدر لمدة تصل إلى سنة. مدة بقاء السيارة المسموحة يحددها جمارك المنفذ؛ اسأل عنها عند الدخول واحتفظ بأي ورقة إدخال يعطونك إياها. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_uk_mib_green_card_frontier",
+        "src_unece_frontier_insurance_eea",
+        "src_generali_ch_green_card_countries",
+        "src_hu_mabisz_green_card_members"
+      ],
+      "country": "RS"
+    },
+    {
+      "id": "veh_ch_insurance_green_card_or_frontier",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 520,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_CH",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "insurance": "green_card_or_frontier"
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_CH_INSURANCE_GREEN_CARD_OR_FRONTIER",
+        "messageAr": "لدخول سويسرا بسيارتك: التأمين إلزامي: إن كانت دولة تسجيل سيارتك عضواً في نظام «البطاقة الخضراء» للتأمين الدولي (مثل تركيا والمغرب وتونس) فاحمل بطاقة خضراء صالحة لهذه الدولة. وإن لم تكن عضواً فاشترِ «تأمين الحدود» عند أول منفذ تدخله، ويصدر لمدة تصل إلى سنة. مدة بقاء السيارة المسموحة يحددها جمارك المنفذ؛ اسأل عنها عند الدخول واحتفظ بأي ورقة إدخال يعطونك إياها. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_uk_mib_green_card_frontier",
+        "src_unece_frontier_insurance_eea",
+        "src_generali_ch_green_card_countries",
+        "src_hu_mabisz_green_card_members"
+      ],
+      "country": "CH"
+    },
+    {
+      "id": "veh_no_insurance_green_card_or_frontier",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 520,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_NO",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "insurance": "green_card_or_frontier"
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_NO_INSURANCE_GREEN_CARD_OR_FRONTIER",
+        "messageAr": "لدخول النرويج بسيارتك: التأمين إلزامي: إن كانت دولة تسجيل سيارتك عضواً في نظام «البطاقة الخضراء» للتأمين الدولي (مثل تركيا والمغرب وتونس) فاحمل بطاقة خضراء صالحة لهذه الدولة. وإن لم تكن عضواً فاشترِ «تأمين الحدود» عند أول منفذ تدخله، ويصدر لمدة تصل إلى سنة. مدة بقاء السيارة المسموحة يحددها جمارك المنفذ؛ اسأل عنها عند الدخول واحتفظ بأي ورقة إدخال يعطونك إياها. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_uk_mib_green_card_frontier",
+        "src_unece_frontier_insurance_eea",
+        "src_generali_ch_green_card_countries",
+        "src_hu_mabisz_green_card_members"
+      ],
+      "country": "NO"
+    },
+    {
+      "id": "veh_za_foreign_vehicle_tip_declaration",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_ZA",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "temporaryImportPermit": true,
+        "carnetAccepted": true,
+        "effectiveFrom": "2026-06-01"
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_ZA_FOREIGN_VEHICLE_TIP_DECLARATION",
+        "messageAr": "منذ 1 يونيو 2026 يجب التصريح بسيارتك المسجلة خارج جنوب أفريقيا في نظام المسافرين الإلكتروني لمصلحة الإيرادات (SARS) قبل الدخول (أو عند المنفذ إن لم تستطع)، ويُصدر لها «تصريح استيراد مؤقت» (TIP). إن كان معك دفتر مرور جمركي (Carnet de Passages) فهو يغني عن هذا التصريح. عدم التصريح قد يؤدي إلى التأخير أو التفتيش أو إجراءات جمركية. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_za_sars_foreign_vehicles_tms_20260601",
+        "src_za_sars_tip_launch_20260601",
+        "src_za_sars_traveller_processing_policy"
+      ],
+      "country": "ZA"
+    },
+    {
+      "id": "veh_ke_foreign_vehicle_carnet_or_c32",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_KE",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "carnetForNonEacComesa": true,
+        "comesaInsurance": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_KE_FOREIGN_VEHICLE_CARNET_OR_C32",
+        "messageAr": "لإدخال سيارتك إلى كينيا: إن كانت مسجلة خارج دول شرق أفريقيا والكوميسا (ومنها دول الخليج والعراق والأردن) فيلزمك «دفتر مرور جمركي» (Carnet de Passages) يصدره نادي السيارات في بلد التسجيل، ثم تصريح مركبة أجنبية مدفوع عند المنفذ. وإن كانت من دول شرق أفريقيا أو الكوميسا فيكفي النموذج C32 ويُعطى تصريح مجاني 14 يوماً. ويلزم تأمين الكوميسا. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_ke_kra_foreign_vehicle_permits",
+        "src_ke_kra_temp_import_c32_carnet_comesa",
+        "src_ke_kra_importing_goods_foreigners_carnet"
+      ],
+      "country": "KE"
+    },
+    {
+      "id": "veh_pk_tourist_vehicle_carnet_3m",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_PK",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "carnetOrBankGuarantee": true,
+        "maxMonths": 3,
+        "extensionMonths": 3
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_PK_TOURIST_VEHICLE_CARNET_3M",
+        "messageAr": "باكستان تسمح للسائح الأجنبي بإدخال سيارته بلا رسوم لمدة 3 أشهر (قابلة للتمديد 3 أشهر أخرى) بشرط «دفتر مرور جمركي» (Carnet de Passages) أو ضمان بنكي، وإقرار بعدم نقل ملكيتها. لا تتاح هذه الميزة لمن يحمل جوازاً باكستانياً. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_pk_fbr_sro_533_2023",
+        "src_brecorder_pk_tourist_vehicle_3m_2024"
+      ],
+      "country": "PK"
+    },
+    {
+      "id": "veh_ma_temp_admission_6m_calendar_year",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_MA",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "maxMonthsPerCalendarYear": 6,
+        "extension": false
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_MA_TEMP_ADMISSION_6M_CALENDAR_YEAR",
+        "messageAr": "يمكنك إدخال سيارتك المسجلة خارج المغرب مؤقتاً للاستعمال الشخصي لمدة أقصاها 6 أشهر في السنة الميلادية الواحدة، متصلة أو متفرقة، ولا تقبل هذه المدة التمديد. لا يجوز بيع السيارة أو نقل ملكيتها أثناء وجودها في المغرب. التأمين إلزامي: إن كانت دولة تسجيل سيارتك عضواً في نظام «البطاقة الخضراء» للتأمين الدولي (مثل تركيا والمغرب وتونس) فاحمل بطاقة خضراء صالحة لهذه الدولة. وإن لم تكن عضواً فاشترِ «تأمين الحدود» عند أول منفذ تدخله، ويصدر لمدة تصل إلى سنة. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_ma_adii_guide_mdm_2013_at_6m",
+        "src_bladi_adii_six_month_rule_tourists"
+      ],
+      "country": "MA"
+    },
+    {
+      "id": "veh_th_temp_import_simplified_declaration",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_TH",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "simplifiedCustomsDeclaration": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_TH_TEMP_IMPORT_SIMPLIFIED_DECLARATION",
+        "messageAr": "عند دخول تايلاند براً بسيارتك يملأ لك موظف الجمارك «نموذج التصريح الجمركي المبسّط»، احتفظ به داخل السيارة وسلّمه عند الخروج. مدة بقاء السيارة مرتبطة بمدة إقامتك التي يحددها مكتب الهجرة، ويجب إخراجها قبل انتهائها. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_th_gov_temp_import_foreign_vehicle_land",
+        "src_th_gov_vehicle_time_limit_immigration"
+      ],
+      "country": "TH"
+    },
+    {
+      "id": "veh_sg_vep_autopass_required",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_SG",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "vep": true,
+        "autopass": true,
+        "applyDaysBefore": 14
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_SG_VEP_AUTOPASS_REQUIRED",
+        "messageAr": "لا تدخل سيارة أجنبية إلى سنغافورة إلا بـ«تصريح دخول المركبة» (VEP) وبطاقة «أوتوباس» صالحة، تُطلب إلكترونياً من موقع هيئة النقل البري OneMotoring قبل السفر بأسبوعين على الأقل، مع بريد الموافقة، وتأمين يغطي الإصابات والوفاة للغير، وضريبة طرق سارية، ولوحات أمامية وخلفية. منذ 6 أكتوبر 2026 لا تكتمل «بطاقة الوصول السنغافورية» إن لم يكن للسيارة تصريح صالح، فتُعاد من المنفذ. الرسوم تُدفع عند الخروج."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_sg_lta_autopass_vep_requirements",
+        "src_sg_lta_foreign_not_malaysia",
+        "src_thestar_sg_vep_sgac_20261006"
+      ],
+      "country": "SG"
+    },
+    {
+      "id": "veh_generic_international_driving_permit",
+      "direction": "entry",
+      "ruleType": "driver_licence_generic",
+      "priority": 300,
+      "appliesTo": {
+        "vehicleRegistrationDiffersFromDestination": true,
+        "exemptIfSameGroup": "GCC",
+        "excludeDestinations": [
+          "CN"
+        ]
+      },
+      "requirements": {
+        "internationalDrivingPermit": "check_destination"
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "GENERIC_IDP_CHECK",
+        "messageAr": "رخصة القيادة الدولية: احمل مع رخصتك الوطنية «رخصة قيادة دولية». بعض الدول تشترطها، وبعضها يقبل رخصتك الوطنية وحدها لمدة محددة؛ وحتى حيث لا تُشترط قد تطلبها الشرطة أو شركات تأجير السيارات. لا تُستخرج إلا من البلد الذي أصدر رخصتك (من إدارة المرور أو نادي السيارات فيه) وقبل السفر، ولا تصلح إلا مع رخصتك الأصلية."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_uk_govuk_idp_check",
+        "src_ee_transport_idp_valid_with_national",
+        "src_aaa_idp_issued_only_home_country"
+      ]
+    },
+    {
+      "id": "veh_ru_eaeu_temp_import_1y",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_RU",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "maxMonths": 12,
+        "customsUnion": "EAEU"
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_RU_EAEU_TEMP_IMPORT_1Y",
+        "messageAr": "روسيا عضو في «الاتحاد الاقتصادي الأوراسي» (روسيا، بيلاروس، كازاخستان، قيرغيزستان، أرمينيا)، وهو منطقة جمركية واحدة. إن كنت مقيماً خارج دول الاتحاد وسيارتك مسجلة خارجها، يُصرَّح لك عند أول منفذ بإدخالها مؤقتاً بلا رسوم جمركية طوال مدة إقامتك ولمدة أقصاها سنة واحدة، وتبقى المدة نفسها سارية في كل دول الاتحاد. يجب أن تبقى السيارة في حيازتك واستعمالك، ولا تُباع ولا تُعطى لمقيم في دول الاتحاد، ويجب إخراجها من دول الاتحاد قبل انتهاء المدة، وإلا عُدّت مخالفة جمركية. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_kz_kgd_eaeu_temp_import_personal_vehicles",
+        "src_am_src_eaeu_temp_admission_guide",
+        "src_ru_kdmid_temp_import_vehicles"
+      ],
+      "country": "RU"
+    },
+    {
+      "id": "veh_by_eaeu_temp_import_1y",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_BY",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "maxMonths": 12,
+        "customsUnion": "EAEU"
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_BY_EAEU_TEMP_IMPORT_1Y",
+        "messageAr": "بيلاروس عضو في «الاتحاد الاقتصادي الأوراسي» (روسيا، بيلاروس، كازاخستان، قيرغيزستان، أرمينيا)، وهو منطقة جمركية واحدة. إن كنت مقيماً خارج دول الاتحاد وسيارتك مسجلة خارجها، يُصرَّح لك عند أول منفذ بإدخالها مؤقتاً بلا رسوم جمركية طوال مدة إقامتك ولمدة أقصاها سنة واحدة، وتبقى المدة نفسها سارية في كل دول الاتحاد. يجب أن تبقى السيارة في حيازتك واستعمالك، ولا تُباع ولا تُعطى لمقيم في دول الاتحاد، ويجب إخراجها من دول الاتحاد قبل انتهاء المدة، وإلا عُدّت مخالفة جمركية. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_kz_kgd_eaeu_temp_import_personal_vehicles",
+        "src_am_src_eaeu_temp_admission_guide"
+      ],
+      "country": "BY"
+    },
+    {
+      "id": "veh_kz_eaeu_temp_import_1y",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_KZ",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "maxMonths": 12,
+        "customsUnion": "EAEU"
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_KZ_EAEU_TEMP_IMPORT_1Y",
+        "messageAr": "كازاخستان عضو في «الاتحاد الاقتصادي الأوراسي» (روسيا، بيلاروس، كازاخستان، قيرغيزستان، أرمينيا)، وهو منطقة جمركية واحدة. إن كنت مقيماً خارج دول الاتحاد وسيارتك مسجلة خارجها، يُصرَّح لك عند أول منفذ بإدخالها مؤقتاً بلا رسوم جمركية طوال مدة إقامتك ولمدة أقصاها سنة واحدة، وتبقى المدة نفسها سارية في كل دول الاتحاد. يجب أن تبقى السيارة في حيازتك واستعمالك، ولا تُباع ولا تُعطى لمقيم في دول الاتحاد، ويجب إخراجها من دول الاتحاد قبل انتهاء المدة، وإلا عُدّت مخالفة جمركية. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_kz_kgd_eaeu_temp_import_personal_vehicles",
+        "src_am_src_eaeu_temp_admission_guide"
+      ],
+      "country": "KZ"
+    },
+    {
+      "id": "veh_kg_eaeu_temp_import_1y",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_KG",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "maxMonths": 6,
+        "customsUnion": "EAEU"
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_KG_EAEU_TEMP_IMPORT_1Y",
+        "messageAr": "قيرغيزستان عضو في «الاتحاد الاقتصادي الأوراسي» (روسيا، بيلاروس، كازاخستان، قيرغيزستان، أرمينيا)، وهو منطقة جمركية واحدة. إن كنت مقيماً خارج دول الاتحاد وسيارتك مسجلة خارجها، يُصرَّح لك عند أول منفذ بإدخالها مؤقتاً بلا رسوم جمركية طوال مدة إقامتك ولمدة أقصاها سنة واحدة، وتبقى المدة نفسها سارية في كل دول الاتحاد. يجب أن تبقى السيارة في حيازتك واستعمالك، ولا تُباع ولا تُعطى لمقيم في دول الاتحاد، ويجب إخراجها من دول الاتحاد قبل انتهاء المدة، وإلا عُدّت مخالفة جمركية. وفي قيرغيزستان تحديداً: لا تبقى السيارة ذات اللوحات الأجنبية أكثر من 6 أشهر، ولا تبدأ مدة جديدة إلا بعد بقائها خارج البلاد 30 يوماً متصلة، ويجب شراء تأمين المسؤولية المدنية عند عبور الحدود. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_kz_kgd_eaeu_temp_import_personal_vehicles",
+        "src_am_src_eaeu_temp_admission_guide",
+        "src_24kg_kg_foreign_plates_6m_rule",
+        "src_24kg_kg_foreign_vehicle_insurance_border"
+      ],
+      "country": "KG"
+    },
+    {
+      "id": "veh_cn_temp_entry_plate_and_permit",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_CN",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "tempPlate": true,
+        "chineseDrivingPermit": true,
+        "applyWithinDays": 2
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_CN_TEMP_ENTRY_PLATE_AND_PERMIT",
+        "messageAr": "الصين لا تعترف برخصة القيادة الدولية. خلال يومين من دخولك بسيارتك يجب أن تطلب من إدارة المرور التابعة للأمن العام في مدينة الدخول لوحةً وترخيصاً مؤقتين للسيارة، وتصريح قيادة صينياً مؤقتاً (لا يتجاوز 3 أشهر) مع ترجمة صينية معتمدة لرخصتك. يلزم: شهادة فحص سلامة السيارة، وشهادة دخول المركبة من الجمارك، وتأمين صيني إلزامي ضد حوادث المرور لا تقل مدته عن مدة بقائك. عملياً تُنظَّم رحلات السيارات الأجنبية عبر وكالة سياحة صينية مرخصة تتولى هذه الإجراءات."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_cn_beijing_temp_entry_vehicle_plate",
+        "src_cn_beijing_temp_entry_licence_docs",
+        "src_cn_chongqing_idp_not_recognized_2026"
+      ],
+      "country": "CN"
+    },
+    {
+      "id": "veh_my_vep_rfid_required",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_MY",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "vep": true,
+        "rfid": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_MY_VEP_RFID_REQUIRED",
+        "messageAr": "كل سيارة مسجلة خارج ماليزيا تحتاج «تصريح دخول المركبة» (VEP) مع ملصق RFID مفعّل، يُطلب من بوابة إدارة النقل البري vep.jpj.gov.my (رسم الملصق 10 رنغيت وصلاحيته 5 سنوات). بدونه تُغرَّم 300 رنغيت، وقد تُمنع من الدخول أو تُمنع سيارتك من الخروج حتى تدفع المخالفات. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_my_bernama_vep_jpj_portal",
+        "src_my_independent_vep_exit_bar_nov15"
+      ],
+      "country": "MY"
+    },
+    {
+      "id": "veh_uz_temp_import_90_days_calendar_year",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_UZ",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "dutyFreeDaysPerCalendarYear": 90
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_UZ_TEMP_IMPORT_90_DAYS_CALENDAR_YEAR",
+        "messageAr": "يمكنك إدخال سيارتك المسجلة خارج أوزبكستان مؤقتاً لغرض غير تجاري، ويُعلن عنها لدى الجمارك عند المنفذ. الإعفاء من الرسوم مجموعه 90 يوماً في السنة الميلادية، وما زاد عليها يُسمح به مقابل رسم يُدفع في مركز الجمارك أو إلكترونياً. يجب إخراج السيارة قبل انتهاء المدة المصرح بها. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_uz_customs_temp_import_90_days",
+        "src_kunuz_uz_temp_import_fee_over_90"
+      ],
+      "country": "UZ"
+    },
+    {
+      "id": "veh_dz_tpd_alces_required",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_DZ",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "tpd": true,
+        "foreignerMonths": 3,
+        "maxMonths": 6
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_DZ_TPD_ALCES_REQUIRED",
+        "messageAr": "لا تدخل سيارة مسجلة خارج الجزائر دون «سند العبور الجمركي» (TPD)، ويُطلب مسبقاً عبر منصة الجمارك الجزائرية alces.douane.gov.dz أو في مكتب الجمارك عند الوصول. للأجنبي: صلاحيته 3 أشهر قابلة للتمديد حتى 6 أشهر، ويلزم جواز سفر ساري وبطاقة تسجيل السيارة. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_dz_dgd_tpd_brochure_2025",
+        "src_algerie360_tpd_durations_2025"
+      ],
+      "country": "DZ"
+    },
+    {
+      "id": "veh_az_temp_import_90_days",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_AZ",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "days": 90
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_AZ_TEMP_IMPORT_90_DAYS",
+        "messageAr": "يُصرَّح عند المنفذ الأذربيجاني بإدخال سيارتك المسجلة خارج أذربيجان مؤقتاً لمدة مجموعها 90 يوماً. إن لم تكن مالك السيارة فاحمل مستنداً يثبت حقك في استعمالها، ولتمديد المدة يلزم إذن إقامة مؤقتة أو قرار بتمديد مدة بقائك. يُمنع إدخال السيارات ذات المقود على اليمين. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_az_customs_import_of_automobiles",
+        "src_trend_az_vehicle_temp_import_90_days"
+      ],
+      "country": "AZ"
+    },
+    {
+      "id": "veh_lb_temp_entry_customs_law_282_283",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_LB",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "customsSetsPeriod": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_LB_TEMP_ENTRY_CUSTOMS_LAW_282_283",
+        "messageAr": "يحق للأجنبي، وللبناني المقيم خارج لبنان، إدخال سيارته مؤقتاً دون رسوم وفق المادتين 282 و283 من قانون الجمارك اللبناني. يحدد مكتب الجمارك في المنفذ المدة ويثبتها في مستند الإدخال، ويجب إخراج السيارة قبل انتهائها. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_us_trade_lb_temp_entry_cars_art282_283"
+      ],
+      "country": "LB"
+    },
+    {
+      "id": "veh_zw_tip_visitors",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_ZW",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "tip": true,
+        "carnetAlternative": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_ZW_TIP_VISITORS",
+        "messageAr": "عند دخول زيمبابوي بسيارة مسجلة خارجها تحتاج «تصريح الإدخال المؤقت» (TIP) من هيئة الإيرادات ZIMRA، ويمكن طلبه مسبقاً عبر ecustoms.zimra.co.zw/etip أو تطبيقها. إن كان معك «دفتر المرور الجمركي» (Carnet) فلا تحتاجه. تدفع عند المنفذ: رسم طريق 10 دولارات لكل دخول، وتأمين ضد الغير 30 دولاراً شهرياً، وضريبة كربون 10 دولارات شهرياً. تُعطى مدة التصريح في يوم الدخول، وتمديدها في أقرب مكتب لـZIMRA. يجب إخراج السيارة عند انتهاء التصريح أو عند مغادرتك أيهما أسبق، وإلا صودرت. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_zw_zimra_tip_visitors",
+        "src_zw_zimra_etip_fees",
+        "src_zw_zimra_tip_carnet_exempt"
+      ],
+      "country": "ZW"
+    },
+    {
+      "id": "veh_zm_cip_carbon_tax",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_ZM",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "cip": true,
+        "carbonTax": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_ZM_CIP_CARBON_TAX",
+        "messageAr": "عند دخول زامبيا بسيارة مسجلة خارجها تحصل مجاناً من الجمارك على «تصريح الاستيراد الجمركي المؤقت» لسيارة الزائر، وتدفع «ضريبة انبعاثات الكربون» بالكواشا بحسب سعة المحرك، ويُلصق شهادتها على السيارة. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_zm_cip_visitor_vehicle_free",
+        "src_us_trade_zm_carbon_surtax"
+      ],
+      "country": "ZM"
+    },
+    {
+      "id": "veh_tz_temp_import_transit_charge",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_TZ",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "maxMonths": 12,
+        "transitCharge": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_TZ_TEMP_IMPORT_TRANSIT_CHARGE",
+        "messageAr": "يُسمح للمقيم خارج مجموعة شرق أفريقيا بإدخال سيارته إلى تنزانيا مؤقتاً بتصريح من هيئة الإيرادات TRA عند المنفذ أو بـ«دفتر المرور الجمركي»، ويجب إخراجها خلال المدة المصرّح بها (الحد الأعلى 12 شهراً). وتدفع «رسم عبور السيارات الأجنبية» على استعمال الطرق العامة. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_tz_tra_temporary_importation",
+        "src_tz_mof_foreign_vehicle_transit_charges_act"
+      ],
+      "country": "TZ"
+    },
+    {
+      "id": "veh_ug_c32_temporary_road_licence_90d",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_UG",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "c32": true,
+        "maxDays": 90,
+        "extension": false
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_UG_C32_TEMPORARY_ROAD_LICENCE_90D",
+        "messageAr": "لقيادة سيارة مسجلة خارج أوغندا تحتاج «رخصة الطريق المؤقتة» (نموذج C32) من هيئة الإيرادات URA، مدتها القصوى 90 يوماً ولا تُمدد. بعد انتهائها يجب إخراج السيارة، وإلا حُجزت مع غرامة. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_ug_ura_temporary_road_licence",
+        "src_monitor_ug_c32_not_extendable"
+      ],
+      "country": "UG"
+    },
+    {
+      "id": "veh_bw_burs_tip_or_carnet",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_BW",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "tip": true,
+        "roadSafetyLevyBWP": 40
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_BW_BURS_TIP_OR_CARNET",
+        "messageAr": "تدخل السيارة المسجلة خارج بوتسوانا مؤقتاً بـ«تصريح الإدخال المؤقت» الذي تصدره هيئة الإيرادات BURS عند المنفذ، أو بدفتر ATA. وتدفع رسم «صندوق السلامة المرورية» 40 بولا، صالح حتى آخر ديسمبر من السنة. مدة البقاء هي المدونة في التصريح. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_bw_burs_clearance_motor_vehicles"
+      ],
+      "country": "BW"
+    },
+    {
+      "id": "veh_tn_temp_admission_3m",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_TN",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "months": 3,
+        "passportStamp": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_TN_TEMP_ADMISSION_3M",
+        "messageAr": "عند دخول تونس بسيارة مسجلة خارجها تمنحك الجمارك تصريح مرور مدته 3 أشهر، ويُختم دخول السيارة على جواز سفر مالكها، فلا يغادر المالك تونس دون السيارة إلا بإذن من الجمارك. بعد 3 أشهر يجب تسوية وضع السيارة لدى الجمارك التونسية. تستطيع التحقق من وضع سيارتك عبر خدمة «وضعيتي» في بوابة idaraty.tn. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_fr_mfa_tn_vehicle_3m_permit",
+        "src_tn_idaraty_wadh3iati"
+      ],
+      "country": "TN"
+    },
+    {
+      "id": "veh_ua_temp_import_1y_green_card",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_UA",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "maxMonths": 12,
+        "greenCard": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_UA_TEMP_IMPORT_1Y_GREEN_CARD",
+        "messageAr": "يدخل الأجنبي سيارته المسجلة خارج أوكرانيا مؤقتاً للاستعمال الشخصي دون رسوم جمركية لمدة أقصاها سنة، ويجب إخراجها قبل انقضائها. تأمين «البطاقة الخضراء» الساري في أوكرانيا إلزامي، ولا يُسمح بالدخول بدونه. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_visitukraine_foreign_car_rules",
+        "src_pwc_ua_expat_car_import"
+      ],
+      "country": "UA"
+    },
+    {
+      "id": "veh_li_swiss_customs_territory",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_LI",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "customsUnionWith": "CH",
+        "vignetteOnSwissMotorways": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_LI_SWISS_CUSTOMS_TERRITORY",
+        "messageAr": "ليختنشتاين داخل المنطقة الجمركية السويسرية، فلا تفتيش جمركي بينها وبين سويسرا، وتسري عليك شروط سويسرا نفسها في التأمين والإدخال. وإن مررت على الطرق السريعة السويسرية فيلزمك ملصق الطرق السريعة (Vignette) لكل سيارة حتى 3.5 طن. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_ch_bazg_customs_territory_li",
+        "src_ch_bazg_vignette_entering"
+      ],
+      "country": "LI"
+    },
+    {
+      "id": "veh_gh_ecowas_brown_card",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 540,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_GH",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "ecowasBrownCard": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_GH_ECOWAS_BROWN_CARD",
+        "messageAr": "إن كانت سيارتك مسجلة في دولة من دول «الإيكواس» (المجموعة الاقتصادية لدول غرب أفريقيا) فاطلب من شركة تأمينها «البطاقة البنية»، وهي تغطي مسؤوليتك تجاه الغير في غانا وبقية دول المجموعة. وإن كانت مسجلة خارج المجموعة فالبطاقة البنية لا تشملك، فاسأل جمارك المنفذ عن التأمين وإجراء الإدخال المؤقت قبل العبور. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_ecowas_brown_card_protocol",
+        "src_browncard_ghana_scheme"
+      ],
+      "country": "GH"
+    },
+    {
+      "id": "veh_ng_ecowas_brown_card",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 540,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_NG",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "ecowasBrownCard": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_NG_ECOWAS_BROWN_CARD",
+        "messageAr": "إن كانت سيارتك مسجلة في دولة من دول «الإيكواس» (المجموعة الاقتصادية لدول غرب أفريقيا) فاطلب من شركة تأمينها «البطاقة البنية»، وهي تغطي مسؤوليتك تجاه الغير في نيجيريا وبقية دول المجموعة. وإن كانت مسجلة خارج المجموعة فالبطاقة البنية لا تشملك، فاسأل جمارك المنفذ عن التأمين وإجراء الإدخال المؤقت قبل العبور. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_ecowas_brown_card_protocol",
+        "src_browncard_ghana_scheme"
+      ],
+      "country": "NG"
+    },
+    {
+      "id": "veh_sn_ecowas_brown_card",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 540,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_SN",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "ecowasBrownCard": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_SN_ECOWAS_BROWN_CARD",
+        "messageAr": "إن كانت سيارتك مسجلة في دولة من دول «الإيكواس» (المجموعة الاقتصادية لدول غرب أفريقيا) فاطلب من شركة تأمينها «البطاقة البنية»، وهي تغطي مسؤوليتك تجاه الغير في السنغال وبقية دول المجموعة. وإن كانت مسجلة خارج المجموعة فالبطاقة البنية لا تشملك، فاسأل جمارك المنفذ عن التأمين وإجراء الإدخال المؤقت قبل العبور. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_ecowas_brown_card_protocol",
+        "src_browncard_ghana_scheme"
+      ],
+      "country": "SN"
+    },
+    {
+      "id": "veh_bj_ecowas_brown_card",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 540,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_BJ",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "ecowasBrownCard": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_BJ_ECOWAS_BROWN_CARD",
+        "messageAr": "إن كانت سيارتك مسجلة في دولة من دول «الإيكواس» (المجموعة الاقتصادية لدول غرب أفريقيا) فاطلب من شركة تأمينها «البطاقة البنية»، وهي تغطي مسؤوليتك تجاه الغير في بنين وبقية دول المجموعة. وإن كانت مسجلة خارج المجموعة فالبطاقة البنية لا تشملك، فاسأل جمارك المنفذ عن التأمين وإجراء الإدخال المؤقت قبل العبور. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_ecowas_brown_card_protocol",
+        "src_browncard_ghana_scheme"
+      ],
+      "country": "BJ"
+    },
+    {
+      "id": "veh_tg_ecowas_brown_card",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 540,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_TG",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "ecowasBrownCard": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_TG_ECOWAS_BROWN_CARD",
+        "messageAr": "إن كانت سيارتك مسجلة في دولة من دول «الإيكواس» (المجموعة الاقتصادية لدول غرب أفريقيا) فاطلب من شركة تأمينها «البطاقة البنية»، وهي تغطي مسؤوليتك تجاه الغير في توغو وبقية دول المجموعة. وإن كانت مسجلة خارج المجموعة فالبطاقة البنية لا تشملك، فاسأل جمارك المنفذ عن التأمين وإجراء الإدخال المؤقت قبل العبور. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_ecowas_brown_card_protocol",
+        "src_browncard_ghana_scheme"
+      ],
+      "country": "TG"
+    },
+    {
+      "id": "veh_mn_temp_admission_endorsement_sheet",
+      "direction": "entry",
+      "ruleType": "foreign_vehicle_temporary_entry_core",
+      "priority": 560,
+      "appliesTo": {
+        "vehicleRegistrationCountryScope": "NON_MN",
+        "entryPurpose": "temporary"
+      },
+      "requirements": {
+        "advanceNotice": true,
+        "endorsementSheet": true
+      },
+      "decision": {
+        "status": "conditional",
+        "code": "VEH_MN_TEMP_ADMISSION_ENDORSEMENT_SHEET",
+        "messageAr": "قبل الوصول إلى منفذ بري منغولي بسيارتك أبلغ مسبقاً مصلحة الضرائب وقوات الحدود المنغولية. عند الدخول تسجل الجمارك السيارة وتصدر لك «ورقة تظهير الإدخال المؤقت» مختومة، احتفظ بها طوال إقامتك وسلّمها عند الخروج. إن غادرت منغوليا دون السيارة فعليك دفع ضريبة الجمارك بحسب سعة المحرك وقيمة السيارة. احمل مستندات الملكية والتأمين. احمل رخصة سير السيارة ورخصة قيادة سارية، وتفويضاً من المالك إن لم تكن السيارة باسمك."
+      },
+      "lastVerified": "2026-12-03",
+      "verificationStatus": "verified_current",
+      "confidence": "official_verified",
+      "sourceIds": [
+        "src_gov_uk_mn_bringing_vehicle",
+        "src_mn_customs_guideline_own_vehicles"
+      ],
+      "country": "MN"
+    }
+  ]
+}

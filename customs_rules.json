@@ -1,0 +1,3056 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2.0.0",
+  "datasetId": "mabar_customs_rules",
+  "generatedAt": "2026-11-29",
+  "sourceRegistryRequired": "2.0.0",
+  "app": {
+    "nameAr": "مَعبَر",
+    "taglineAr": "اعرف قبل أن تعبر"
+  },
+  "principleAr": "لا توجد معلومة قانونية دائمة؛ توجد معلومة صحيحة حتى آخر تحقق.",
+  "purposeAr": "قواعد أمتعة المسافرين والإفصاح والسلع الشخصية والمقيدة والممنوعة والأدوية عبر الحدود.",
+  "statusSemantics": {
+    "allowed_exempt": "مسموح ومعفى ضمن الحد والشروط",
+    "allowed_with_conditions": "مسموح بشروط",
+    "declaration_required": "مسموح مبدئيًا لكن الإفصاح إلزامي",
+    "permit_required": "لا يدخل دون تصريح/موافقة الجهة المختصة",
+    "prohibited": "ممنوع",
+    "commercial_import_procedure": "يخرج من نطاق أمتعة المسافر إلى إجراءات الاستيراد التجاري"
+  },
+  "safetyPolicy": {
+    "whenNoMatchingVerifiedRule": "needs_official_confirmation",
+    "declarationThresholdIsNotAProhibitionThreshold": true,
+    "personalAllowanceDoesNotOverrideProhibitedOrRestrictedRules": true,
+    "commercialQuantityNeverUsesPersonalBaggageExemption": true,
+    "controlledMedicineNeedsCountrySpecificCheck": true,
+    "droneNeedsCountrySpecificImportAndOperationChecks": true,
+    "greenDecisionRequiresCurrentOfficialSupport": true
+  },
+  "coverage": {
+    "countriesIndexed": 250,
+    "verifiedJurisdictions": [
+      "AE",
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "BH",
+      "CA",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HK",
+      "HR",
+      "HU",
+      "IE",
+      "IQ",
+      "IT",
+      "JO",
+      "JP",
+      "KR",
+      "KW",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "MY",
+      "NL",
+      "NZ",
+      "OM",
+      "PL",
+      "PT",
+      "QA",
+      "RO",
+      "SA",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "TH",
+      "TW",
+      "US"
+    ],
+    "countryCoverage": [
+      {
+        "countryCode": "IS",
+        "nameAr": "آيسلندا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AZ",
+        "nameAr": "أذربيجان",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AM",
+        "nameAr": "أرمينيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AW",
+        "nameAr": "أروبا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AU",
+        "nameAr": "أستراليا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AF",
+        "nameAr": "أفغانستان",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AL",
+        "nameAr": "ألبانيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "DE",
+        "nameAr": "ألمانيا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AQ",
+        "nameAr": "أنتاركتيكا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AG",
+        "nameAr": "أنتيغوا وبربودا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AD",
+        "nameAr": "أندورا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AO",
+        "nameAr": "أنغولا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AI",
+        "nameAr": "أنغويلا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "UY",
+        "nameAr": "أورغواي",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "UZ",
+        "nameAr": "أوزبكستان",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "UG",
+        "nameAr": "أوغندا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "UA",
+        "nameAr": "أوكرانيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IE",
+        "nameAr": "أيرلندا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ET",
+        "nameAr": "إثيوبيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ER",
+        "nameAr": "إريتريا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ES",
+        "nameAr": "إسبانيا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "EE",
+        "nameAr": "إستونيا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IL",
+        "nameAr": "إسرائيل",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SZ",
+        "nameAr": "إسواتيني",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ID",
+        "nameAr": "إندونيسيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IR",
+        "nameAr": "إيران",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IT",
+        "nameAr": "إيطاليا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AR",
+        "nameAr": "الأرجنتين",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "JO",
+        "nameAr": "الأردن",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TF",
+        "nameAr": "الأقاليم الجنوبية الفرنسية",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IO",
+        "nameAr": "الإقليم البريطاني في المحيط الهندي",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "EC",
+        "nameAr": "الإكوادور",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AE",
+        "nameAr": "الإمارات العربية المتحدة",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BH",
+        "nameAr": "البحرين",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BR",
+        "nameAr": "البرازيل",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PT",
+        "nameAr": "البرتغال",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BA",
+        "nameAr": "البوسنة والهرسك",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CZ",
+        "nameAr": "التشيك",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ME",
+        "nameAr": "الجبل الأسود",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "DZ",
+        "nameAr": "الجزائر",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "DK",
+        "nameAr": "الدانمرك",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CV",
+        "nameAr": "الرأس الأخضر",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SV",
+        "nameAr": "السلفادور",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SN",
+        "nameAr": "السنغال",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SD",
+        "nameAr": "السودان",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SE",
+        "nameAr": "السويد",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "EH",
+        "nameAr": "الصحراء الغربية",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SO",
+        "nameAr": "الصومال",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CN",
+        "nameAr": "الصين",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IQ",
+        "nameAr": "العراق",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GA",
+        "nameAr": "الغابون",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VA",
+        "nameAr": "الفاتيكان",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PH",
+        "nameAr": "الفلبين",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CM",
+        "nameAr": "الكاميرون",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KW",
+        "nameAr": "الكويت",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MA",
+        "nameAr": "المغرب",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MX",
+        "nameAr": "المكسيك",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SA",
+        "nameAr": "المملكة العربية السعودية",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GB",
+        "nameAr": "المملكة المتحدة",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NO",
+        "nameAr": "النرويج",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AT",
+        "nameAr": "النمسا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NE",
+        "nameAr": "النيجر",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IN",
+        "nameAr": "الهند",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "US",
+        "nameAr": "الولايات المتحدة",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "JP",
+        "nameAr": "اليابان",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "YE",
+        "nameAr": "اليمن",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GR",
+        "nameAr": "اليونان",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PG",
+        "nameAr": "بابوا غينيا الجديدة",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PY",
+        "nameAr": "باراغواي",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PK",
+        "nameAr": "باكستان",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PW",
+        "nameAr": "بالاو",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BB",
+        "nameAr": "بربادوس",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BM",
+        "nameAr": "برمودا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BN",
+        "nameAr": "بروناي",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BE",
+        "nameAr": "بلجيكا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BG",
+        "nameAr": "بلغاريا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BZ",
+        "nameAr": "بليز",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BD",
+        "nameAr": "بنغلاديش",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PA",
+        "nameAr": "بنما",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BJ",
+        "nameAr": "بنين",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BT",
+        "nameAr": "بوتان",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BW",
+        "nameAr": "بوتسوانا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PR",
+        "nameAr": "بورتوريكو",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BF",
+        "nameAr": "بوركينا فاسو",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BI",
+        "nameAr": "بوروندي",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PL",
+        "nameAr": "بولندا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BO",
+        "nameAr": "بوليفيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PF",
+        "nameAr": "بولينيزيا الفرنسية",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PE",
+        "nameAr": "بيرو",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BY",
+        "nameAr": "بيلاروس",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TH",
+        "nameAr": "تايلاند",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TW",
+        "nameAr": "تايوان",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TM",
+        "nameAr": "تركمانستان",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TR",
+        "nameAr": "تركيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TT",
+        "nameAr": "ترينيداد وتوباغو",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TD",
+        "nameAr": "تشاد",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CL",
+        "nameAr": "تشيلي",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TZ",
+        "nameAr": "تنزانيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TG",
+        "nameAr": "توغو",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TV",
+        "nameAr": "توفالو",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TK",
+        "nameAr": "توكيلاو",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TN",
+        "nameAr": "تونس",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TO",
+        "nameAr": "تونغا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TL",
+        "nameAr": "تيمور الشرقية",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "JM",
+        "nameAr": "جامايكا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GI",
+        "nameAr": "جبل طارق",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AX",
+        "nameAr": "جزر آلاند",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BS",
+        "nameAr": "جزر البهاما",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KM",
+        "nameAr": "جزر القمر",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MQ",
+        "nameAr": "جزر المارتينيك",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MV",
+        "nameAr": "جزر المالديف",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "UM",
+        "nameAr": "جزر الولايات المتحدة النائية",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PN",
+        "nameAr": "جزر بيتكيرن",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TC",
+        "nameAr": "جزر توركس وكايكوس",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SB",
+        "nameAr": "جزر سليمان",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "FO",
+        "nameAr": "جزر فارو",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "FK",
+        "nameAr": "جزر فوكلاند",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VI",
+        "nameAr": "جزر فيرجن الأمريكية",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VG",
+        "nameAr": "جزر فيرجن البريطانية",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KY",
+        "nameAr": "جزر كايمان",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CK",
+        "nameAr": "جزر كوك",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CC",
+        "nameAr": "جزر كوكوس (كيلينغ)",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MH",
+        "nameAr": "جزر مارشال",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MP",
+        "nameAr": "جزر ماريانا الشمالية",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "WF",
+        "nameAr": "جزر والس وفوتونا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BV",
+        "nameAr": "جزيرة بوفيه",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CX",
+        "nameAr": "جزيرة كريسماس",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "IM",
+        "nameAr": "جزيرة مان",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NF",
+        "nameAr": "جزيرة نورفولك",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "HM",
+        "nameAr": "جزيرة هيرد وجزر ماكدونالد",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CF",
+        "nameAr": "جمهورية أفريقيا الوسطى",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "DO",
+        "nameAr": "جمهورية الدومينيكان",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CG",
+        "nameAr": "جمهورية الكونغو",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CD",
+        "nameAr": "جمهورية الكونغو الديمقراطية",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ZA",
+        "nameAr": "جنوب أفريقيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SS",
+        "nameAr": "جنوب السودان",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GE",
+        "nameAr": "جورجيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GS",
+        "nameAr": "جورجيا الجنوبية وجزر ساندويتش الجنوبية",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "DJ",
+        "nameAr": "جيبوتي",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "JE",
+        "nameAr": "جيرسي",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "DM",
+        "nameAr": "دومينيكا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "RW",
+        "nameAr": "رواندا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "RU",
+        "nameAr": "روسيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "RO",
+        "nameAr": "رومانيا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "RE",
+        "nameAr": "روينيون",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ZM",
+        "nameAr": "زامبيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ZW",
+        "nameAr": "زيمبابوي",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CI",
+        "nameAr": "ساحل العاج",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "WS",
+        "nameAr": "ساموا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "AS",
+        "nameAr": "ساموا الأمريكية",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BL",
+        "nameAr": "سان بارتليمي",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PM",
+        "nameAr": "سان بيير ومكويلون",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MF",
+        "nameAr": "سان مارتن",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SM",
+        "nameAr": "سان مارينو",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VC",
+        "nameAr": "سانت فنسنت وجزر غرينادين",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KN",
+        "nameAr": "سانت كيتس ونيفيس",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LC",
+        "nameAr": "سانت لوسيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SX",
+        "nameAr": "سانت مارتن",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SH",
+        "nameAr": "سانت هيلينا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ST",
+        "nameAr": "ساو تومي وبرينسيبي",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LK",
+        "nameAr": "سريلانكا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SJ",
+        "nameAr": "سفالبارد وجان ماين",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SK",
+        "nameAr": "سلوفاكيا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SI",
+        "nameAr": "سلوفينيا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SG",
+        "nameAr": "سنغافورة",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SY",
+        "nameAr": "سوريا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SR",
+        "nameAr": "سورينام",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CH",
+        "nameAr": "سويسرا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SL",
+        "nameAr": "سيراليون",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "SC",
+        "nameAr": "سيشل",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "RS",
+        "nameAr": "صربيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "TJ",
+        "nameAr": "طاجيكستان",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "OM",
+        "nameAr": "عُمان",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GM",
+        "nameAr": "غامبيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GH",
+        "nameAr": "غانا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GD",
+        "nameAr": "غرينادا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GL",
+        "nameAr": "غرينلاند",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GT",
+        "nameAr": "غواتيمالا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GP",
+        "nameAr": "غوادلوب",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GU",
+        "nameAr": "غوام",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GF",
+        "nameAr": "غويانا الفرنسية",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GY",
+        "nameAr": "غيانا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GG",
+        "nameAr": "غيرنزي",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GN",
+        "nameAr": "غينيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GQ",
+        "nameAr": "غينيا الاستوائية",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "GW",
+        "nameAr": "غينيا بيساو",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VU",
+        "nameAr": "فانواتو",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "FR",
+        "nameAr": "فرنسا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "PS",
+        "nameAr": "فلسطين",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VE",
+        "nameAr": "فنزويلا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "FI",
+        "nameAr": "فنلندا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "VN",
+        "nameAr": "فيتنام",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "FJ",
+        "nameAr": "فيجي",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CY",
+        "nameAr": "قبرص",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "QA",
+        "nameAr": "قطر",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KG",
+        "nameAr": "قيرغيزستان",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KZ",
+        "nameAr": "كازاخستان",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NC",
+        "nameAr": "كاليدونيا الجديدة",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "HR",
+        "nameAr": "كرواتيا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KH",
+        "nameAr": "كمبوديا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CA",
+        "nameAr": "كندا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CU",
+        "nameAr": "كوبا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CW",
+        "nameAr": "كوراساو",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KR",
+        "nameAr": "كوريا الجنوبية",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KP",
+        "nameAr": "كوريا الشمالية",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CR",
+        "nameAr": "كوستاريكا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "XK",
+        "nameAr": "كوسوفو",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "CO",
+        "nameAr": "كولومبيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KI",
+        "nameAr": "كيريباتي",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "KE",
+        "nameAr": "كينيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LV",
+        "nameAr": "لاتفيا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LA",
+        "nameAr": "لاوس",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LB",
+        "nameAr": "لبنان",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LU",
+        "nameAr": "لوكسمبورغ",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LY",
+        "nameAr": "ليبيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LR",
+        "nameAr": "ليبيريا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LT",
+        "nameAr": "ليتوانيا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LI",
+        "nameAr": "ليختنشتاين",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "LS",
+        "nameAr": "ليسوتو",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MT",
+        "nameAr": "مالطا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "ML",
+        "nameAr": "مالي",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MY",
+        "nameAr": "ماليزيا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "YT",
+        "nameAr": "مايوت",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MG",
+        "nameAr": "مدغشقر",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "EG",
+        "nameAr": "مصر",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MK",
+        "nameAr": "مقدونيا الشمالية",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MW",
+        "nameAr": "ملاوي",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MO",
+        "nameAr": "منطقة ماكاو الإدارية الخاصة",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MN",
+        "nameAr": "منغوليا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MR",
+        "nameAr": "موريتانيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MU",
+        "nameAr": "موريشيوس",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MZ",
+        "nameAr": "موزمبيق",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MD",
+        "nameAr": "مولدوفا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MC",
+        "nameAr": "موناكو",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MS",
+        "nameAr": "مونتسرات",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "MM",
+        "nameAr": "ميانمار",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "FM",
+        "nameAr": "ميكرونيزيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NA",
+        "nameAr": "ناميبيا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NR",
+        "nameAr": "ناورو",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NP",
+        "nameAr": "نيبال",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NG",
+        "nameAr": "نيجيريا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NI",
+        "nameAr": "نيكاراغوا",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NZ",
+        "nameAr": "نيوزيلندا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NU",
+        "nameAr": "نيوي",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "HT",
+        "nameAr": "هايتي",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "HN",
+        "nameAr": "هندوراس",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "HU",
+        "nameAr": "هنغاريا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "NL",
+        "nameAr": "هولندا",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "BQ",
+        "nameAr": "هولندا الكاريبية",
+        "status": "safe_fallback_only_customs_rules_not_yet_verified",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      },
+      {
+        "countryCode": "HK",
+        "nameAr": "هونغ كونغ الصينية (منطقة إدارية خاصة)",
+        "status": "verified_customs_rules_present",
+        "defaultWhenNoMatchingVerifiedRule": "needs_official_confirmation"
+      }
+    ],
+    "verifiedRegionalScopes": [
+      "EU"
+    ]
+  },
+  "ruleEvaluation": {
+    "sortBy": [
+      "priority_desc",
+      "specificity_desc"
+    ],
+    "fallbackStatus": "needs_official_confirmation",
+    "mustEvaluateDirection": true,
+    "mustEvaluateQuantity": true,
+    "mustEvaluateValue": true,
+    "mustEvaluatePersonalVsCommercialUse": true,
+    "mustEvaluateRestrictedOrProhibitedOverride": true
+  },
+  "rules": [
+    {
+      "id": "cus_sa_cash_precious_declare_40000",
+      "country": "SA",
+      "direction": "both",
+      "category": "cash_precious",
+      "priority": 500,
+      "trigger": {
+        "valueSAR": "greater_than_40000"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "SA_DECLARE_OVER_40000",
+        "messageAr": "يجب الإفصاح عند تجاوز مجموع النقد أو الأدوات المالية القابلة للتحويل أو المعادن/الأحجار الثمينة 40,000 ريال سعودي أو ما يعادله."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_sa_zatca_traveler_disclosure_20260831"
+      ]
+    },
+    {
+      "id": "cus_sa_gifts_personal_3000",
+      "country": "SA",
+      "direction": "entry",
+      "category": "gifts_personal_goods",
+      "priority": 400,
+      "trigger": {
+        "valueSAR": "greater_than_3000_or_commercial_quantity"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "SA_GIFTS_OVER_3000_DECLARE",
+        "messageAr": "الهدايا أو الأمتعة التي تتجاوز الاستخدام الشخصي أو تزيد قيمتها على 3,000 ريال يجب الإفصاح عنها."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_sa_zatca_traveler_disclosure_20260831"
+      ]
+    },
+    {
+      "id": "cus_sa_tobacco_200_exempt",
+      "country": "SA",
+      "direction": "entry",
+      "category": "tobacco",
+      "priority": 450,
+      "trigger": {
+        "cigarettes": "<=200"
+      },
+      "decision": {
+        "status": "allowed_exempt",
+        "code": "SA_CIGARETTES_200_EXEMPT",
+        "messageAr": "حتى 200 سيجارة تدخل ضمن الحد الشخصي المعفى من الرسوم الجمركية والضرائب."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_sa_zatca_tobacco_20260831"
+      ]
+    },
+    {
+      "id": "cus_sa_tobacco_201_2399",
+      "country": "SA",
+      "direction": "entry",
+      "category": "tobacco",
+      "priority": 460,
+      "trigger": {
+        "cigarettes": ">200_and_<2400"
+      },
+      "requirements": {
+        "sfdaApprovalRequired": true,
+        "dutiesAndTaxesOnFullQuantity": true
+      },
+      "decision": {
+        "status": "allowed_with_conditions_and_tax",
+        "code": "SA_CIGARETTES_201_2399",
+        "messageAr": "أكثر من 200 وأقل من 2400 سيجارة تعد ضمن الكمية الشخصية لكن تخضع الرسوم والضرائب على كامل الكمية وتشترط موافقة هيئة الغذاء والدواء."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_sa_zatca_tobacco_20260831"
+      ]
+    },
+    {
+      "id": "cus_sa_tobacco_2400_plus",
+      "country": "SA",
+      "direction": "entry",
+      "category": "tobacco",
+      "priority": 470,
+      "trigger": {
+        "cigarettes": ">=2400"
+      },
+      "decision": {
+        "status": "commercial_import_procedure",
+        "code": "SA_CIGARETTES_2400_COMMERCIAL",
+        "messageAr": "2400 سيجارة فأكثر لا تعامل كأمتعة شخصية وتخضع لإجراءات الاستيراد التجاري."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_sa_zatca_tobacco_20260831"
+      ]
+    },
+    {
+      "id": "cus_sa_restricted_meds_drones",
+      "country": "SA",
+      "direction": "entry",
+      "category": "restricted_goods",
+      "priority": 700,
+      "trigger": {
+        "items": [
+          "medicines_requiring_authority_approval",
+          "drone"
+        ]
+      },
+      "decision": {
+        "status": "permit_required",
+        "code": "SA_RESTRICTED_MEDICINE_OR_DRONE",
+        "messageAr": "الأدوية المقيدة وطائرات الدرون من المواد التي تستلزم موافقة جهة الاختصاص والإفصاح وفق الحالة."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_sa_zatca_traveler_disclosure_20260831"
+      ]
+    },
+    {
+      "id": "cus_sa_controlled_medicine_30_days",
+      "country": "SA",
+      "direction": "entry",
+      "category": "controlled_medicine",
+      "priority": 800,
+      "requirements": {
+        "personalClearancePermit": true,
+        "prescriptionOrMedicalReportIssuedWithinMonths": 6,
+        "passportCopy": true,
+        "medicinePhotoAndOuterPackagingPhoto": true,
+        "maxSupplyDays": 30,
+        "orStayDurationWhicheverShorter": true
+      },
+      "decision": {
+        "status": "permit_required",
+        "code": "SA_CONTROLLED_MED_30_DAY_LIMIT",
+        "messageAr": "الأدوية المخدرة أو المؤثرات العقلية للاستخدام الشخصي تحتاج إذن فسح، والكمية لا تتجاوز 30 يومًا أو مدة الإقامة أيهما أقصر."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_sa_sfda_controlled_meds_2026"
+      ]
+    },
+    {
+      "id": "cus_sa_selected_prohibited_goods",
+      "country": "SA",
+      "direction": "entry",
+      "category": "prohibited_goods",
+      "priority": 900,
+      "trigger": {
+        "items": [
+          "chewing_tobacco",
+          "tear_gas",
+          "weapons_or_ammunition_without_required_legal_authorization",
+          "hidden_camera_devices",
+          "stun_guns",
+          "radar_detectors",
+          "betel_nut_qat_like_quru",
+          "unregistered_sexual_enhancement_or_abortion_or_herbal_products",
+          "nutmeg_fruit_or_powder",
+          "sex_devices",
+          "eavesdropping_devices"
+        ]
+      },
+      "decision": {
+        "status": "prohibited_or_strictly_restricted",
+        "code": "SA_PROHIBITED_LIST_SELECTED",
+        "messageAr": "هذه المواد مدرجة في قائمة زاتكا الحالية للسلع الممنوعة أو المقيدة على المسافرين؛ يجب عدم اعتبارها أمتعة شخصية عادية."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_sa_zatca_prohibited_goods_20260408"
+      ]
+    },
+    {
+      "id": "cus_ae_cash_over_60000",
+      "country": "AE",
+      "direction": "both",
+      "category": "cash_precious",
+      "priority": 500,
+      "trigger": {
+        "age": ">=18",
+        "valueAED": "greater_than_60000"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "AE_AFSah_OVER_60000",
+        "messageAr": "لمن بلغ 18 عامًا فأكثر، يجب الإفصاح عما يزيد على 60,000 درهم من النقد وما في حكمه والمعادن والأحجار الثمينة."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_ae_icp_afsah_cash"
+      ]
+    },
+    {
+      "id": "cus_ae_under18_cash_combined",
+      "country": "AE",
+      "direction": "both",
+      "category": "cash_precious",
+      "priority": 520,
+      "trigger": {
+        "age": "<18"
+      },
+      "decision": {
+        "status": "combine_with_accompanying_adult_threshold",
+        "code": "AE_MINOR_CASH_ADDED_TO_ADULT",
+        "messageAr": "ما يحمله من هم دون 18 عامًا يضاف إلى حد أحد أفراد الأسرة البالغين المرافقين لأغراض الإفصاح."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_ae_icp_afsah_cash"
+      ]
+    },
+    {
+      "id": "cus_ae_gifts_3000",
+      "country": "AE",
+      "direction": "entry",
+      "category": "gifts_personal_goods",
+      "priority": 400,
+      "trigger": {
+        "giftValueAED": "<=3000",
+        "commercialQuantity": false
+      },
+      "decision": {
+        "status": "allowed_exempt_subject_to_other_rules",
+        "code": "AE_GIFTS_UP_TO_3000",
+        "messageAr": "الهدايا الشخصية غير التجارية حتى 3,000 درهم تدخل ضمن الإعفاء وفق شروط دليل المسافرين."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current_page",
+      "sourceIds": [
+        "src_ae_icp_traveler_guide"
+      ]
+    },
+    {
+      "id": "cus_ae_tobacco_200",
+      "country": "AE",
+      "direction": "entry",
+      "category": "tobacco",
+      "priority": 400,
+      "trigger": {
+        "cigarettes": "<=200"
+      },
+      "decision": {
+        "status": "allowed_exempt_subject_to_age",
+        "code": "AE_CIGARETTES_200",
+        "messageAr": "حتى 200 سيجارة ضمن الحد المقرر للإعفاء للمسافر وفق الدليل الاتحادي، مع عدم السماح بالتبغ لمن هم دون 18 عامًا."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current_page",
+      "sourceIds": [
+        "src_ae_icp_traveler_guide"
+      ]
+    },
+    {
+      "id": "cus_ae_personal_medicines",
+      "country": "AE",
+      "direction": "entry",
+      "category": "medicines",
+      "priority": 550,
+      "requirements": {
+        "personalUse": true,
+        "complyWithApplicableLegislation": true,
+        "supportingPrescriptionMayBeRequired": true
+      },
+      "decision": {
+        "status": "allowed_with_conditions",
+        "code": "AE_PERSONAL_MEDICINES_CONDITIONAL",
+        "messageAr": "الأدوية للاستعمال الشخصي مسموحة إذا كانت مطابقة للتشريعات النافذة، ويجب توفر ما يثبت المشروعية مثل وصفة طبية عند الحاجة."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current_page",
+      "sourceIds": [
+        "src_ae_icp_traveler_guide"
+      ]
+    },
+    {
+      "id": "cus_ae_selected_prohibited",
+      "country": "AE",
+      "direction": "entry",
+      "category": "prohibited_goods",
+      "priority": 850,
+      "trigger": {
+        "items": [
+          "narcotics",
+          "gambling_tools",
+          "raw_ivory",
+          "fake_currency",
+          "used_or_reconditioned_tires",
+          "radioactively_contaminated_materials",
+          "certain_offensive_publications"
+        ]
+      },
+      "decision": {
+        "status": "prohibited",
+        "code": "AE_SELECTED_PROHIBITED_ITEMS",
+        "messageAr": "هذه المواد واردة ضمن القوائم الرسمية الحالية للمواد الممنوعة في الإمارات/جمارك دبي."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_ae_dubai_customs_prohibited_20260911"
+      ]
+    },
+    {
+      "id": "cus_kw_cash_3000",
+      "country": "KW",
+      "direction": "both",
+      "category": "cash",
+      "priority": 500,
+      "trigger": {
+        "valueKWD": ">=3000_or_equivalent"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "KW_DECLARE_3000_KWD",
+        "messageAr": "يجب على المسافر الإفصاح عن المبالغ التي تعادل 3,000 دينار كويتي أو ما يعادلها من العملات الأجنبية."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_kw_customs_cash_20260102"
+      ]
+    },
+    {
+      "id": "cus_qa_cash_50000",
+      "country": "QA",
+      "direction": "both",
+      "category": "cash_precious",
+      "priority": 500,
+      "trigger": {
+        "valueQAR": ">=50000_or_equivalent"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "QA_DECLARE_50000_QAR",
+        "messageAr": "يجب تعبئة الإقرار عند حمل 50,000 ريال قطري أو أكثر أو ما يعادله من النقد أو الأدوات المالية أو المعادن/الأحجار الثمينة."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_qa_customs_cash_declaration"
+      ]
+    },
+    {
+      "id": "cus_qa_gift_3000",
+      "country": "QA",
+      "direction": "entry",
+      "category": "gifts_personal_goods",
+      "priority": 400,
+      "trigger": {
+        "singleGiftValueQAR": "<=3000",
+        "commercialQuantity": false
+      },
+      "decision": {
+        "status": "allowed_exempt_subject_to_other_rules",
+        "code": "QA_GIFT_3000",
+        "messageAr": "الهدية ذات الطابع الشخصي وغير التجاري يمكن أن تستفيد من الإعفاء إذا لم تتجاوز قيمة الهدية الواحدة 3,000 ريال قطري."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_qa_customs_traveler_exemption"
+      ]
+    },
+    {
+      "id": "cus_qa_tobacco_allowances",
+      "country": "QA",
+      "direction": "entry",
+      "category": "tobacco",
+      "priority": 420,
+      "allowances": {
+        "cigarettes": 400,
+        "cigars": 20,
+        "pipeTobaccoGrams": 300,
+        "rawTobaccoGrams": 500,
+        "shishaTobaccoKg": 2,
+        "maximumValueQAR": 3000
+      },
+      "decision": {
+        "status": "allowed_exempt_within_limits",
+        "code": "QA_TOBACCO_ALLOWANCES",
+        "messageAr": "حدود التبغ المعفاة: 400 سيجارة أو 20 سيجارًا أو 300غ تبغ غليون أو 500غ تبغ خام أو 2كغ معسل، بشرط ألا تتجاوز القيمة 3,000 ريال."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_qa_customs_traveler_exemption"
+      ]
+    },
+    {
+      "id": "cus_qa_restricted_goods_prior_permission",
+      "country": "QA",
+      "direction": "entry",
+      "category": "restricted_goods",
+      "priority": 700,
+      "decision": {
+        "status": "prior_permission_required",
+        "code": "QA_RESTRICTED_GOODS_PRIOR_PERMISSION",
+        "messageAr": "السلع المقيدة تحتاج إذنًا مسبقًا من الجهة الحكومية المختصة قبل الاستيراد."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_qa_customs_prohibited_restricted"
+      ]
+    },
+    {
+      "id": "cus_qa_selected_prohibited",
+      "country": "QA",
+      "direction": "entry",
+      "category": "prohibited_goods",
+      "priority": 850,
+      "trigger": {
+        "items": [
+          "narcotics",
+          "weapons_ammunition_explosives",
+          "radioactive_sources",
+          "alcoholic_beverages"
+        ]
+      },
+      "decision": {
+        "status": "prohibited",
+        "code": "QA_SELECTED_PROHIBITED_ITEMS",
+        "messageAr": "تذكر الجمارك القطرية هذه المواد ضمن أمثلة السلع الممنوعة."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_qa_customs_prohibited_restricted"
+      ]
+    },
+    {
+      "id": "cus_om_cash_6000",
+      "country": "OM",
+      "direction": "both",
+      "category": "cash_precious",
+      "priority": 500,
+      "trigger": {
+        "valueOMR": ">6000_or_equivalent"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "OM_DECLARE_OVER_6000_OMR",
+        "messageAr": "يجب الإقرار عند تجاوز 6,000 ريال عماني أو ما يعادله من النقد والأوراق المالية والمعادن أو الأحجار الكريمة القابلة للتحويل إلى نقد."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_om_customs_traveler_services"
+      ]
+    },
+    {
+      "id": "cus_om_gifts_300",
+      "country": "OM",
+      "direction": "entry",
+      "category": "gifts_personal_goods",
+      "priority": 400,
+      "trigger": {
+        "giftValueOMR": "<=300",
+        "commercialQuantity": false
+      },
+      "decision": {
+        "status": "allowed_exempt_subject_to_other_rules",
+        "code": "OM_GIFTS_300",
+        "messageAr": "الهدايا حتى 300 ريال عماني وبكميات غير تجارية تدخل ضمن إعفاء المسافر وفق الشروط."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_om_customs_traveler_services"
+      ]
+    },
+    {
+      "id": "cus_om_cigarettes_400",
+      "country": "OM",
+      "direction": "entry",
+      "category": "tobacco",
+      "priority": 400,
+      "trigger": {
+        "cigarettes": "<=400"
+      },
+      "decision": {
+        "status": "allowed_exempt",
+        "code": "OM_CIGARETTES_400",
+        "messageAr": "حتى 400 سيجارة تدخل ضمن الإعفاء المقرر للمسافر وفق صفحة الجمارك الحالية."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_om_customs_traveler_services"
+      ]
+    },
+    {
+      "id": "cus_om_controlled_meds_one_month",
+      "country": "OM",
+      "direction": "entry",
+      "category": "controlled_medicine",
+      "priority": 750,
+      "requirements": {
+        "medicalReportOrPrescription": true,
+        "documentAgeMonthsMax": 6,
+        "maximumSupplyMonths": 1,
+        "personalUseOnly": true
+      },
+      "decision": {
+        "status": "allowed_with_strict_conditions",
+        "code": "OM_CONTROLLED_MED_ONE_MONTH",
+        "messageAr": "الأدوية المخدرة والمؤثرات العقلية للاستخدام الشخصي تتطلب تقريرًا/وصفة مستوفية، ولا يفرج عن أكثر من كمية تكفي شهرًا واحدًا أو مدة الإقامة لغير المقيم أيهما أقل."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current_page",
+      "sourceIds": [
+        "src_om_moh_traveler_medicines"
+      ]
+    },
+    {
+      "id": "cus_om_noncontrolled_meds_three_months",
+      "country": "OM",
+      "direction": "entry",
+      "category": "medicine_noncontrolled",
+      "priority": 650,
+      "requirements": {
+        "medicalReport": true,
+        "maximumSupplyMonths": 3,
+        "personalUseOnly": true
+      },
+      "decision": {
+        "status": "allowed_with_conditions",
+        "code": "OM_NONCONTROLLED_MED_3_MONTHS",
+        "messageAr": "الأدوية غير المحتوية على مواد مراقبة للاستخدام الشخصي يمكن إدخالها مع تقرير طبي وبكمية لا تتجاوز 3 أشهر."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current_page",
+      "sourceIds": [
+        "src_om_moh_traveler_medicines"
+      ]
+    },
+    {
+      "id": "cus_jo_gifts_200",
+      "country": "JO",
+      "direction": "entry",
+      "category": "gifts_personal_goods",
+      "priority": 400,
+      "trigger": {
+        "customsValueJOD": "<=200",
+        "commercialQuantity": false
+      },
+      "decision": {
+        "status": "allowed_exempt_subject_to_other_rules",
+        "code": "JO_GIFTS_200",
+        "messageAr": "تعفى الهدايا الشخصية المصاحبة للمسافر إذا لم تتجاوز قيمتها الجمركية 200 دينار وكانت غير تجارية وغير ممنوعة أو مقيدة."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_jo_customs_traveler_gifts_20260811"
+      ]
+    },
+    {
+      "id": "cus_jo_tobacco_first_carton_partial_tax_exemption",
+      "country": "JO",
+      "direction": "entry",
+      "category": "tobacco",
+      "priority": 420,
+      "trigger": {
+        "purchaseContext": "duty_free_at_air_land_sea_border",
+        "cartonNumber": 1
+      },
+      "decision": {
+        "status": "partial_tax_exemption",
+        "code": "JO_FIRST_CARTON_50_PERCENT_TAX_RELIEF",
+        "messageAr": "بالنسبة للدخان المشترى من الأسواق الحرة في المعابر، يمنح الكروز الأول إعفاءً بنسبة 50% من ضريبة المبيعات العامة والخاصة والرسوم الجمركية وفق الدليل الحالي."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_jo_customs_traveler_gifts_20260811"
+      ]
+    },
+    {
+      "id": "cus_jo_excess_goods_declare_and_tax",
+      "country": "JO",
+      "direction": "entry",
+      "category": "personal_goods",
+      "priority": 430,
+      "trigger": {
+        "condition": "outside_personal_gift_exemption_conditions"
+      },
+      "decision": {
+        "status": "declaration_and_duties_required",
+        "code": "JO_EXCESS_GOODS_DECLARE",
+        "messageAr": "السلع الخارجة عن شروط الإعفاء تخضع للرسوم والضرائب المستحقة ويجب التصريح عنها للمفتش الجمركي."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_jo_customs_traveler_gifts_20260811"
+      ]
+    },
+    {
+      "id": "cus_bh_gifts_300",
+      "country": "BH",
+      "direction": "entry",
+      "category": "gifts_personal_goods",
+      "priority": 400,
+      "trigger": {
+        "valueBHD": "<=300",
+        "commercialQuantity": false
+      },
+      "decision": {
+        "status": "allowed_exempt_subject_to_other_rules",
+        "code": "BH_GIFTS_300",
+        "messageAr": "تعفى الأمتعة الشخصية والهدايا المصاحبة للمسافر حتى 300 دينار بحريني أو ما يعادلها بشرط الطابع الشخصي والكميات غير التجارية."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_bh_customs_traveler_exemption_law"
+      ]
+    },
+    {
+      "id": "cus_iq_cash_declare_when_requested",
+      "country": "IQ",
+      "direction": "both",
+      "category": "cash_bearer_instruments",
+      "priority": 500,
+      "decision": {
+        "status": "declaration_required_when_requested_by_customs",
+        "code": "IQ_DECLARE_FUNDS_WHEN_REQUESTED",
+        "messageAr": "عند الدخول إلى العراق أو الخروج منه، يجب التصريح لممثل الجمارك عند طلبه عن الأموال والعملات والأدوات المالية القابلة للتداول لحاملها وقيمتها، ويمكن طلب بيان المصدر والغرض."
+      },
+      "engineBehavior": {
+        "numericThresholdNotHardcodedWithoutCurrentOfficialThresholdSource": true
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current_legislation",
+      "sourceIds": [
+        "src_iq_aml_crossborder_declaration"
+      ]
+    },
+    {
+      "id": "cus_global_commercial_quantity_guard",
+      "countryScope": "GLOBAL",
+      "direction": "entry",
+      "category": "commercial_quantity",
+      "priority": 1000,
+      "decision": {
+        "status": "not_treated_as_personal_baggage",
+        "code": "COMMERCIAL_QUANTITY_REQUIRES_IMPORT_RULES",
+        "messageAr": "إذا كانت الكمية أو طبيعة البضاعة تجارية فلا يجوز لمَعبَر تطبيق إعفاءات أمتعة المسافر عليها؛ يجب الانتقال إلى قواعد الاستيراد التجاري الخاصة بالدولة."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "safety_guard",
+      "sourceIds": [
+        "src_sa_zatca_traveler_disclosure_20260831",
+        "src_qa_customs_traveler_exemption",
+        "src_om_customs_traveler_services",
+        "src_jo_customs_traveler_gifts_20260811"
+      ]
+    },
+    {
+      "id": "cus_global_restricted_goods_guard",
+      "countryScope": "GLOBAL",
+      "direction": "entry",
+      "category": "restricted_goods",
+      "priority": 1000,
+      "decision": {
+        "status": "needs_country_specific_permit_check",
+        "code": "RESTRICTED_GOODS_NEVER_AUTO_GREEN",
+        "messageAr": "أي دواء مقيد أو سلاح أو درون أو مادة حيوية/زراعية أو سلعة خاضعة لإذن لا تحصل على نتيجة خضراء من قاعدة أمتعة عامة؛ يلزم التحقق من الجهة المختصة في دولة الوجهة."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "safety_guard",
+      "sourceIds": [
+        "src_sa_zatca_traveler_disclosure_20260831",
+        "src_qa_customs_prohibited_restricted",
+        "src_om_customs_traveler_services"
+      ]
+    },
+    {
+      "id": "cus_eu_external_border_cash_10000",
+      "regionalScope": "EU",
+      "direction": "both",
+      "category": "cash_monetary_instruments",
+      "priority": 700,
+      "appliesToCountries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SI",
+        "SK"
+      ],
+      "trigger": {
+        "valueEUR": ">=10000_or_equivalent",
+        "borderContext": "entering_or_leaving_EU"
+      },
+      "cashDefinitionIncludes": [
+        "banknotes_and_coins",
+        "bearer_negotiable_instruments",
+        "gold_coins_at_least_90_percent",
+        "gold_bars_nuggets_or_clumps_at_least_99_5_percent"
+      ],
+      "decision": {
+        "status": "declaration_required",
+        "code": "EU_EXTERNAL_CASH_DECLARE_10000",
+        "messageAr": "عند دخول الاتحاد الأوروبي أو مغادرته ومعك 10,000 يورو أو أكثر نقدًا أو ما يعادله وفق تعريف الاتحاد للنقد، يجب تقديم إقرار جمركي."
+      },
+      "engineBehavior": {
+        "thresholdAppliesPerPerson": true,
+        "intraEUSeparateNationalRulesMayApply": true
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_eu_cash_controls_202609"
+      ]
+    },
+    {
+      "id": "cus_au_cash_10000",
+      "country": "AU",
+      "direction": "both",
+      "category": "cash_monetary_instruments",
+      "priority": 700,
+      "trigger": {
+        "valueAUD": ">=10000_or_equivalent"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "AU_DECLARE_10000_AUD",
+        "messageAr": "يجب الإبلاغ عند حمل 10,000 دولار أسترالي أو أكثر من النقد أو ما يعادله عند الدخول إلى أستراليا أو الخروج منها."
+      },
+      "engineBehavior": {
+        "structuringToAvoidReportingIsIllegal": true,
+        "bearerNegotiableInstrumentsMayRequireReporting": true
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_au_austrac_cash_202609"
+      ]
+    },
+    {
+      "id": "cus_sg_cbni_over_20000",
+      "country": "SG",
+      "direction": "both",
+      "category": "cash_bearer_instruments",
+      "priority": 700,
+      "trigger": {
+        "valueSGD": ">20000_or_equivalent"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "SG_CBNI_OVER_20000",
+        "messageAr": "إذا تجاوز مجموع النقد الفعلي والأدوات القابلة للتداول لحاملها 20,000 دولار سنغافوري أو ما يعادله عند الدخول أو الخروج، يجب تقديم إقرار إلكتروني."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_sg_cbni_202609"
+      ]
+    },
+    {
+      "id": "cus_tw_ntd_100000_limit",
+      "country": "TW",
+      "direction": "both",
+      "category": "currency",
+      "priority": 760,
+      "trigger": {
+        "currency": "TWD",
+        "amount": ">100000"
+      },
+      "decision": {
+        "status": "restricted_above_limit",
+        "code": "TW_TWD_100000_LIMIT",
+        "messageAr": "المبلغ الذي يتجاوز 100,000 دولار تايواني يخضع لقيود خاصة؛ لا يعتبر مجرد الإفصاح كافيًا لتجاوز الحد القانوني ويجب التحقق من التصريح/الموافقة المطلوبة."
+      },
+      "engineBehavior": {
+        "doNotTreatDeclarationAsAutomaticPermission": true
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_tw_customs_currency_202609"
+      ]
+    },
+    {
+      "id": "cus_tw_cny_20000_limit",
+      "country": "TW",
+      "direction": "both",
+      "category": "currency",
+      "priority": 760,
+      "trigger": {
+        "currency": "CNY",
+        "amount": ">20000"
+      },
+      "decision": {
+        "status": "restricted_above_limit",
+        "code": "TW_CNY_20000_LIMIT",
+        "messageAr": "الرينمينبي فوق 20,000 يوان لا يسمح بعبوره تلقائيًا حتى مع التصريح؛ يجب تطبيق إجراء الجمارك الحالي للحالة."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_tw_customs_currency_202609"
+      ]
+    },
+    {
+      "id": "cus_tw_foreign_currency_over_usd10000",
+      "country": "TW",
+      "direction": "both",
+      "category": "currency",
+      "priority": 740,
+      "trigger": {
+        "foreignCurrencyAggregateUSD": ">10000_equivalent"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "TW_FOREIGN_CURRENCY_OVER_10000_USD",
+        "messageAr": "يجب التصريح عن العملات الأجنبية عندما يتجاوز مجموعها ما يعادل 10,000 دولار أمريكي؛ ولا يوجد حد أعلى بعد التصريح الصحيح."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_tw_customs_currency_202609"
+      ]
+    },
+    {
+      "id": "cus_tw_bearer_securities_over_usd10000",
+      "country": "TW",
+      "direction": "both",
+      "category": "bearer_securities",
+      "priority": 740,
+      "trigger": {
+        "faceValueUSD": ">10000_equivalent"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "TW_BEARER_SECURITIES_OVER_10000_USD",
+        "messageAr": "الأوراق المالية القابلة للتداول لحاملها بقيمة تتجاوز ما يعادل 10,000 دولار أمريكي يجب التصريح عنها."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_tw_customs_currency_202609"
+      ]
+    },
+    {
+      "id": "cus_tw_gold_over_usd20000",
+      "country": "TW",
+      "direction": "both",
+      "category": "gold",
+      "priority": 760,
+      "trigger": {
+        "valueUSD": ">20000_equivalent"
+      },
+      "requirements": {
+        "customsDeclaration": true,
+        "tradeAuthorityPermitMayBeRequired": true
+      },
+      "decision": {
+        "status": "permit_and_declaration_required",
+        "code": "TW_GOLD_OVER_20000_USD",
+        "messageAr": "الذهب الذي تتجاوز قيمته ما يعادل 20,000 دولار أمريكي يحتاج إلى التصريح، وقد يتطلب تصريحًا من جهة التجارة المختصة قبل التخليص."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_tw_customs_currency_202609"
+      ]
+    },
+    {
+      "id": "cus_ca_cash_10000",
+      "country": "CA",
+      "direction": "both",
+      "category": "cash_monetary_instruments",
+      "priority": 700,
+      "trigger": {
+        "valueCAD": ">=10000_or_equivalent"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "CA_DECLARE_10000_CAD",
+        "messageAr": "يجب التصريح عن 10,000 دولار كندي أو أكثر من النقد أو الأدوات النقدية عند الدخول إلى كندا أو الخروج منها."
+      },
+      "engineBehavior": {
+        "noMaximumAmountIfProperlyDeclared": true,
+        "thresholdIsNotProhibition": true
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_ca_cbsa_cash_20260529"
+      ]
+    },
+    {
+      "id": "cus_nz_cash_10000",
+      "country": "NZ",
+      "direction": "both",
+      "category": "cash_monetary_instruments",
+      "priority": 700,
+      "trigger": {
+        "valueNZD": ">=10000_or_equivalent"
+      },
+      "requirements": {
+        "borderCashReport": true
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "NZ_BORDER_CASH_REPORT_10000",
+        "messageAr": "عند حمل 10,000 دولار نيوزيلندي أو أكثر نقدًا أو ما يعادله عند الدخول أو الخروج يجب إكمال Border Cash Report."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_nz_customs_cash_202609"
+      ]
+    },
+    {
+      "id": "cus_nz_medicine_arrival",
+      "country": "NZ",
+      "direction": "entry",
+      "category": "medicines",
+      "priority": 720,
+      "trigger": {
+        "condition": "more_than_3_months_supply_or_not_prescribed_to_traveler"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "NZ_MEDICINE_DECLARE",
+        "messageAr": "يجب التصريح عند حمل أكثر من ثلاثة أشهر من الدواء أو دواء غير موصوف للمسافر؛ وتبقى للأدوية الخاضعة للرقابة قواعد إضافية."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_nz_customs_arrival_202609"
+      ]
+    },
+    {
+      "id": "cus_nz_tobacco_allowance",
+      "country": "NZ",
+      "direction": "entry",
+      "category": "tobacco",
+      "priority": 680,
+      "allowance": {
+        "cigarettes": 50,
+        "tobaccoGrams": 50,
+        "mixtureMaxGrams": 50
+      },
+      "decision": {
+        "status": "declare_and_pay_above_allowance",
+        "code": "NZ_TOBACCO_50_LIMIT",
+        "messageAr": "يتجاوز الإعفاء إذا حمل المسافر أكثر من 50 سيجارة أو 50 غرامًا من منتجات التبغ/المزيج؛ ويجب التصريح ودفع الرسوم والضريبة على الزيادة."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_nz_customs_arrival_202609"
+      ]
+    },
+    {
+      "id": "cus_nz_alcohol_allowance",
+      "country": "NZ",
+      "direction": "entry",
+      "category": "alcohol",
+      "priority": 680,
+      "allowance": {
+        "spiritsContainers": 3,
+        "maxLitresPerSpiritsContainer": 1.125,
+        "wineOrBeerLitres": 4.5
+      },
+      "decision": {
+        "status": "declare_if_above_allowance",
+        "code": "NZ_ALCOHOL_ALLOWANCE",
+        "messageAr": "الإعفاء للمسافر حتى 3 عبوات مشروبات روحية لا تتجاوز كل منها 1.125 لتر، إضافة إلى 4.5 لتر من النبيذ أو البيرة؛ يجب التصريح إذا تجاوزت الحدود."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_nz_customs_arrival_202609"
+      ]
+    },
+    {
+      "id": "cus_nz_other_goods_700",
+      "country": "NZ",
+      "direction": "entry",
+      "category": "personal_goods",
+      "priority": 660,
+      "trigger": {
+        "overseasAndDutyFreeGoodsValueNZD": ">700"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "NZ_OTHER_GOODS_OVER_700",
+        "messageAr": "يجب التصريح إذا تجاوزت القيمة الإجمالية للسلع المشتراة في الخارج أو المعفاة من الرسوم 700 دولار نيوزيلندي، بما فيها الهدايا."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_nz_customs_arrival_202609"
+      ]
+    },
+    {
+      "id": "cus_nz_commercial_goods",
+      "country": "NZ",
+      "direction": "entry",
+      "category": "commercial_goods",
+      "priority": 900,
+      "trigger": {
+        "commercialOrBusinessUse": true
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "NZ_COMMERCIAL_GOODS_DECLARE",
+        "messageAr": "السلع المحمولة لأغراض تجارية أو أعمال يجب التصريح عنها ولا تعامل كأمتعة شخصية معفاة."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_nz_customs_arrival_202609"
+      ]
+    },
+    {
+      "id": "cus_us_currency_over_10000",
+      "country": "US",
+      "direction": "both",
+      "category": "cash_monetary_instruments",
+      "priority": 760,
+      "trigger": {
+        "valueUSD": ">10000_or_foreign_equivalent"
+      },
+      "requirements": {
+        "FinCEN105": true
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "US_OVER_10000_FINCEN105",
+        "messageAr": "نقل أكثر من 10,000 دولار أمريكي أو ما يعادله من النقد أو الأدوات النقدية إلى الولايات المتحدة أو خارجها يتطلب الإبلاغ وFinCEN Form 105؛ نقل المبلغ بحد ذاته قانوني إذا تم الإبلاغ الصحيح."
+      },
+      "engineBehavior": {
+        "thresholdIsStrictlyGreaterThan": true,
+        "familiesGroupsAggregationCanApply": true
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_us_cbp_currency_20260222"
+      ]
+    },
+    {
+      "id": "cus_us_food_agriculture_declare",
+      "country": "US",
+      "direction": "entry",
+      "category": "food_agriculture_wildlife",
+      "priority": 800,
+      "decision": {
+        "status": "declaration_required",
+        "code": "US_DECLARE_FOOD_AG_ITEMS",
+        "messageAr": "يجب التصريح عن جميع الأغذية والنباتات والمواد الزراعية ومنتجات الحياة البرية عند دخول الولايات المتحدة."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_us_cbp_traveler_declarations_20260213"
+      ]
+    },
+    {
+      "id": "cus_us_alcohol_personal_allowance",
+      "country": "US",
+      "direction": "entry",
+      "category": "alcohol",
+      "priority": 650,
+      "allowance": {
+        "litres": 1,
+        "alternativeOfficialExample": "three_beers",
+        "period": "per_traveler_per_month"
+      },
+      "decision": {
+        "status": "declare_above_allowance",
+        "code": "US_ALCOHOL_OVER_ALLOWANCE_DECLARE",
+        "messageAr": "الإرشاد الحالي يذكر لترًا واحدًا من الكحول (أو ثلاثة أنواع بيرة كمثال) معفى لكل مسافر في الشهر؛ يجب التصريح عن الزيادة، مع احتمال قواعد ولاية إضافية."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_us_cbp_traveler_declarations_20260213"
+      ]
+    },
+    {
+      "id": "cus_us_tobacco_personal_allowance",
+      "country": "US",
+      "direction": "entry",
+      "category": "tobacco",
+      "priority": 650,
+      "allowance": {
+        "cigarettes": 200,
+        "cigars": 100,
+        "period": "per_traveler_per_month"
+      },
+      "decision": {
+        "status": "declare_above_allowance",
+        "code": "US_TOBACCO_OVER_ALLOWANCE_DECLARE",
+        "messageAr": "الإعفاء المذكور حاليًا هو 200 سيجارة أو 100 سيجار لكل مسافر في الشهر؛ ما زاد يجب التصريح عنه."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_us_cbp_traveler_declarations_20260213"
+      ]
+    },
+    {
+      "id": "cus_us_medicines_90_day_guidance",
+      "country": "US",
+      "direction": "entry",
+      "category": "medicines",
+      "priority": 720,
+      "requirements": {
+        "declare": true,
+        "maximumGuidanceDays": 90,
+        "originalPackage": true,
+        "prescriptionInTravelerName": true
+      },
+      "decision": {
+        "status": "allowed_subject_to_medicine_specific_rules",
+        "code": "US_MEDICINE_TRAVELER_GUIDANCE",
+        "messageAr": "الأدوية حتى إمداد 90 يومًا يجب التصريح عنها وينبغي أن تكون في عبوتها الأصلية مع وصفة باسم المسافر؛ الأدوية المقيدة تخضع لقواعد إضافية."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_us_cbp_traveler_declarations_20260213"
+      ]
+    },
+    {
+      "id": "cus_gb_cash_10000",
+      "country": "GB",
+      "direction": "both",
+      "category": "cash",
+      "priority": 760,
+      "appliesTo": {
+        "territory": "Great_Britain",
+        "otherSide": "outside_UK"
+      },
+      "trigger": {
+        "valueGBP": ">=10000"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "GB_GREAT_BRITAIN_CASH_10000",
+        "messageAr": "عند نقل 10,000 جنيه إسترليني أو أكثر بين بريطانيا العظمى (إنجلترا واسكتلندا وويلز) ودولة خارج المملكة المتحدة يجب التصريح للجمارك."
+      },
+      "engineBehavior": {
+        "familyOrGroupAggregateThreshold": true
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_gb_hmrc_cash_202609"
+      ]
+    },
+    {
+      "id": "cus_ni_cash_10000_eur",
+      "country": "GB",
+      "direction": "both",
+      "category": "cash",
+      "priority": 770,
+      "appliesTo": {
+        "territory": "Northern_Ireland",
+        "otherSide": [
+          "non_EU_country",
+          "Great_Britain_to_Northern_Ireland"
+        ]
+      },
+      "trigger": {
+        "valueEUR": ">=10000_or_equivalent"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "NI_CASH_10000_EUR",
+        "messageAr": "لأيرلندا الشمالية توجد قاعدة مختلفة: 10,000 يورو أو أكثر عند التعامل مع دولة غير عضو في الاتحاد الأوروبي، وكذلك عند القدوم من بريطانيا العظمى إلى أيرلندا الشمالية وفق الشروط الرسمية."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_gb_hmrc_cash_202609"
+      ]
+    },
+    {
+      "id": "cus_jp_payment_over_1m_yen",
+      "country": "JP",
+      "direction": "both",
+      "category": "cash_monetary_instruments",
+      "priority": 750,
+      "trigger": {
+        "valueJPY": ">1000000_or_equivalent"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "JP_PAYMENT_OVER_1M_YEN",
+        "messageAr": "إذا تجاوز مجموع النقد ووسائل الدفع المحددة ما يعادل مليون ين عند دخول اليابان أو مغادرتها، يجب تقديم إقرار للجمارك."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_jp_customs_payment_202609"
+      ]
+    },
+    {
+      "id": "cus_jp_gold_over_1kg",
+      "country": "JP",
+      "direction": "both",
+      "category": "gold",
+      "priority": 750,
+      "trigger": {
+        "goldPurityPercent": ">=90",
+        "weightKg": ">1"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "JP_GOLD_OVER_1KG",
+        "messageAr": "سبائك الذهب بنقاوة 90% فأكثر وبوزن إجمالي يتجاوز 1 كغ يجب التصريح عنها."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_jp_customs_payment_202609"
+      ]
+    },
+    {
+      "id": "cus_kr_arrival_currency_over_usd10000",
+      "country": "KR",
+      "direction": "entry",
+      "category": "cash_monetary_instruments",
+      "priority": 750,
+      "trigger": {
+        "valueUSD": ">10000_or_equivalent"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "KR_ARRIVAL_OVER_10000_USD",
+        "messageAr": "عند دخول كوريا ومعك عملات أجنبية أو وون أو شيكات تتجاوز في مجموعها ما يعادل 10,000 دولار أمريكي يجب إبلاغ الجمارك."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_kr_customs_currency_202609"
+      ]
+    },
+    {
+      "id": "cus_kr_departure_currency_guard",
+      "country": "KR",
+      "direction": "exit",
+      "category": "cash_monetary_instruments",
+      "priority": 760,
+      "trigger": {
+        "valueUSD": ">10000_or_equivalent"
+      },
+      "decision": {
+        "status": "case_specific_reporting_required",
+        "code": "KR_DEPARTURE_OVER_10000_CASE_SPECIFIC",
+        "messageAr": "خروج مبالغ تتجاوز ما يعادل 10,000 دولار من كوريا يخضع لقواعد تختلف بحسب الإقامة ومصدر الأموال ونوع المعاملة؛ يجب فحص الإجراء المحدد بدل قاعدة تصريح عامة واحدة."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_kr_customs_currency_202609"
+      ]
+    },
+    {
+      "id": "cus_hk_arrival_cbni_over_120000",
+      "country": "HK",
+      "direction": "entry",
+      "category": "cash_bearer_instruments",
+      "priority": 750,
+      "appliesTo": {
+        "arrivalAtSpecifiedControlPoint": true
+      },
+      "trigger": {
+        "valueHKD": ">120000_or_equivalent"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "HK_ARRIVAL_CBNI_OVER_120000",
+        "messageAr": "عند الوصول إلى هونغ كونغ عبر نقطة مراقبة محددة ومعك نقد أو أدوات قابلة للتداول لحاملها بقيمة إجمالية تتجاوز 120,000 دولار هونغ كونغي يجب التصريح عبر القناة الحمراء."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_hk_customs_cbni_202609"
+      ]
+    },
+    {
+      "id": "cus_hk_departure_cbni_over_120000",
+      "country": "HK",
+      "direction": "exit",
+      "category": "cash_bearer_instruments",
+      "priority": 740,
+      "trigger": {
+        "valueHKD": ">120000_or_equivalent"
+      },
+      "decision": {
+        "status": "disclose_and_declare_if_customs_requests",
+        "code": "HK_DEPARTURE_CBNI_DISCLOSURE",
+        "messageAr": "عند مغادرة هونغ كونغ، إذا طلب موظف الجمارك الإفصاح وكان مع المسافر أكثر من 120,000 دولار هونغ كونغي من النقد والأدوات المالية لحاملها (CBNI)، يجب تقديم الإفصاح والتصريح."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_hk_customs_cbni_202609"
+      ]
+    },
+    {
+      "id": "cus_my_cash_over_10000_usd",
+      "country": "MY",
+      "direction": "both",
+      "category": "cash_bearer_instruments",
+      "priority": 750,
+      "trigger": {
+        "valueUSD": ">10000_equivalent"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "MY_CASH_OVER_10000_USD",
+        "messageAr": "المبالغ النقدية والأدوات القابلة للتداول لحاملها التي تتجاوز ما يعادل 10,000 دولار أمريكي يجب التصريح عنها."
+      },
+      "engineBehavior": {
+        "exactly10000BoundaryNeedsOfficialConfirmation": true,
+        "reason": "current_official_pages_use_conflicting_comparators"
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_with_boundary_conflict_guard",
+      "sourceIds": [
+        "src_my_customs_cash_2026"
+      ]
+    },
+    {
+      "id": "cus_th_thb_over_450000",
+      "country": "TH",
+      "direction": "both",
+      "category": "currency_bearer_instruments",
+      "priority": 750,
+      "trigger": {
+        "thaiCurrencyOrRelevantBearerInstrumentTHB": ">450000"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "TH_THAI_CURRENCY_OVER_450000",
+        "messageAr": "عند حمل أكثر من 450,000 بات تايلاندي أو الأدوات المشمولة عند دخول تايلاند أو مغادرتها، يجب التصريح للجمارك."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_th_customs_currency_202609"
+      ]
+    },
+    {
+      "id": "cus_th_foreign_currency_over_usd15000",
+      "country": "TH",
+      "direction": "both",
+      "category": "currency_bearer_instruments",
+      "priority": 750,
+      "trigger": {
+        "foreignCurrencyUSD": ">15000_or_equivalent"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "TH_FOREIGN_CURRENCY_OVER_15000",
+        "messageAr": "العملات الأجنبية أو الأدوات المشمولة التي تتجاوز 15,000 دولار أمريكي أو ما يعادله يجب التصريح عنها."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_th_customs_currency_202609"
+      ]
+    },
+    {
+      "id": "cus_th_combined_currency_over_450000_thb",
+      "country": "TH",
+      "direction": "both",
+      "category": "combined_currency_bearer_instruments",
+      "priority": 760,
+      "trigger": {
+        "combinedValueTHB": ">450000_equivalent"
+      },
+      "decision": {
+        "status": "declaration_required",
+        "code": "TH_COMBINED_OVER_450000_THB",
+        "messageAr": "حتى إذا كانت كل فئة منفردة دون حدها، يجب التصريح إذا تجاوز مجموع العملات والأدوات المشمولة ما يعادل 450,000 بات."
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_th_customs_currency_202609"
+      ]
+    },
+    {
+      "id": "cus_hk_airside_transit_cbni_exception",
+      "country": "HK",
+      "direction": "transit",
+      "category": "cash_bearer_instruments",
+      "priority": 820,
+      "appliesTo": {
+        "airport": "HKG",
+        "transitType": "airside_airport_transit",
+        "passesImmigrationControl": false
+      },
+      "decision": {
+        "status": "no_cbni_declaration_at_specified_control_point_for_airside_transit",
+        "code": "HK_AIRSIDE_CBNI_TRANSIT_EXCEPTION",
+        "messageAr": "المسافر العابر جوًا في مطار هونغ كونغ الذي يبقى داخل منطقة الترانزيت ولا يمر بإجراءات الهجرة عند نقطة مراقبة محددة لا يخضع لإجراء إقرار النقد والأدوات المالية لحاملها (CBNI) الخاص بالوصول؛ إذا خرج من الترانزيت أو دخل هونغ كونغ تُطبق قواعد الوصول العادية."
+      },
+      "engineBehavior": {
+        "doNotApplyIfPassengerPassesImmigration": true,
+        "doNotGeneralizeToOtherCustomsItems": true
+      },
+      "lastVerified": "2026-09-12",
+      "verificationStatus": "verified_current",
+      "sourceIds": [
+        "src_hk_customs_cbni_202609"
+      ]
+    }
+  ]
+}
