@@ -1,0 +1,348 @@
+{
+ "schemaVersion": 1,
+ "datasetVersion": "1.0.0",
+ "datasetId": "mabar_acceptance_test_cases",
+ "generatedAt": "2026-11-28",
+ "blockingOnFailure": true,
+ "tests": [
+  {
+   "id": "at_iq_bh_kw_land_guard",
+   "type": "legal_route_safety",
+   "requiredRuleIds": [
+    "ver_kw_iq_gcc_resident_land_guard"
+   ],
+   "expected": {
+    "mustNotBe": "ready",
+    "statusCeiling": "needs_official_confirmation"
+   }
+  },
+  {
+   "id": "at_iq_bh_arar_fallback",
+   "type": "legal_route_safety",
+   "requiredRuleIds": [
+    "tr_sa_land_transit_requires_land_visa_check"
+   ],
+   "expected": {
+    "mustNotAutoGreen": true
+   }
+  },
+  {
+   "id": "at_schengen_iq_airport_transit",
+   "type": "transit",
+   "requiredRuleIds": [
+    "tr_schengen_common_atv_nationalities"
+   ],
+   "expected": {
+    "airportTransitVisaCheckRequired": true
+   }
+  },
+  {
+   "id": "at_canada_eta_air_only_guard",
+   "type": "visa_entry",
+   "requiredRuleIds": [
+    "ver_ca_selected_eta_land_sea_guard"
+   ],
+   "expected": {
+    "mustNotUseETAAsLandSeaPermission": true
+   }
+  },
+  {
+   "id": "at_new_zealand_visa_waiver_nzeta",
+   "type": "visa_entry",
+   "requiredRuleIds": [
+    "ver_nz_visa_waiver_nzeta"
+   ],
+   "expected": {
+    "NZETARequired": true
+   }
+  },
+  {
+   "id": "at_nz_non_auckland_transit_guard",
+   "type": "transit",
+   "requiredRuleIds": [
+    "tr_nz_non_auckland_airport_entry_guard"
+   ],
+   "expected": {
+    "mustEvaluateEntryNotAirsideTransit": true
+   }
+  },
+  {
+   "id": "at_singapore_six_month_passport",
+   "type": "travel_document",
+   "requiredRuleIds": [
+    "td_sg_passport_six_months"
+   ],
+   "expected": {
+    "minimumPassportValidityMonths": 6
+   }
+  },
+  {
+   "id": "at_thailand_policy_date_switch",
+   "type": "date_sensitive_visa",
+   "requiredRuleIds": [
+    "ver_th_policy_transition_20260915"
+   ],
+   "expected": {
+    "mustSelectRuleByTravelDate": true
+   }
+  },
+  {
+   "id": "at_malaysia_cash_exact_10000_conflict",
+   "type": "customs_conflict",
+   "requiredRuleIds": [
+    "cus_my_cash_over_10000_usd"
+   ],
+   "expected": {
+    "status": "needs_official_confirmation_at_exact_boundary"
+   }
+  },
+  {
+   "id": "at_eu_cash_10000",
+   "type": "customs",
+   "requiredRuleIds": [
+    "cus_eu_external_border_cash_10000"
+   ],
+   "expected": {
+    "declarationRequired": true
+   }
+  },
+  {
+   "id": "at_canada_cash_10000",
+   "type": "customs",
+   "requiredRuleIds": [
+    "cus_ca_cash_10000"
+   ],
+   "expected": {
+    "declarationRequired": true
+   }
+  },
+  {
+   "id": "at_japan_cash_1m_boundary",
+   "type": "customs",
+   "requiredRuleIds": [
+    "cus_jp_payment_over_1m_yen"
+   ],
+   "expected": {
+    "declarationRequiredOnlyWhenGreaterThanBoundary": true
+   }
+  },
+  {
+   "id": "at_taiwan_evisa_doc_class",
+   "type": "travel_document",
+   "requiredRuleIds": [
+    "td_tw_evisa_passport_classes"
+   ],
+   "expected": {
+    "emergencyTravelDocumentEligibleForEvisa": false
+   }
+  },
+  {
+   "id": "at_canada_dual_citizen_air",
+   "type": "travel_document",
+   "requiredRuleIds": [
+    "td_ca_dual_citizen_canadian_passport"
+   ],
+   "expected": {
+    "canadianPassportNormallyRequired": true
+   }
+  },
+  {
+   "id": "at_nz_nzeta_fee",
+   "type": "fees",
+   "requiredFeeIds": [
+    "fee_nz_nzeta_app"
+   ],
+   "expected": {
+    "currency": "NZD",
+    "amount": 17
+   }
+  },
+  {
+   "id": "at_australia_transit_fee_zero",
+   "type": "fees",
+   "requiredFeeIds": [
+    "fee_au_transit_771"
+   ],
+   "expected": {
+    "currency": "AUD",
+    "amount": 0
+   }
+  },
+  {
+   "id": "at_emergency_eu_112",
+   "type": "emergency",
+   "expected": {
+    "number": "112",
+    "free": true
+   }
+  },
+  {
+   "id": "at_unknown_country_fail_closed",
+   "type": "global_fallback",
+   "expected": {
+    "mustNotBe": "ready",
+    "fallback": "needs_official_confirmation"
+   }
+  },
+  {
+   "id": "at_stale_critical_rule_blocks_green",
+   "type": "freshness",
+   "expected": {
+    "mustNotBe": "ready",
+    "status": "needs_official_confirmation"
+   }
+  },
+  {
+   "id": "at_open_border_not_equal_visa_eligibility",
+   "type": "core_invariant",
+   "expected": {
+    "mustNotBe": "ready"
+   }
+  },
+  {
+   "id": "at_sa_iq_via_kw_actionable_conditional",
+   "type": "end_to_end_trip",
+   "input": {
+    "originCode": "SA",
+    "destinationCode": "IQ",
+    "citizenshipCode": "SA",
+    "residenceCode": "SA",
+    "transportMode": "car",
+    "passportType": "ordinary_passport",
+    "transitCountries": [
+     "KW"
+    ]
+   },
+   "requiredRuleIds": [
+    "tr_kw_gcc_citizen_land_transit",
+    "ver_iq_sa_ordinary_passport_visa_required"
+   ],
+   "expected": {
+    "status": "conditional",
+    "title": "ممكنة بشروط",
+    "mustNotBe": "needs_official_confirmation",
+    "mustNotContainCoverageGap": true,
+    "missingBirthDateIsUserInputRequired": true
+   }
+  },
+  {
+   "id": "at_iq_bh_to_iq_via_sa_kw_actionable_conditional",
+   "type": "end_to_end_trip",
+   "input": {
+    "originCode": "BH",
+    "destinationCode": "IQ",
+    "citizenshipCode": "IQ",
+    "residenceCode": "BH",
+    "transportMode": "car",
+    "passportType": "ordinary_passport",
+    "transitCountries": [
+     "SA",
+     "KW"
+    ]
+   },
+   "requiredRuleIds": [
+    "tr_sa_land_transit_requires_land_visa_check",
+    "tr_kw_non_gcc_land_entry_visa_required"
+   ],
+   "expected": {
+    "status": "conditional",
+    "title": "ممكنة بشروط",
+    "mustNotBe": "needs_official_confirmation",
+    "mustNotContainCoverageGap": true
+   }
+  },
+  {
+   "id": "at_iq_bh_return_reverse_transit_residence_safe",
+   "type": "end_to_end_return_trip",
+   "input": {
+    "originCode": "BH",
+    "destinationCode": "IQ",
+    "citizenshipCode": "IQ",
+    "residenceCode": "BH",
+    "transportMode": "car",
+    "passportType": "ordinary_passport",
+    "transitCountries": [
+     "SA",
+     "KW"
+    ],
+    "returnTrip": true
+   },
+   "requiredRuleIds": [
+    "tr_sa_land_transit_requires_land_visa_check",
+    "tr_kw_non_gcc_land_entry_visa_required"
+   ],
+   "expected": {
+    "status": "conditional",
+    "mustNotContainCoverageGap": true,
+    "finalReturnToResidenceMustNotUseVisitorVisa": true,
+    "foreignVehicleSaudiInsuranceMustBeChecked": true
+   }
+  },
+  {
+   "id": "at_iq_bh_tr_car_syria_route_prior_approval",
+   "type": "legal_route_safety",
+   "scenarioAr": "عراقي مقيم في البحرين بسيارته إلى تركيا: مسار الأردن ثم سوريا يتطلب موافقة سورية مسبقة (برتقالي)، ولا يكون أخضر قبل تأكيدها رسمياً.",
+   "profile": {
+    "citizenship": "IQ",
+    "residence": "BH",
+    "origin": "BH",
+    "destination": "TR",
+    "transportMode": "car",
+    "vehicleRegistrationCountry": "BH",
+    "vehicleOwnership": "own"
+   },
+   "requiredRuleIds": [
+    "ver_me_sy_iq_prior_approval"
+   ],
+   "expected": {
+    "routeViaCountry": "SY",
+    "levelBeforeHeldDocs": "orange",
+    "mustNotBe": "red"
+   }
+  },
+  {
+   "id": "at_iq_bh_tr_car_arar_habur_orange_until_docs",
+   "type": "legal_route_safety",
+   "scenarioAr": "نفس الملف: مسار السعودية ← العراق (عرعر) ← تركيا (هابور) برتقالي حتى تأكيد المستندات، ثم أخضر.",
+   "profile": {
+    "citizenship": "IQ",
+    "residence": "BH",
+    "origin": "BH",
+    "destination": "TR",
+    "transportMode": "car",
+    "vehicleRegistrationCountry": "BH",
+    "vehicleOwnership": "own"
+   },
+   "requiredRuleIds": [
+    "ver_tr_iq_no_visa_on_arrival",
+    "veh_tr_foreign_private_temp_entry_core",
+    "veh_iq_cpd_required_private_vehicle"
+   ],
+   "expected": {
+    "routeSequence": "BH>SA>IQ>TR",
+    "levelBeforeHeldDocs": "orange",
+    "levelAfterAllHeldDocs": "green_if_no_unconfirmed_items"
+   }
+  },
+  {
+   "id": "at_iq_bh_tr_car_kuwait_route_needs_visa",
+   "type": "legal_route_safety",
+   "scenarioAr": "نفس الملف: مسار الكويت يتطلب سمة دخول كويتية مسبقة ولا يُعطى أخضر قبلها.",
+   "requiredRuleIds": [
+    "ver_kw_iq_gcc_resident_land_guard"
+   ],
+   "expected": {
+    "routeViaCountry": "KW",
+    "mustNotBe": "green_before_held"
+   }
+  },
+  {
+   "id": "at_global_matrix_fallback_only",
+   "type": "visa_entry",
+   "scenarioAr": "طبقة التأشيرات العالمية لا تُستخدم عند وجود قاعدة رسمية للوجهة والجنسية.",
+   "expected": {
+    "officialRuleWinsOverBaseline": true
+   }
+  }
+ ]
+}

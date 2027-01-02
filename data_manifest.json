@@ -1,0 +1,183 @@
+{
+ "schemaVersion": 1,
+ "manifestVersion": "4.2.0",
+ "manifestId": "mabar_final_production_manifest",
+ "generatedAt": "2026-11-28",
+ "app": {
+  "nameAr": "مَعبَر",
+  "taglineAr": "اعرف قبل أن تعبر"
+ },
+ "release": {
+  "name": "MAABAR_2.2.0_2026-11-28",
+  "status": "RELEASE_CANDIDATE",
+  "latestSourceRegistry": "sources_registry_v2_0.json",
+  "sourceCount": 308,
+  "runtimeAndControlFileCount": 27,
+  "jsonSchemaCount": 24,
+  "legalFreshnessPolicy": "update_policy.json",
+  "coverageMatrix": "coverage_matrix.json",
+  "acceptanceTests": "acceptance_test_cases.json"
+ },
+ "coverage": {
+  "countriesIndexed": 250,
+  "sources": 308,
+  "visaEffectiveVerifiedCountries": 53,
+  "transitEffectiveVerifiedCountries": 40,
+  "customsVerifiedCountries": 47,
+  "emergencyEffectiveVerifiedCountries": 44,
+  "dailyLifeVerifiedProfiles": 18,
+  "cultureVerifiedProfiles": 13,
+  "residencyVerifiedJurisdictions": 6,
+  "vehicleVerifiedJurisdictions": 4,
+  "landBorderObjects": 96,
+  "airportsRegistryObjects": 209,
+  "seaportsRegistryObjects": 120,
+  "globalVisaBaselinePassports": 199,
+  "globalVisaBaselinePairs": 39402,
+  "globalVisaBaselineVersion": "2026-02-17",
+  "securityAdvisoryCountries": 2,
+  "visaAtomicRuleCountries": 23,
+  "officialNationalityPolicyRules": 36,
+  "officialVisaPairsShare": "23% official / 77% global baseline (all 39,402 pairs); 62% official for the 32 most-travelled nationalities x 29 key destinations",
+  "officialSources": 287,
+  "secondarySources": 21
+ },
+ "files": [
+  {
+   "file": "acceptance_test_cases.json",
+   "sizeBytes": 8370,
+   "sha256": "20230d3553f0df9babef348e44ebba1b9974f304f19132a81643b9a74115fb1c"
+  },
+  {
+   "file": "airports_registry.json",
+   "sizeBytes": 143148,
+   "sha256": "eb327048c56ea7303cc465497d023ec0e7596cf8210a0d9771b9283a25e45ab1"
+  },
+  {
+   "file": "app_data_contract.json",
+   "sizeBytes": 2461,
+   "sha256": "414191ef8b1b7a96fb3db875c61b5fe6539cc5c4532da85fc09d8a3289474883"
+  },
+  {
+   "file": "border_crossings.json",
+   "sizeBytes": 121448,
+   "sha256": "af49a21aefafa85a6ca0fb8ec61e8894782d80173c900a8506813443b54308a6"
+  },
+  {
+   "file": "citizen_travel_rules.json",
+   "sizeBytes": 80896,
+   "sha256": "714deca28ce9519ac193f775aed26dac1f3eec580d8afee1bfc9641e0f028e4e"
+  },
+  {
+   "file": "countries.json",
+   "sizeBytes": 139533,
+   "sha256": "83439633b8850e4473af5b459f533c738aa1f263a5673b8bdc15eac6bd98c439"
+  },
+  {
+   "file": "coverage_matrix.json",
+   "sizeBytes": 191186,
+   "sha256": "f16e7118f8baee8789363f0c7d5298a330039eb0a07cdc65fc50cf3df9554d29"
+  },
+  {
+   "file": "crossing_live_views.json",
+   "sizeBytes": 3759,
+   "sha256": "a9f57c081a0ec8f948ceb4e520108372f141a907f8e38f611df8e725f11749f5"
+  },
+  {
+   "file": "culture_customs.json",
+   "sizeBytes": 87592,
+   "sha256": "45587eb8b4e25328e1b423a784d14c54fd417b4efa2a3642e08b77b0a9c96314"
+  },
+  {
+   "file": "customs_rules.json",
+   "sizeBytes": 113168,
+   "sha256": "ddfaded9ef58f3b63229b670c156cf158a62920313f80f03ff62787bcefb05f9"
+  },
+  {
+   "file": "daily_life.json",
+   "sizeBytes": 72523,
+   "sha256": "95683cb43e910b3f87d4e4396267d698502b03a3b188415735a787a24e3e3487"
+  },
+  {
+   "file": "embassies_consulates.json",
+   "sizeBytes": 59906,
+   "sha256": "c5aa06ba4385c7f8faf51cb188ef13421f06ea8c726ac57ebdc7430c91cdb119"
+  },
+  {
+   "file": "emergency_contacts.json",
+   "sizeBytes": 80995,
+   "sha256": "94814617affadcd6b5292bd74ebe6002b6769194d4340e6e821db8c5aa720646"
+  },
+  {
+   "file": "fees_costs.json",
+   "sizeBytes": 71567,
+   "sha256": "b3e7ae7a0392682faa086a84aba3089ead1558516cf0f3d6d3e178e34681b17d"
+  },
+  {
+   "file": "global_visa_matrix.json",
+   "sizeBytes": 426020,
+   "sha256": "998acc17085f6a4693051723a3fabd5a8643c28f6137a3672499cb20c3329125"
+  },
+  {
+   "file": "legal_routes.json",
+   "sizeBytes": 116993,
+   "sha256": "28f3678295cb4471cb73e7da35a19e4cc0684e2f21854ccf4bc24aba7ede4b95"
+  },
+  {
+   "file": "live_verification_sources.json",
+   "sizeBytes": 123183,
+   "sha256": "6c2ede4357724447e80c6bea3f6bf196de05e81b40ef3738f19061517d70805b"
+  },
+  {
+   "file": "residency_exit_return_rules.json",
+   "sizeBytes": 80441,
+   "sha256": "d74a824422eaae8be1167d2430e4eb9a7be46d98d020b7a9cadab3eeafe0616d"
+  },
+  {
+   "file": "seaports_registry.json",
+   "sizeBytes": 94968,
+   "sha256": "5012aea8757a8feb339106a3471ccca0a4ec11327c6fc750017413ef44d7521e"
+  },
+  {
+   "file": "security_advisories.json",
+   "sizeBytes": 1225,
+   "sha256": "dbf34a241f7570f6a934d350ee460fe37642e1e403f35b5f9e6b94392993a216"
+  },
+  {
+   "file": "sources_registry_v2_0.json",
+   "sizeBytes": 282243,
+   "sha256": "672e9abdc22a81a38abb54d7898d97b19bb168549cba96382e8365c43f5df40f"
+  },
+  {
+   "file": "transit_rules.json",
+   "sizeBytes": 99781,
+   "sha256": "b6c16b3c8b3dc59134c163a9d9f9536896bd0e3d952841a3815599c1f1e6d060"
+  },
+  {
+   "file": "travel_documents.json",
+   "sizeBytes": 81292,
+   "sha256": "0bd6c15becad08d02cd86446cf991511463949c1b7211dd8cea459737c354a28"
+  },
+  {
+   "file": "update_policy.json",
+   "sizeBytes": 3285,
+   "sha256": "5be2484aeef573c800b31a2730515f529b4241f6f01a4e3aedd3b9c4875135c0"
+  },
+  {
+   "file": "vehicle_rules.json",
+   "sizeBytes": 102926,
+   "sha256": "47d8e52c26e38504347d55b42a0029509fe8c803265c2084c3b6ce783dd882ea"
+  },
+  {
+   "file": "visa_entry_rules.json",
+   "sizeBytes": 175145,
+   "sha256": "98fd8722fc44bcce2a92764d3d764faea6039de84872fa8716caf2bf605c13f2"
+  }
+ ],
+ "reports": [
+  "schema_validation_report.json",
+  "global_expansion_report.json",
+  "final_release_report.json",
+  "integrity_audit_report.json"
+ ]
+}

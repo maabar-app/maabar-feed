@@ -1,0 +1,64 @@
+{
+  "datasetId": "crossing_live_views",
+  "generatedAt": "2026-11-05",
+  "policyAr": "البث المباشر الرسمي هو وسيلة التحقق اللحظي الوحيدة المتاحة؛ لا يُقرأ آليًا، فيؤكد المسافر رؤيته ويُختم الوقت ويسري لمدة محدودة.",
+  "views": [
+    {
+      "crossingId": "bc_sa_iq_jadidat_arar_arar",
+      "url": "https://zatca.gov.sa/ar/Pages/live-camera.aspx",
+      "authorityAr": "هيئة الزكاة والضريبة والجمارك",
+      "kind": "official_live_camera",
+      "noteAr": "بث مباشر رسمي للمنفذ من الجانب السعودي (قدوم ومغادرة)، ويُختار المنفذ داخل الصفحة."
+    },
+    {
+      "crossingId": "bc_sa_jo_haditha_omari",
+      "url": "https://zatca.gov.sa/ar/Pages/live-camera.aspx",
+      "authorityAr": "هيئة الزكاة والضريبة والجمارك",
+      "kind": "official_live_camera",
+      "noteAr": "بث مباشر رسمي للمنفذ من الجانب السعودي (قدوم ومغادرة)، ويُختار المنفذ داخل الصفحة."
+    },
+    {
+      "crossingId": "bc_sa_jo_halat_ammar_mudawwara",
+      "url": "https://zatca.gov.sa/ar/Pages/live-camera.aspx",
+      "authorityAr": "هيئة الزكاة والضريبة والجمارك",
+      "kind": "official_live_camera",
+      "noteAr": "بث مباشر رسمي للمنفذ من الجانب السعودي (قدوم ومغادرة)، ويُختار المنفذ داخل الصفحة."
+    },
+    {
+      "crossingId": "bc_sa_kw_khafji_nuwaiseeb",
+      "url": "https://zatca.gov.sa/ar/Pages/live-camera.aspx",
+      "authorityAr": "هيئة الزكاة والضريبة والجمارك",
+      "kind": "official_live_camera",
+      "noteAr": "بث مباشر رسمي للمنفذ من الجانب السعودي (قدوم ومغادرة)، ويُختار المنفذ داخل الصفحة."
+    },
+    {
+      "crossingId": "bc_sa_qa_salwa_abu_samra",
+      "url": "https://zatca.gov.sa/ar/Pages/live-camera.aspx",
+      "authorityAr": "هيئة الزكاة والضريبة والجمارك",
+      "kind": "official_live_camera",
+      "noteAr": "بث مباشر رسمي للمنفذ من الجانب السعودي (قدوم ومغادرة)، ويُختار المنفذ داخل الصفحة."
+    },
+    {
+      "crossingId": "bc_sa_om_rub_al_khali",
+      "url": "https://zatca.gov.sa/ar/Pages/live-camera.aspx",
+      "authorityAr": "هيئة الزكاة والضريبة والجمارك",
+      "kind": "official_live_camera",
+      "noteAr": "بث مباشر رسمي للمنفذ من الجانب السعودي (قدوم ومغادرة)، ويُختار المنفذ داخل الصفحة."
+    },
+    {
+      "crossingId": "bc_sa_ye_wadiah_alabr",
+      "url": "https://zatca.gov.sa/ar/Pages/live-camera.aspx",
+      "authorityAr": "هيئة الزكاة والضريبة والجمارك",
+      "kind": "official_live_camera",
+      "noteAr": "بث مباشر رسمي للمنفذ من الجانب السعودي (قدوم ومغادرة)، ويُختار المنفذ داخل الصفحة."
+    },
+    {
+      "crossingId": "bc_sa_bh_king_fahd_causeway",
+      "url": "https://kfca.sa/ar",
+      "authorityAr": "هيئة جسر الملك فهد",
+      "kind": "official_live_camera",
+      "noteAr": "بث مباشر رسمي لحركة الجسر على الجانبين."
+    }
+  ],
+  "sourcesNote": "صفحة زاتكا للبث المباشر للمنافذ البرية، وصفحة هيئة جسر الملك فهد، وكلاهما رسمي. قائمة المنافذ المفعّلة تتغير؛ تُراجع عند فتح الصفحة."
+}

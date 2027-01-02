@@ -1,0 +1,2424 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2.0.0",
+  "datasetId": "mabar_culture_customs",
+  "generatedAt": "2026-09-12",
+  "sourceRegistryRequired": "2.0.0",
+  "app": {
+    "nameAr": "مَعبَر",
+    "taglineAr": "اعرف قبل أن تعبر"
+  },
+  "purposeAr": "تمييز القوانين والقيود الرسمية عن الأعراف والتوصيات والنصائح الثقافية حتى يحصل المسافر على توجيه دقيق غير مبالغ فيه.",
+  "classificationDefinitions": {
+    "law_or_regulation": {
+      "nameAr": "قانون أو لائحة",
+      "uiBadge": "قانون",
+      "canShowAsProhibited": true,
+      "requiresPrimaryOrExplicitOfficialLegalSource": true
+    },
+    "official_restriction": {
+      "nameAr": "قيد رسمي",
+      "uiBadge": "قيد رسمي",
+      "canShowAsProhibited": true,
+      "noteAr": "تعليمات رسمية واضحة، لكن الملف لا يدّعي رقم المادة القانونية ما لم يكن المصدر تشريعًا صريحًا."
+    },
+    "social_norm": {
+      "nameAr": "عرف اجتماعي",
+      "uiBadge": "عرف اجتماعي",
+      "canShowAsProhibited": false
+    },
+    "recommendation": {
+      "nameAr": "توصية سلوكية",
+      "uiBadge": "يفضل",
+      "canShowAsProhibited": false
+    },
+    "practical_tip": {
+      "nameAr": "نصيحة عملية",
+      "uiBadge": "نصيحة",
+      "canShowAsProhibited": false
+    }
+  },
+  "safetyPolicy": {
+    "neverUpgradeRecommendationToLaw": true,
+    "neverDowngradeLawToSocialNorm": true,
+    "unknownCultureClaimIsOmittedNotInvented": true,
+    "religionOrCustomNeverAssumedFromNationalityOfIndividual": true,
+    "ramadanRulesOnlyApplyWhenTripDatesOverlapRamadan": true,
+    "privateVenueDressCodeMayBeStricterThanCountryRule": true,
+    "legalClaimsRequireOfficialSupport": true
+  },
+  "comparisonEngine": {
+    "featureNameAr": "ما المختلف عن بلدي؟",
+    "inputs": [
+      "homeCountry",
+      "destinationCountry",
+      "travelContext",
+      "travelDates"
+    ],
+    "algorithm": [
+      "collect_destination_rules_matching_context_and_dates",
+      "collect_home_country_rules_matching_same_topics_when_verified",
+      "compare_classification_before_wording",
+      "show_only_meaningful_differences",
+      "prioritize_law_or_regulation_then_official_restriction_then_social_norm_then_recommendation_then_practical_tip"
+    ],
+    "outputFields": [
+      "topic",
+      "destinationClassification",
+      "destinationRule",
+      "homeCountryRuleIfKnown",
+      "differenceSummaryAr",
+      "sourceIds"
+    ],
+    "safetyRules": [
+      "absence_of_home_rule_does_not_mean_opposite_custom",
+      "never_say_illegal_when_source_only_says_discouraged",
+      "never_say_socially_required_when_source_only_says_common",
+      "seasonal_ramadan_rules_apply_only_when_trip_overlaps_ramadan"
+    ]
+  },
+  "countryProfiles": [
+    {
+      "country": "SA",
+      "profileTags": [
+        "public_decorum_regulated",
+        "modest_public_dress",
+        "hospitality_culture",
+        "religious_context_visible"
+      ],
+      "sourceIds": [
+        "src_sa_public_decorum_2026",
+        "src_sa_culture_etiquette_2025"
+      ]
+    },
+    {
+      "country": "AE",
+      "profileTags": [
+        "modest_public_dress",
+        "photography_sensitive",
+        "reserved_public_affection",
+        "multicultural"
+      ],
+      "sourceIds": [
+        "src_ae_social_responsibility_2024"
+      ]
+    },
+    {
+      "country": "QA",
+      "profileTags": [
+        "modest_dress_recommended",
+        "traditional_market_bargaining",
+        "ramadan_etiquette"
+      ],
+      "sourceIds": [
+        "src_qa_travel_tips_2026",
+        "src_qa_ramadan_etiquette_2026"
+      ]
+    },
+    {
+      "country": "OM",
+      "profileTags": [
+        "modest_dress",
+        "ramadan_public_restrictions"
+      ],
+      "sourceIds": [
+        "src_om_ramadan_etiquette_2026"
+      ]
+    },
+    {
+      "country": "BH",
+      "profileTags": [
+        "no_strict_general_tourist_dress_code",
+        "religious_site_modesty",
+        "religious_diversity"
+      ],
+      "sourceIds": [
+        "src_bh_tourism_faq_culture_2026"
+      ]
+    },
+    {
+      "country": "KW",
+      "profileTags": [
+        "strong_family_social_ties",
+        "diwaniya_culture",
+        "traditional_and_western_dress"
+      ],
+      "sourceIds": [
+        "src_kw_gov_customs_traditions_20260718"
+      ]
+    },
+    {
+      "country": "JO",
+      "profileTags": [
+        "hospitality",
+        "traditional_souq_bargaining",
+        "conservative_dress_in_traditional_areas",
+        "ramadan_public_restrictions"
+      ],
+      "sourceIds": [
+        "src_jo_tourism_visitor_guide_culture",
+        "src_jo_ramadan_2026"
+      ]
+    },
+    {
+      "country": "GB",
+      "profileTags": [
+        "tipping_optional",
+        "service_charge_may_be_added"
+      ],
+      "sourceIds": [
+        "src_gb_visitbritain_useful_2026"
+      ]
+    },
+    {
+      "country": "AU",
+      "profileTags": [
+        "tipping_optional",
+        "legal_drinking_age_18"
+      ],
+      "sourceIds": [
+        "src_au_tourism_key_facts_2026"
+      ]
+    },
+    {
+      "country": "JP",
+      "profileTags": [
+        "no_tipping_norm",
+        "remove_shoes_in_many_indoor_contexts",
+        "quiet_public_transport_etiquette"
+      ],
+      "sourceIds": [
+        "src_jp_jnto_etiquette_2026"
+      ]
+    },
+    {
+      "country": "SG",
+      "profileTags": [
+        "smoking_restrictions_in_many_public_areas"
+      ],
+      "sourceIds": [
+        "src_sg_stb_traveller_essentials_2026"
+      ]
+    },
+    {
+      "country": "HK",
+      "profileTags": [
+        "restaurant_service_charge_common"
+      ],
+      "sourceIds": [
+        "src_hk_hktb_essentials_2026"
+      ]
+    },
+    {
+      "country": "TW",
+      "profileTags": [
+        "hotel_restaurant_service_charge_common"
+      ],
+      "sourceIds": [
+        "src_tw_tourism_useful_tips_202608"
+      ]
+    }
+  ],
+  "countryCoverage": [
+    {
+      "countryCode": "IS",
+      "nameAr": "آيسلندا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "AZ",
+      "nameAr": "أذربيجان",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "AM",
+      "nameAr": "أرمينيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "AW",
+      "nameAr": "أروبا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "AU",
+      "nameAr": "أستراليا",
+      "status": "verified_cultural_profile_present",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "AF",
+      "nameAr": "أفغانستان",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "AL",
+      "nameAr": "ألبانيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "DE",
+      "nameAr": "ألمانيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "AQ",
+      "nameAr": "أنتاركتيكا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "AG",
+      "nameAr": "أنتيغوا وبربودا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "AD",
+      "nameAr": "أندورا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "AO",
+      "nameAr": "أنغولا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "AI",
+      "nameAr": "أنغويلا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "UY",
+      "nameAr": "أورغواي",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "UZ",
+      "nameAr": "أوزبكستان",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "UG",
+      "nameAr": "أوغندا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "UA",
+      "nameAr": "أوكرانيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "IE",
+      "nameAr": "أيرلندا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "ET",
+      "nameAr": "إثيوبيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "ER",
+      "nameAr": "إريتريا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "ES",
+      "nameAr": "إسبانيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "EE",
+      "nameAr": "إستونيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "IL",
+      "nameAr": "إسرائيل",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SZ",
+      "nameAr": "إسواتيني",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "ID",
+      "nameAr": "إندونيسيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "IR",
+      "nameAr": "إيران",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "IT",
+      "nameAr": "إيطاليا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "AR",
+      "nameAr": "الأرجنتين",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "JO",
+      "nameAr": "الأردن",
+      "status": "verified_cultural_profile_present",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "TF",
+      "nameAr": "الأقاليم الجنوبية الفرنسية",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "IO",
+      "nameAr": "الإقليم البريطاني في المحيط الهندي",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "EC",
+      "nameAr": "الإكوادور",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "AE",
+      "nameAr": "الإمارات العربية المتحدة",
+      "status": "verified_cultural_profile_present",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BH",
+      "nameAr": "البحرين",
+      "status": "verified_cultural_profile_present",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BR",
+      "nameAr": "البرازيل",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "PT",
+      "nameAr": "البرتغال",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BA",
+      "nameAr": "البوسنة والهرسك",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "CZ",
+      "nameAr": "التشيك",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "ME",
+      "nameAr": "الجبل الأسود",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "DZ",
+      "nameAr": "الجزائر",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "DK",
+      "nameAr": "الدانمرك",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "CV",
+      "nameAr": "الرأس الأخضر",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SV",
+      "nameAr": "السلفادور",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SN",
+      "nameAr": "السنغال",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SD",
+      "nameAr": "السودان",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SE",
+      "nameAr": "السويد",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "EH",
+      "nameAr": "الصحراء الغربية",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SO",
+      "nameAr": "الصومال",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "CN",
+      "nameAr": "الصين",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "IQ",
+      "nameAr": "العراق",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "GA",
+      "nameAr": "الغابون",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "VA",
+      "nameAr": "الفاتيكان",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "PH",
+      "nameAr": "الفلبين",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "CM",
+      "nameAr": "الكاميرون",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "KW",
+      "nameAr": "الكويت",
+      "status": "verified_cultural_profile_present",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MA",
+      "nameAr": "المغرب",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MX",
+      "nameAr": "المكسيك",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SA",
+      "nameAr": "المملكة العربية السعودية",
+      "status": "verified_cultural_profile_present",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "GB",
+      "nameAr": "المملكة المتحدة",
+      "status": "verified_cultural_profile_present",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "NO",
+      "nameAr": "النرويج",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "AT",
+      "nameAr": "النمسا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "NE",
+      "nameAr": "النيجر",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "IN",
+      "nameAr": "الهند",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "US",
+      "nameAr": "الولايات المتحدة",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "JP",
+      "nameAr": "اليابان",
+      "status": "verified_cultural_profile_present",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "YE",
+      "nameAr": "اليمن",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "GR",
+      "nameAr": "اليونان",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "PG",
+      "nameAr": "بابوا غينيا الجديدة",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "PY",
+      "nameAr": "باراغواي",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "PK",
+      "nameAr": "باكستان",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "PW",
+      "nameAr": "بالاو",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BB",
+      "nameAr": "بربادوس",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BM",
+      "nameAr": "برمودا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BN",
+      "nameAr": "بروناي",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BE",
+      "nameAr": "بلجيكا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BG",
+      "nameAr": "بلغاريا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BZ",
+      "nameAr": "بليز",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BD",
+      "nameAr": "بنغلاديش",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "PA",
+      "nameAr": "بنما",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BJ",
+      "nameAr": "بنين",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BT",
+      "nameAr": "بوتان",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BW",
+      "nameAr": "بوتسوانا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "PR",
+      "nameAr": "بورتوريكو",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BF",
+      "nameAr": "بوركينا فاسو",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BI",
+      "nameAr": "بوروندي",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "PL",
+      "nameAr": "بولندا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BO",
+      "nameAr": "بوليفيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "PF",
+      "nameAr": "بولينيزيا الفرنسية",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "PE",
+      "nameAr": "بيرو",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BY",
+      "nameAr": "بيلاروس",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "TH",
+      "nameAr": "تايلاند",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "TW",
+      "nameAr": "تايوان",
+      "status": "verified_cultural_profile_present",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "TM",
+      "nameAr": "تركمانستان",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "TR",
+      "nameAr": "تركيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "TT",
+      "nameAr": "ترينيداد وتوباغو",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "TD",
+      "nameAr": "تشاد",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "CL",
+      "nameAr": "تشيلي",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "TZ",
+      "nameAr": "تنزانيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "TG",
+      "nameAr": "توغو",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "TV",
+      "nameAr": "توفالو",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "TK",
+      "nameAr": "توكيلاو",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "TN",
+      "nameAr": "تونس",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "TO",
+      "nameAr": "تونغا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "TL",
+      "nameAr": "تيمور الشرقية",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "JM",
+      "nameAr": "جامايكا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "GI",
+      "nameAr": "جبل طارق",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "AX",
+      "nameAr": "جزر آلاند",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BS",
+      "nameAr": "جزر البهاما",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "KM",
+      "nameAr": "جزر القمر",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MQ",
+      "nameAr": "جزر المارتينيك",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MV",
+      "nameAr": "جزر المالديف",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "UM",
+      "nameAr": "جزر الولايات المتحدة النائية",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "PN",
+      "nameAr": "جزر بيتكيرن",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "TC",
+      "nameAr": "جزر توركس وكايكوس",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SB",
+      "nameAr": "جزر سليمان",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "FO",
+      "nameAr": "جزر فارو",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "FK",
+      "nameAr": "جزر فوكلاند",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "VI",
+      "nameAr": "جزر فيرجن الأمريكية",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "VG",
+      "nameAr": "جزر فيرجن البريطانية",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "KY",
+      "nameAr": "جزر كايمان",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "CK",
+      "nameAr": "جزر كوك",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "CC",
+      "nameAr": "جزر كوكوس (كيلينغ)",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MH",
+      "nameAr": "جزر مارشال",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MP",
+      "nameAr": "جزر ماريانا الشمالية",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "WF",
+      "nameAr": "جزر والس وفوتونا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BV",
+      "nameAr": "جزيرة بوفيه",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "CX",
+      "nameAr": "جزيرة كريسماس",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "IM",
+      "nameAr": "جزيرة مان",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "NF",
+      "nameAr": "جزيرة نورفولك",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "HM",
+      "nameAr": "جزيرة هيرد وجزر ماكدونالد",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "CF",
+      "nameAr": "جمهورية أفريقيا الوسطى",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "DO",
+      "nameAr": "جمهورية الدومينيكان",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "CG",
+      "nameAr": "جمهورية الكونغو",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "CD",
+      "nameAr": "جمهورية الكونغو الديمقراطية",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "ZA",
+      "nameAr": "جنوب أفريقيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SS",
+      "nameAr": "جنوب السودان",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "GE",
+      "nameAr": "جورجيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "GS",
+      "nameAr": "جورجيا الجنوبية وجزر ساندويتش الجنوبية",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "DJ",
+      "nameAr": "جيبوتي",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "JE",
+      "nameAr": "جيرسي",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "DM",
+      "nameAr": "دومينيكا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "RW",
+      "nameAr": "رواندا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "RU",
+      "nameAr": "روسيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "RO",
+      "nameAr": "رومانيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "RE",
+      "nameAr": "روينيون",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "ZM",
+      "nameAr": "زامبيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "ZW",
+      "nameAr": "زيمبابوي",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "CI",
+      "nameAr": "ساحل العاج",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "WS",
+      "nameAr": "ساموا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "AS",
+      "nameAr": "ساموا الأمريكية",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BL",
+      "nameAr": "سان بارتليمي",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "PM",
+      "nameAr": "سان بيير ومكويلون",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MF",
+      "nameAr": "سان مارتن",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SM",
+      "nameAr": "سان مارينو",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "VC",
+      "nameAr": "سانت فنسنت وجزر غرينادين",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "KN",
+      "nameAr": "سانت كيتس ونيفيس",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "LC",
+      "nameAr": "سانت لوسيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SX",
+      "nameAr": "سانت مارتن",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SH",
+      "nameAr": "سانت هيلينا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "ST",
+      "nameAr": "ساو تومي وبرينسيبي",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "LK",
+      "nameAr": "سريلانكا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SJ",
+      "nameAr": "سفالبارد وجان ماين",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SK",
+      "nameAr": "سلوفاكيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SI",
+      "nameAr": "سلوفينيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SG",
+      "nameAr": "سنغافورة",
+      "status": "verified_cultural_profile_present",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SY",
+      "nameAr": "سوريا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SR",
+      "nameAr": "سورينام",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "CH",
+      "nameAr": "سويسرا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SL",
+      "nameAr": "سيراليون",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "SC",
+      "nameAr": "سيشل",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "RS",
+      "nameAr": "صربيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "TJ",
+      "nameAr": "طاجيكستان",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "OM",
+      "nameAr": "عُمان",
+      "status": "verified_cultural_profile_present",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "GM",
+      "nameAr": "غامبيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "GH",
+      "nameAr": "غانا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "GD",
+      "nameAr": "غرينادا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "GL",
+      "nameAr": "غرينلاند",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "GT",
+      "nameAr": "غواتيمالا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "GP",
+      "nameAr": "غوادلوب",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "GU",
+      "nameAr": "غوام",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "GF",
+      "nameAr": "غويانا الفرنسية",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "GY",
+      "nameAr": "غيانا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "GG",
+      "nameAr": "غيرنزي",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "GN",
+      "nameAr": "غينيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "GQ",
+      "nameAr": "غينيا الاستوائية",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "GW",
+      "nameAr": "غينيا بيساو",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "VU",
+      "nameAr": "فانواتو",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "FR",
+      "nameAr": "فرنسا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "PS",
+      "nameAr": "فلسطين",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "VE",
+      "nameAr": "فنزويلا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "FI",
+      "nameAr": "فنلندا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "VN",
+      "nameAr": "فيتنام",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "FJ",
+      "nameAr": "فيجي",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "CY",
+      "nameAr": "قبرص",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "QA",
+      "nameAr": "قطر",
+      "status": "verified_cultural_profile_present",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "KG",
+      "nameAr": "قيرغيزستان",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "KZ",
+      "nameAr": "كازاخستان",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "NC",
+      "nameAr": "كاليدونيا الجديدة",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "HR",
+      "nameAr": "كرواتيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "KH",
+      "nameAr": "كمبوديا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "CA",
+      "nameAr": "كندا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "CU",
+      "nameAr": "كوبا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "CW",
+      "nameAr": "كوراساو",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "KR",
+      "nameAr": "كوريا الجنوبية",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "KP",
+      "nameAr": "كوريا الشمالية",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "CR",
+      "nameAr": "كوستاريكا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "XK",
+      "nameAr": "كوسوفو",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "CO",
+      "nameAr": "كولومبيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "KI",
+      "nameAr": "كيريباتي",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "KE",
+      "nameAr": "كينيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "LV",
+      "nameAr": "لاتفيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "LA",
+      "nameAr": "لاوس",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "LB",
+      "nameAr": "لبنان",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "LU",
+      "nameAr": "لوكسمبورغ",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "LY",
+      "nameAr": "ليبيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "LR",
+      "nameAr": "ليبيريا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "LT",
+      "nameAr": "ليتوانيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "LI",
+      "nameAr": "ليختنشتاين",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "LS",
+      "nameAr": "ليسوتو",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MT",
+      "nameAr": "مالطا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "ML",
+      "nameAr": "مالي",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MY",
+      "nameAr": "ماليزيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "YT",
+      "nameAr": "مايوت",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MG",
+      "nameAr": "مدغشقر",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "EG",
+      "nameAr": "مصر",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MK",
+      "nameAr": "مقدونيا الشمالية",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MW",
+      "nameAr": "ملاوي",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MO",
+      "nameAr": "منطقة ماكاو الإدارية الخاصة",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MN",
+      "nameAr": "منغوليا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MR",
+      "nameAr": "موريتانيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MU",
+      "nameAr": "موريشيوس",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MZ",
+      "nameAr": "موزمبيق",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MD",
+      "nameAr": "مولدوفا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MC",
+      "nameAr": "موناكو",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MS",
+      "nameAr": "مونتسرات",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "MM",
+      "nameAr": "ميانمار",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "FM",
+      "nameAr": "ميكرونيزيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "NA",
+      "nameAr": "ناميبيا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "NR",
+      "nameAr": "ناورو",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "NP",
+      "nameAr": "نيبال",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "NG",
+      "nameAr": "نيجيريا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "NI",
+      "nameAr": "نيكاراغوا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "NZ",
+      "nameAr": "نيوزيلندا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "NU",
+      "nameAr": "نيوي",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "HT",
+      "nameAr": "هايتي",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "HN",
+      "nameAr": "هندوراس",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "HU",
+      "nameAr": "هنغاريا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "NL",
+      "nameAr": "هولندا",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "BQ",
+      "nameAr": "هولندا الكاريبية",
+      "status": "safe_fallback_cultural_profile_not_yet_verified",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    },
+    {
+      "countryCode": "HK",
+      "nameAr": "هونغ كونغ الصينية (منطقة إدارية خاصة)",
+      "status": "verified_cultural_profile_present",
+      "defaultBehavior": "show_no_specific_cultural_claims_without_verified_source"
+    }
+  ],
+  "rules": [
+    {
+      "id": "cult_sa_public_modest_dress",
+      "country": "SA",
+      "topic": "dress",
+      "classification": "law_or_regulation",
+      "priority": 900,
+      "contexts": [
+        "public_places"
+      ],
+      "statementAr": "يلزم زوار الأماكن العامة باللباس المحتشم، ولا يجوز ارتداء ملابس تحمل صورًا أو عبارات أو رموزًا تخالف الذوق العام.",
+      "travelerActionAr": "اختر لباسًا محتشمًا وخاليًا من العبارات أو الصور المسيئة للذوق العام.",
+      "legalEnforcementPossible": true,
+      "sourceIds": [
+        "src_sa_public_decorum_2026"
+      ]
+    },
+    {
+      "id": "cult_sa_public_indecent_behavior",
+      "country": "SA",
+      "topic": "public_behavior",
+      "classification": "law_or_regulation",
+      "priority": 950,
+      "contexts": [
+        "public_places"
+      ],
+      "statementAr": "تخضع بعض التصرفات المخلة بالذوق العام والسلوك غير اللائق في الأماكن العامة للغرامات وفق لائحة الذوق العام.",
+      "legalEnforcementPossible": true,
+      "sourceIds": [
+        "src_sa_public_decorum_2026"
+      ]
+    },
+    {
+      "id": "cult_sa_abaya_not_required_for_tourist",
+      "country": "SA",
+      "topic": "dress",
+      "classification": "official_restriction",
+      "priority": 700,
+      "contexts": [
+        "general_public"
+      ],
+      "statementAr": "لا تُلزم السائحة بارتداء العباءة بذاتها؛ المطلوب هو الالتزام باللباس الذي يوافق لائحة الذوق العام.",
+      "sourceIds": [
+        "src_sa_culture_etiquette_2025"
+      ]
+    },
+    {
+      "id": "cult_sa_religious_site_dress",
+      "country": "SA",
+      "topic": "religious_sites",
+      "classification": "recommendation",
+      "priority": 650,
+      "contexts": [
+        "mosque",
+        "religious_site"
+      ],
+      "statementAr": "عند زيارة المواقع الدينية يُنصح بلباس طويل ومحترم، وتغطية النساء للشعر في المساجد وفق إرشادات الموقع.",
+      "sourceIds": [
+        "src_sa_culture_etiquette_2025"
+      ]
+    },
+    {
+      "id": "cult_sa_handshake",
+      "country": "SA",
+      "topic": "greetings",
+      "classification": "social_norm",
+      "priority": 400,
+      "contexts": [
+        "social_interaction"
+      ],
+      "statementAr": "إذا مد الشخص يده للمصافحة فالمصافحة مقبولة؛ لا يفترض التطبيق أن الجميع يرغب بالمصافحة.",
+      "sourceIds": [
+        "src_sa_culture_etiquette_2025"
+      ]
+    },
+    {
+      "id": "cult_sa_tipping",
+      "country": "SA",
+      "topic": "tipping",
+      "classification": "social_norm",
+      "priority": 350,
+      "contexts": [
+        "restaurants",
+        "services"
+      ],
+      "statementAr": "الإكرامية مقبولة ومحببة لكنها ليست إلزامية عرفًا عندما تكون الخدمة مدفوعة.",
+      "sourceIds": [
+        "src_sa_culture_etiquette_2025"
+      ]
+    },
+    {
+      "id": "cult_sa_hospitality",
+      "country": "SA",
+      "topic": "hospitality",
+      "classification": "social_norm",
+      "priority": 300,
+      "contexts": [
+        "social_interaction"
+      ],
+      "statementAr": "الضيافة والترحيب بالضيف من القيم الاجتماعية البارزة، وقد تُقدم القهوة والتمر أو دعوات الضيافة كتعبير عن الترحيب.",
+      "sourceIds": [
+        "src_sa_culture_etiquette_2025"
+      ]
+    },
+    {
+      "id": "cult_ae_public_affection",
+      "country": "AE",
+      "topic": "public_affection",
+      "classification": "official_restriction",
+      "priority": 850,
+      "contexts": [
+        "public_places"
+      ],
+      "statementAr": "يجب أن تكون مظاهر المودة في الأماكن العامة محدودة؛ وتشير الإرشادات الرسمية إلى أن التقبيل والعناق في الأماكن العامة غير مقبولين.",
+      "legalEnforcementPossible": true,
+      "sourceIds": [
+        "src_ae_social_responsibility_2024"
+      ]
+    },
+    {
+      "id": "cult_ae_bad_language_gestures",
+      "country": "AE",
+      "topic": "public_behavior",
+      "classification": "official_restriction",
+      "priority": 900,
+      "contexts": [
+        "public_places",
+        "online_or_offline_interaction"
+      ],
+      "statementAr": "الألفاظ السيئة والإشارات البذيئة وإظهار عدم الاحترام للدولة أو قيادتها أو الدين محظورة وقد تؤدي إلى مشكلات قانونية.",
+      "legalEnforcementPossible": true,
+      "sourceIds": [
+        "src_ae_social_responsibility_2024"
+      ]
+    },
+    {
+      "id": "cult_ae_modest_dress",
+      "country": "AE",
+      "topic": "dress",
+      "classification": "official_restriction",
+      "priority": 800,
+      "contexts": [
+        "public_places",
+        "malls",
+        "conservative_areas"
+      ],
+      "statementAr": "يطلب من الزوار الاحتشام في الأماكن العامة، ولا يسمح بالملابس الشفافة أو الكاشفة بصورة غير لائقة أو ذات الصور والشعارات المسيئة.",
+      "sourceIds": [
+        "src_ae_social_responsibility_2024"
+      ]
+    },
+    {
+      "id": "cult_ae_swimwear_scope",
+      "country": "AE",
+      "topic": "dress",
+      "classification": "official_restriction",
+      "priority": 820,
+      "contexts": [
+        "beach",
+        "pool",
+        "waterpark",
+        "other_public_places"
+      ],
+      "statementAr": "ملابس السباحة مخصصة للشواطئ والحدائق المائية والمسابح، ولا ينبغي ارتداؤها في المناطق العامة الأخرى.",
+      "sourceIds": [
+        "src_ae_social_responsibility_2024"
+      ]
+    },
+    {
+      "id": "cult_ae_photography_sensitive",
+      "country": "AE",
+      "topic": "photography",
+      "classification": "official_restriction",
+      "priority": 950,
+      "contexts": [
+        "government_buildings",
+        "military_installations",
+        "aircraft"
+      ],
+      "statementAr": "لا يسمح بتصوير بعض المباني الحكومية والمنشآت العسكرية، وتذكر المنصة الرسمية أن تصوير الطائرات/رصدها محظور.",
+      "legalEnforcementPossible": true,
+      "sourceIds": [
+        "src_ae_social_responsibility_2024"
+      ]
+    },
+    {
+      "id": "cult_ae_photograph_people_permission",
+      "country": "AE",
+      "topic": "photography",
+      "classification": "official_restriction",
+      "priority": 850,
+      "contexts": [
+        "people"
+      ],
+      "statementAr": "لا تُصوّر الأشخاص دون الحصول على إذنهم.",
+      "sourceIds": [
+        "src_ae_social_responsibility_2024"
+      ]
+    },
+    {
+      "id": "cult_ae_mosque_dress",
+      "country": "AE",
+      "topic": "religious_sites",
+      "classification": "official_restriction",
+      "priority": 750,
+      "contexts": [
+        "mosque"
+      ],
+      "statementAr": "عند زيارة المسجد يطلب احترام اللباس الديني؛ وتُطلب من النساء عادة العباءة وغطاء الرأس وقد يوفرهما المسجد.",
+      "sourceIds": [
+        "src_ae_social_responsibility_2024"
+      ]
+    },
+    {
+      "id": "cult_ae_opposite_sex_handshake",
+      "country": "AE",
+      "topic": "greetings",
+      "classification": "social_norm",
+      "priority": 500,
+      "contexts": [
+        "meetings",
+        "social_interaction"
+      ],
+      "statementAr": "عند تحية شخص مسلم من الجنس الآخر، لا تبدأ بالمصافحة؛ انتظر إن مد الطرف الآخر يده.",
+      "sourceIds": [
+        "src_ae_social_responsibility_2024"
+      ]
+    },
+    {
+      "id": "cult_ae_ramadan_dining",
+      "country": "AE",
+      "topic": "ramadan",
+      "classification": "practical_tip",
+      "priority": 500,
+      "contexts": [
+        "ramadan",
+        "daytime"
+      ],
+      "statementAr": "غير المسلمين لا يلزمهم الصيام؛ وتوفر بعض المراكز والمطاعم مناطق مخصصة لتناول الطعام نهارًا، وقد تتغير ساعات المطاعم خلال رمضان.",
+      "sourceIds": [
+        "src_ae_ramadan_2026"
+      ]
+    },
+    {
+      "id": "cult_qa_modest_dress",
+      "country": "QA",
+      "topic": "dress",
+      "classification": "recommendation",
+      "priority": 650,
+      "contexts": [
+        "public_places"
+      ],
+      "statementAr": "يُنصح الرجال والنساء بتجنب الملابس شديدة الكشف، ويُوصى عادة بتغطية الكتفين والركبتين احترامًا للثقافة المحلية.",
+      "sourceIds": [
+        "src_qa_travel_tips_2026"
+      ]
+    },
+    {
+      "id": "cult_qa_bargaining_souq",
+      "country": "QA",
+      "topic": "shopping",
+      "classification": "social_norm",
+      "priority": 300,
+      "contexts": [
+        "souq_waqif",
+        "traditional_markets"
+      ],
+      "statementAr": "المساومة متوقعة على نطاق واسع في سوق واقف وبعض الأسواق التقليدية.",
+      "sourceIds": [
+        "src_qa_travel_tips_2026"
+      ]
+    },
+    {
+      "id": "cult_qa_ramadan_public_eating",
+      "country": "QA",
+      "topic": "ramadan",
+      "classification": "recommendation",
+      "priority": 650,
+      "contexts": [
+        "ramadan",
+        "daytime",
+        "public_places"
+      ],
+      "statementAr": "خلال ساعات الصيام يُنصح بتجنب الأكل والشرب والتدخين في الأماكن العامة احترامًا للصائمين.",
+      "sourceIds": [
+        "src_qa_ramadan_etiquette_2026"
+      ]
+    },
+    {
+      "id": "cult_qa_ramadan_music_language",
+      "country": "QA",
+      "topic": "ramadan",
+      "classification": "recommendation",
+      "priority": 500,
+      "contexts": [
+        "ramadan",
+        "public_places"
+      ],
+      "statementAr": "يُنصح بتجنب الموسيقى الصاخبة والألفاظ النابية في الأماكن العامة خلال رمضان.",
+      "sourceIds": [
+        "src_qa_ramadan_etiquette_2026"
+      ]
+    },
+    {
+      "id": "cult_om_ramadan_modest_dress",
+      "country": "OM",
+      "topic": "dress",
+      "classification": "official_restriction",
+      "priority": 750,
+      "contexts": [
+        "ramadan",
+        "public_places"
+      ],
+      "statementAr": "خلال رمضان تؤكد الإرشادات الرسمية ضرورة اللباس المحتشم للرجال والنساء مع تغطية الكتفين والركبتين وتجنب الملابس الضيقة أو الشفافة أو الكاشفة.",
+      "sourceIds": [
+        "src_om_ramadan_etiquette_2026"
+      ]
+    },
+    {
+      "id": "cult_om_ramadan_public_eating_law",
+      "country": "OM",
+      "topic": "ramadan",
+      "classification": "official_restriction",
+      "priority": 900,
+      "contexts": [
+        "ramadan",
+        "daytime",
+        "public_places"
+      ],
+      "statementAr": "تذكر الإرشادات الرسمية أن الأكل والشرب والتدخين في الأماكن العامة نهار رمضان محظورة قانونًا وعرفًا.",
+      "legalEnforcementPossible": true,
+      "sourceIds": [
+        "src_om_ramadan_etiquette_2026"
+      ]
+    },
+    {
+      "id": "cult_om_ramadan_loud_music",
+      "country": "OM",
+      "topic": "ramadan",
+      "classification": "official_restriction",
+      "priority": 800,
+      "contexts": [
+        "ramadan",
+        "public_places",
+        "vehicles"
+      ],
+      "statementAr": "خلال رمضان تذكر الإرشادات الرسمية أن تشغيل الموسيقى الصاخبة في الأماكن العامة أو المركبات محظور.",
+      "sourceIds": [
+        "src_om_ramadan_etiquette_2026"
+      ]
+    },
+    {
+      "id": "cult_bh_no_strict_tourist_dress_code",
+      "country": "BH",
+      "topic": "dress",
+      "classification": "official_restriction",
+      "priority": 550,
+      "contexts": [
+        "general_public"
+      ],
+      "statementAr": "لا تفرض البحرين على السياح قواعد لباس صارمة عامة؛ لكن تبقى متطلبات المواقع الخاصة أو الدينية مستقلة.",
+      "sourceIds": [
+        "src_bh_tourism_faq_culture_2026"
+      ]
+    },
+    {
+      "id": "cult_bh_religious_site_modesty",
+      "country": "BH",
+      "topic": "religious_sites",
+      "classification": "recommendation",
+      "priority": 600,
+      "contexts": [
+        "mosque",
+        "religious_site"
+      ],
+      "statementAr": "يُنصح باللباس المحتشم في المساجد والمواقع الدينية، وتعد تغطية الكتفين والركبتين علامة احترام.",
+      "sourceIds": [
+        "src_bh_tourism_faq_culture_2026"
+      ]
+    },
+    {
+      "id": "cult_bh_religious_tolerance_context",
+      "country": "BH",
+      "topic": "religion",
+      "classification": "practical_tip",
+      "priority": 200,
+      "contexts": [
+        "general"
+      ],
+      "statementAr": "الإسلام هو الدين الرسمي، وتعرض السياحة الرسمية البحرين كمجتمع ذي تنوع ديني ووجود دور عبادة متعددة.",
+      "sourceIds": [
+        "src_bh_tourism_faq_culture_2026"
+      ]
+    },
+    {
+      "id": "cult_kw_close_social_ties",
+      "country": "KW",
+      "topic": "social_life",
+      "classification": "social_norm",
+      "priority": 300,
+      "contexts": [
+        "family",
+        "neighbors",
+        "friends"
+      ],
+      "statementAr": "تصف البوابة الحكومية المجتمع الكويتي بقوة الروابط بين الأسرة والجيران والأصدقاء ومشاركة المناسبات.",
+      "sourceIds": [
+        "src_kw_gov_customs_traditions_20260718"
+      ]
+    },
+    {
+      "id": "cult_kw_traditional_and_western_dress",
+      "country": "KW",
+      "topic": "dress",
+      "classification": "practical_tip",
+      "priority": 200,
+      "contexts": [
+        "general_public"
+      ],
+      "statementAr": "الملابس التقليدية والغربية موجودة معًا في الحياة اليومية؛ لا يجوز لمَعبَر أن يفترض أن الزي التقليدي إلزامي للزائر.",
+      "sourceIds": [
+        "src_kw_gov_customs_traditions_20260718"
+      ]
+    },
+    {
+      "id": "cult_kw_diwaniya",
+      "country": "KW",
+      "topic": "hospitality",
+      "classification": "social_norm",
+      "priority": 300,
+      "contexts": [
+        "diwaniya",
+        "social_visit"
+      ],
+      "statementAr": "الديوانية مؤسسة اجتماعية بارزة لاستقبال الضيوف والنقاش والتواصل الاجتماعي، وقد تكون مفتوحة يوميًا أو في أيام محددة.",
+      "sourceIds": [
+        "src_kw_gov_customs_traditions_20260718"
+      ]
+    },
+    {
+      "id": "cult_jo_conservative_dress",
+      "country": "JO",
+      "topic": "dress",
+      "classification": "recommendation",
+      "priority": 600,
+      "contexts": [
+        "old_amman",
+        "outside_cities",
+        "traditional_areas"
+      ],
+      "statementAr": "الملابس شديدة الكشف غير مستحبة، ويُنصح الرجال والنساء بملابس أكثر تحفظًا في عمان القديمة وخارج المدن.",
+      "sourceIds": [
+        "src_jo_tourism_visitor_guide_culture"
+      ]
+    },
+    {
+      "id": "cult_jo_souq_bargaining",
+      "country": "JO",
+      "topic": "shopping",
+      "classification": "social_norm",
+      "priority": 300,
+      "contexts": [
+        "traditional_souq",
+        "downtown"
+      ],
+      "statementAr": "المساومة جزء معتاد من تجربة بعض الأسواق الشعبية التقليدية.",
+      "sourceIds": [
+        "src_jo_tourism_visitor_guide_culture"
+      ]
+    },
+    {
+      "id": "cult_jo_hospitality_coffee_tea",
+      "country": "JO",
+      "topic": "hospitality",
+      "classification": "social_norm",
+      "priority": 300,
+      "contexts": [
+        "traditional_shopping",
+        "social_interaction"
+      ],
+      "statementAr": "قد يُعرض على الزائر الشاي أو القهوة أثناء التسوق أو الزيارة كتعبير اجتماعي عن الضيافة.",
+      "sourceIds": [
+        "src_jo_tourism_visitor_guide_culture"
+      ]
+    },
+    {
+      "id": "cult_jo_ramadan_public_eating",
+      "country": "JO",
+      "topic": "ramadan",
+      "classification": "official_restriction",
+      "priority": 750,
+      "contexts": [
+        "ramadan",
+        "daytime",
+        "public_places"
+      ],
+      "statementAr": "تذكر هيئة تنشيط السياحة أن التدخين والأكل والشرب في الأماكن العامة محظور خلال ساعات النهار في رمضان.",
+      "sourceIds": [
+        "src_jo_ramadan_2026"
+      ]
+    },
+    {
+      "id": "cult_jo_ramadan_alcohol",
+      "country": "JO",
+      "topic": "ramadan",
+      "classification": "official_restriction",
+      "priority": 700,
+      "contexts": [
+        "ramadan"
+      ],
+      "statementAr": "خلال رمضان تذكر الإرشادات السياحية أن الكحول لا يباع إلا في بعض الفنادق الكبيرة.",
+      "sourceIds": [
+        "src_jo_ramadan_2026"
+      ]
+    },
+    {
+      "id": "cult_jo_ramadan_hours",
+      "country": "JO",
+      "topic": "business_hours",
+      "classification": "practical_tip",
+      "priority": 250,
+      "contexts": [
+        "ramadan"
+      ],
+      "statementAr": "في رمضان قد تعمل متاجر وبنوك ومكاتب وفق ساعات مختصرة؛ يذكر المصدر مثالًا شائعًا من 09:00 إلى 14:00.",
+      "sourceIds": [
+        "src_jo_ramadan_2026"
+      ]
+    },
+    {
+      "id": "cult_gb_tipping_not_expected",
+      "country": "GB",
+      "topic": "tipping",
+      "classification": "social_norm",
+      "priority": 400,
+      "contexts": [
+        "restaurants",
+        "taxis",
+        "hotels"
+      ],
+      "statementAr": "الإكرامية ليست متوقعة بالدرجة نفسها الموجودة في بعض الدول، لكنها تُقدّر عند الخدمة الجيدة.",
+      "sourceIds": [
+        "src_gb_visitbritain_useful_2026"
+      ]
+    },
+    {
+      "id": "cult_gb_restaurant_tip",
+      "country": "GB",
+      "topic": "tipping",
+      "classification": "practical_tip",
+      "priority": 350,
+      "contexts": [
+        "restaurants"
+      ],
+      "statementAr": "قد تُضاف رسوم خدمة اختيارية إلى الفاتورة؛ وإذا لم تُضف وكانت الخدمة جيدة، تُعد إكرامية 10–15% متعارفًا عليها.",
+      "sourceIds": [
+        "src_gb_visitbritain_useful_2026"
+      ]
+    },
+    {
+      "id": "cult_gb_taxi_tip",
+      "country": "GB",
+      "topic": "tipping",
+      "classification": "practical_tip",
+      "priority": 300,
+      "contexts": [
+        "taxi"
+      ],
+      "statementAr": "من الشائع تقريب أجرة التاكسي إلى الجنيه الأعلى، و10–15% تعد لفتة جيدة إذا أراد المسافر تقديم إكرامية.",
+      "sourceIds": [
+        "src_gb_visitbritain_useful_2026"
+      ]
+    },
+    {
+      "id": "cult_au_tipping_optional",
+      "country": "AU",
+      "topic": "tipping",
+      "classification": "social_norm",
+      "priority": 350,
+      "contexts": [
+        "restaurants",
+        "hotels",
+        "services"
+      ],
+      "statementAr": "الإكرامية اختيارية وليست متوقعة عمومًا؛ في المطاعم الراقية قد تكون 10% للخدمة الجيدة ممارسة شائعة.",
+      "sourceIds": [
+        "src_au_tourism_key_facts_2026"
+      ]
+    },
+    {
+      "id": "cult_au_legal_drinking_age_18",
+      "country": "AU",
+      "topic": "alcohol",
+      "classification": "official_restriction",
+      "priority": 750,
+      "contexts": [
+        "alcohol_purchase_and_service"
+      ],
+      "statementAr": "العمر القانوني للشرب في الولايات والأقاليم الأسترالية هو 18 عامًا، وقد يطلب إثبات العمر.",
+      "sourceIds": [
+        "src_au_tourism_key_facts_2026"
+      ]
+    },
+    {
+      "id": "cult_jp_no_tipping_norm",
+      "country": "JP",
+      "topic": "tipping",
+      "classification": "social_norm",
+      "priority": 450,
+      "contexts": [
+        "restaurants",
+        "hotels",
+        "taxis",
+        "services"
+      ],
+      "statementAr": "الإكرامية ليست من العادات المعتادة في اليابان وغالبًا لا تكون متوقعة.",
+      "sourceIds": [
+        "src_jp_jnto_etiquette_2026"
+      ]
+    },
+    {
+      "id": "cult_jp_shoes",
+      "country": "JP",
+      "topic": "indoor_etiquette",
+      "classification": "social_norm",
+      "priority": 500,
+      "contexts": [
+        "homes",
+        "traditional_restaurants",
+        "temples",
+        "hot_springs"
+      ],
+      "statementAr": "خلع الحذاء متوقع في غالبية المنازل وكثير من المطاعم التقليدية والمعابد والينابيع الساخنة؛ اتبع إشارات المكان.",
+      "sourceIds": [
+        "src_jp_jnto_etiquette_2026"
+      ]
+    },
+    {
+      "id": "cult_jp_public_transport_quiet",
+      "country": "JP",
+      "topic": "public_transport",
+      "classification": "social_norm",
+      "priority": 500,
+      "contexts": [
+        "train",
+        "bus"
+      ],
+      "statementAr": "خفض الصوت واحترام الطوابير من الأعراف المهمة؛ التحدث بالهاتف داخل القطارات والحافلات غير مستحب عادة.",
+      "sourceIds": [
+        "src_jp_jnto_etiquette_2026"
+      ]
+    },
+    {
+      "id": "cult_sg_smoking_restrictions",
+      "country": "SG",
+      "topic": "smoking",
+      "classification": "official_restriction",
+      "priority": 850,
+      "contexts": [
+        "public_transport",
+        "air_conditioned_places",
+        "common_places",
+        "within_5m_of_building_entrances",
+        "bus_shelters"
+      ],
+      "statementAr": "التدخين محظور في وسائل النقل العام والأماكن المكيفة والمشتركة، بما في ذلك مناطق محددة قرب مداخل المباني ومواقف الحافلات وفق الإرشادات الرسمية للزوار.",
+      "sourceIds": [
+        "src_sg_stb_traveller_essentials_2026"
+      ]
+    },
+    {
+      "id": "cult_hk_service_charge",
+      "country": "HK",
+      "topic": "dining",
+      "classification": "practical_tip",
+      "priority": 300,
+      "contexts": [
+        "restaurants"
+      ],
+      "statementAr": "تضيف غالبية المطاعم رسوم خدمة 10%، لكن ذلك ليس شاملًا لكل المقاهي والمطاعم؛ تحقق من الفاتورة قبل إضافة إكرامية.",
+      "sourceIds": [
+        "src_hk_hktb_essentials_2026"
+      ]
+    },
+    {
+      "id": "cult_tw_service_charge",
+      "country": "TW",
+      "topic": "dining",
+      "classification": "practical_tip",
+      "priority": 300,
+      "contexts": [
+        "hotels",
+        "restaurants"
+      ],
+      "statementAr": "رسوم خدمة بنسبة 10% شائعة في الفنادق والمطاعم وفق إرشادات السياحة الرسمية.",
+      "sourceIds": [
+        "src_tw_tourism_useful_tips_202608"
+      ]
+    }
+  ]
+}

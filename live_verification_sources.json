@@ -1,0 +1,3180 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "1.0.0",
+  "datasetId": "mabar_live_verification_sources",
+  "generatedAt": "2026-09-12",
+  "sourceRegistry": "sources_registry_v2_0.json",
+  "policy": {
+    "officialSourceOnlyForLegalGreen": true,
+    "doNotInventApiEndpoints": true,
+    "officialInteractiveLookupAllowed": true,
+    "manualOfficialVerificationAllowed": true
+  },
+  "sources": [
+    {
+      "sourceId": "src_ae_dubai_customs_prohibited_20260911",
+      "authority": "Dubai Customs",
+      "jurisdictions": [
+        "AE"
+      ],
+      "categories": [
+        "customs",
+        "prohibited_goods",
+        "restricted_goods"
+      ],
+      "url": "https://www.dubaicustoms.gov.ae/ar/mobile/Pages/PermittedItems.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_ae_gdrfa_gcc_resident_fees_20260912",
+      "authority": "General Directorate of Residency and Foreigners Affairs - Dubai",
+      "jurisdictions": [
+        "AE"
+      ],
+      "categories": [
+        "fees",
+        "gcc_resident",
+        "entry_visa"
+      ],
+      "url": "https://gdrfad.gov.ae/ar/services/ee043e4a-5c61-11ea-0320-0050569629e8",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_ae_icp_afsah_cash",
+      "authority": "Federal Authority for Identity, Citizenship, Customs & Port Security",
+      "jurisdictions": [
+        "AE"
+      ],
+      "categories": [
+        "customs",
+        "cash_declaration",
+        "precious_metals",
+        "family_threshold"
+      ],
+      "url": "https://icp.gov.ae/disclosure-of-cash-amounts-in-the-possession-of-passengers/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_ae_icp_gcc_resident_ports_2026",
+      "authority": "Federal Authority for Identity, Citizenship, Customs & Port Security",
+      "jurisdictions": [
+        "AE"
+      ],
+      "categories": [
+        "visa",
+        "entry_permit",
+        "gcc_resident",
+        "land",
+        "sea",
+        "air"
+      ],
+      "url": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e69",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_ae_icp_outside6",
+      "authority": "Federal Authority for Identity, Citizenship, Customs & Port Security",
+      "jurisdictions": [
+        "AE"
+      ],
+      "categories": [
+        "residency",
+        "absence_abroad",
+        "return_permit",
+        "180_days"
+      ],
+      "url": "https://icp.gov.ae/services-details/?serviceid=68e352d65ae59b00117383fc",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_ae_icp_transit_2026",
+      "authority": "Federal Authority for Identity, Citizenship, Customs & Port Security",
+      "jurisdictions": [
+        "AE"
+      ],
+      "categories": [
+        "transit",
+        "48_hours",
+        "96_hours",
+        "air",
+        "sea"
+      ],
+      "url": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e69",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_ae_icp_traveler_guide",
+      "authority": "Federal Authority for Identity, Citizenship, Customs & Port Security",
+      "jurisdictions": [
+        "AE"
+      ],
+      "categories": [
+        "customs",
+        "gifts",
+        "tobacco",
+        "medicines",
+        "personal_luggage"
+      ],
+      "url": "https://icp.gov.ae/media-center/fca-to-issue-visual-guide-to-travelers-to-uae/",
+      "verificationStatus": "verified_current_page",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_ae_mofa_baghdad_contact_202609",
+      "authority": "UAE Ministry of Foreign Affairs",
+      "jurisdictions": [
+        "AE",
+        "IQ"
+      ],
+      "categories": [
+        "embassy",
+        "contact",
+        "citizens_affairs",
+        "24_7"
+      ],
+      "url": "https://www.mofa.gov.ae/ar-AE/Missions/Baghdad/The-Embassy/About-the-Embassy",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_ae_official_emergency_2026",
+      "authority": "United Arab Emirates Government",
+      "jurisdictions": [
+        "AE"
+      ],
+      "categories": [
+        "emergency",
+        "police",
+        "ambulance",
+        "civil_defence"
+      ],
+      "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/Safety",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_au_austrac_cash_202609",
+      "authority": "AUSTRAC",
+      "jurisdictions": [
+        "AU"
+      ],
+      "categories": [
+        "customs",
+        "cash_declaration"
+      ],
+      "url": "https://www.austrac.gov.au/general-public/moving-money-overseas",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_au_emergency_202609",
+      "authority": "Australian Communications and Media Authority",
+      "jurisdictions": [
+        "AU"
+      ],
+      "categories": [
+        "emergency",
+        "000",
+        "112",
+        "106"
+      ],
+      "url": "https://www.acma.gov.au/emergency-calls",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_au_eta_202609",
+      "authority": "Australian Department of Home Affairs",
+      "jurisdictions": [
+        "AU"
+      ],
+      "categories": [
+        "visa",
+        "ETA",
+        "fees"
+      ],
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_au_evisitor_202609",
+      "authority": "Australian Department of Home Affairs",
+      "jurisdictions": [
+        "AU"
+      ],
+      "categories": [
+        "visa",
+        "eVisitor",
+        "fees"
+      ],
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_au_transit_771_202609",
+      "authority": "Australian Department of Home Affairs",
+      "jurisdictions": [
+        "AU"
+      ],
+      "categories": [
+        "transit",
+        "visa",
+        "fees"
+      ],
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/transit-771",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_au_twov_202609",
+      "authority": "Australian Department of Home Affairs",
+      "jurisdictions": [
+        "AU"
+      ],
+      "categories": [
+        "transit",
+        "TWOV"
+      ],
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/transit-771/travellers-eligible-to-transit-without-visa",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_bh_customs_traveler_exemption_law",
+      "authority": "Kingdom of Bahrain - Legislation and Legal Opinion Commission",
+      "jurisdictions": [
+        "BH"
+      ],
+      "categories": [
+        "customs",
+        "gifts",
+        "personal_luggage"
+      ],
+      "url": "https://www.lloc.gov.bh/Legislation/HTM/RFNE0303",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_bh_emergency_999_2025",
+      "authority": "Kingdom of Bahrain National Portal",
+      "jurisdictions": [
+        "BH"
+      ],
+      "categories": [
+        "emergency",
+        "police",
+        "ambulance",
+        "fire"
+      ],
+      "url": "https://www.bahrain.bh/wps/portal/en/!ut/p/z1/rZRNc5swEIb_inrwkdHyYUyOTknrdOI6tUscc8kIsbbVgkQkQep_X5FLGycm7kx10QjeXZ7V7gvN6T3NJevEjlmhJKvceZPHD_71GGbJR4DZ19sU4sUsmQSTyxBuQrp-KfC_ZwDf7q6ny8Wn1IfIp_k58XBiTeG8-AFBPpz-juY0b7go6QYSFoc4Lj3gceBFUYheEvjcC4pxHATMxwImvZpL29g93RSyeWB6BAfValKJLRIhScH2mgk5AqxR71BygWYEGitmsSRWNYKbPy8PhLOqIhyl1Ui_DBYbQt8N8ePxMZ86CCUt_rL0vqdAeYpipzrUsnb5CZMlMYoLVhHTNo3S9jXXX3LTFkaUjp5slXY5S9GJsmWVIWy7Rd5HFQ5fuaeef0Ealx5rwYeLWKThYBGsUK0ldo_kp5C7UtUj4IcCNTHIWy3s4TWyxr4UpybPSq5FjeaY4jaNAjeWF8v4cu7D_PM5FK1LblHX5vnmnKgUvSne6KZhnTtxzUrzTg9vTn_4v07Sup_TAY5VfCx4eUMA0bHgDWe_560V03Tj_Dk5yZEGdN0JfKKZVLp2_5vVP9pxBrSpsyyrk3BcdfXaywu3N1fLZH4VRh9-A3900AY!/dz/d5/L0lHSkpZQSEhL3dMTUFIa0FFa0EhIS80TlZFL2Vu/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_bh_evisa",
+      "authority": "Bahrain Ministry of Interior - NPRA",
+      "jurisdictions": [
+        "BH"
+      ],
+      "categories": [
+        "visa",
+        "evisa",
+        "eligibility",
+        "visa_on_arrival"
+      ],
+      "url": "https://evisa.gov.bh/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_bh_npra",
+      "authority": "Bahrain Ministry of Interior - NPRA",
+      "jurisdictions": [
+        "BH"
+      ],
+      "categories": [
+        "visa",
+        "residency",
+        "passport",
+        "entry",
+        "stay_extension"
+      ],
+      "url": "https://www.npra.gov.bh/en/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_bh_npra_gcc_resident_1y_multi_20260911",
+      "authority": "Bahrain Ministry of Interior - NPRA",
+      "jurisdictions": [
+        "BH"
+      ],
+      "categories": [
+        "fees",
+        "gcc_resident",
+        "multiple_entry_visa"
+      ],
+      "url": "https://www.npra.gov.bh/services/visas-residence-permit/visa-services/e-visa/multiple-visa/visit-visa-gcc-resident-one-year-multiple-entry/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_bh_npra_gcc_resident_3m_multi_2026",
+      "authority": "Bahrain Ministry of Interior - NPRA",
+      "jurisdictions": [
+        "BH"
+      ],
+      "categories": [
+        "visa",
+        "evisa",
+        "gcc_resident",
+        "multiple_entry"
+      ],
+      "url": "https://www.npra.gov.bh/services/visas-residence-permit/visa-services/e-visa/multiple-visa/visit-visa-gcc-resident-three-months-multiple-entry/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_bh_npra_self_sponsorship_property_return",
+      "authority": "Bahrain Ministry of Interior - NPRA",
+      "jurisdictions": [
+        "BH"
+      ],
+      "categories": [
+        "residency",
+        "self_sponsorship",
+        "return_visa",
+        "property_owner"
+      ],
+      "url": "https://www.npra.gov.bh/services/visas-residence-permit/residence-permits-services/rps/self-sponsorship-residence-permit-and-return-visa-foreign-property-owner-in-bahrain-/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_ca_cbsa_cash_20260529",
+      "authority": "Canada Border Services Agency",
+      "jurisdictions": [
+        "CA"
+      ],
+      "categories": [
+        "customs",
+        "cash_declaration"
+      ],
+      "url": "https://www.cbsa-asfc.gc.ca/travel-voyage/ttd-vdd-eng.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_ca_cbsa_checklist_202609",
+      "authority": "Canada Border Services Agency",
+      "jurisdictions": [
+        "CA"
+      ],
+      "categories": [
+        "customs",
+        "food",
+        "weapons",
+        "cannabis",
+        "commercial_goods"
+      ],
+      "url": "https://www.cbsa-asfc.gc.ca/travel-voyage/checklist-aidememoire-eng.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_ca_entry_requirements_202609",
+      "authority": "Immigration, Refugees and Citizenship Canada",
+      "jurisdictions": [
+        "CA"
+      ],
+      "categories": [
+        "visa",
+        "eTA",
+        "entry"
+      ],
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_ca_eta_fee_202609",
+      "authority": "Immigration, Refugees and Citizenship Canada",
+      "jurisdictions": [
+        "CA"
+      ],
+      "categories": [
+        "fees",
+        "eTA"
+      ],
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/apply.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_ca_eta_selected_202609",
+      "authority": "Immigration, Refugees and Citizenship Canada",
+      "jurisdictions": [
+        "CA"
+      ],
+      "categories": [
+        "visa",
+        "eTA",
+        "air_only"
+      ],
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility/eta-x.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_ca_transit_202607",
+      "authority": "Immigration, Refugees and Citizenship Canada",
+      "jurisdictions": [
+        "CA"
+      ],
+      "categories": [
+        "transit",
+        "visa"
+      ],
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/transit/transit-visa/eligibility.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_ca_visitor_visa_202609",
+      "authority": "Immigration, Refugees and Citizenship Canada",
+      "jurisdictions": [
+        "CA"
+      ],
+      "categories": [
+        "visa",
+        "fees"
+      ],
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/visitor-visa.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_cn_24h_transit_20260820",
+      "authority": "Chinese Visa Application Service Center / National Immigration Administration policy",
+      "jurisdictions": [
+        "CN"
+      ],
+      "categories": [
+        "transit",
+        "24_hour"
+      ],
+      "url": "https://www.visaforchina.cn/SGP4_EN/qianzhengyewu/jichuzhishi/changjianwenti/550212650097840144.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_cn_mutual_visa_free_202608",
+      "authority": "Chinese Visa Application Service Center",
+      "jurisdictions": [
+        "CN"
+      ],
+      "categories": [
+        "visa",
+        "mutual_waiver"
+      ],
+      "url": "https://www.visaforchina.cn/MES4_EN/qianzhengyewu/jichuzhishi/changjianwenti/551659995754795034.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_cn_unilateral_visa_free_202609",
+      "authority": "Ministry of Foreign Affairs of the People's Republic of China",
+      "jurisdictions": [
+        "CN"
+      ],
+      "categories": [
+        "visa",
+        "visa_free"
+      ],
+      "url": "https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_eu_112_20260623",
+      "authority": "European Commission",
+      "jurisdictions": [
+        "EU"
+      ],
+      "categories": [
+        "emergency",
+        "police",
+        "ambulance",
+        "fire"
+      ],
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/112",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_eu_cash_controls_202609",
+      "authority": "European Commission",
+      "jurisdictions": [
+        "EU"
+      ],
+      "categories": [
+        "customs",
+        "cash_declaration"
+      ],
+      "url": "https://taxation-customs.ec.europa.eu/customs/prohibitions-restrictions/eu-cash-controls_en",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_eu_prado_document_categories_20260910",
+      "authority": "Council of the European Union",
+      "jurisdictions": [
+        "GLOBAL_REFERENCE"
+      ],
+      "categories": [
+        "document_taxonomy",
+        "passport",
+        "identity_card",
+        "non_national_travel_document",
+        "residence_permit",
+        "driving_licence"
+      ],
+      "url": "https://www.consilium.europa.eu/prado/en/prado-start-page.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_eu_prado_recognised_travel_documents_20260910",
+      "authority": "Council of the European Union",
+      "jurisdictions": [
+        "EU",
+        "SCHENGEN"
+      ],
+      "categories": [
+        "passport",
+        "identity_card",
+        "travel_document",
+        "residence_document",
+        "document_recognition"
+      ],
+      "url": "https://www.consilium.europa.eu/PRADO/EN/prado-recognised-documents.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_eu_reg_2018_1806_current_2025_12_30",
+      "authority": "European Union - EUR-Lex",
+      "jurisdictions": [
+        "SCHENGEN"
+      ],
+      "categories": [
+        "visa",
+        "visa_required_nationalities",
+        "visa_exempt_nationalities",
+        "90_180"
+      ],
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02018R1806-20251230",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_eu_schengen_border_crossing",
+      "authority": "European Commission, DG Migration and Home Affairs",
+      "jurisdictions": [
+        "SCHENGEN"
+      ],
+      "categories": [
+        "border_crossing",
+        "entry",
+        "short_stay",
+        "ees",
+        "etias"
+      ],
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/border-crossing_en",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_eu_schengen_visa_policy",
+      "authority": "European Commission, DG Migration and Home Affairs",
+      "jurisdictions": [
+        "SCHENGEN"
+      ],
+      "categories": [
+        "visa",
+        "short_stay",
+        "airport_transit",
+        "schengen"
+      ],
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy_en",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_eu_visa_code_airport_transit_2024",
+      "authority": "European Union - EUR-Lex",
+      "jurisdictions": [
+        "SCHENGEN"
+      ],
+      "categories": [
+        "transit",
+        "airport_transit_visa",
+        "airside",
+        "exemptions"
+      ],
+      "url": "https://eur-lex.europa.eu/eli/reg/2009/810/2024-06-11/eng",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_fia_cpd_system",
+      "authority": "Fédération Internationale de l'Automobile",
+      "jurisdictions": [
+        "GLOBAL"
+      ],
+      "categories": [
+        "cpd",
+        "temporary_import",
+        "vehicle_customs_guarantee"
+      ],
+      "url": "https://www.fia.com/travel-documents-1",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_gb_999_112_20250401",
+      "authority": "UK Government",
+      "jurisdictions": [
+        "GB"
+      ],
+      "categories": [
+        "emergency",
+        "police",
+        "ambulance",
+        "fire",
+        "coastguard"
+      ],
+      "url": "https://www.gov.uk/guidance/999-and-112-the-uks-national-emergency-numbers",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_gb_hmrc_cash_202609",
+      "authority": "HM Revenue & Customs / UK Government",
+      "jurisdictions": [
+        "GB"
+      ],
+      "categories": [
+        "customs",
+        "cash_declaration"
+      ],
+      "url": "https://www.gov.uk/bringing-cash-into-uk",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_gcc_security_mobility",
+      "authority": "Gulf Cooperation Council Secretariat General",
+      "jurisdictions": [
+        "GCC"
+      ],
+      "categories": [
+        "gcc_identity_travel",
+        "citizen_mobility",
+        "border_facilitation",
+        "resident_mobility"
+      ],
+      "url": "https://www.gcc-sg.org/ar/JointGulf/Cooperation/SecurityCooperation/Pages/Achievements.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_global_iata_timatic",
+      "authority": "International Air Transport Association (IATA)",
+      "jurisdictions": [
+        "GLOBAL"
+      ],
+      "categories": [
+        "passport",
+        "visa",
+        "entry",
+        "transit",
+        "health_documents",
+        "airport_tax",
+        "customs",
+        "currency"
+      ],
+      "url": "https://www.iata.org/en/services/compliance/timatic/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_hk_customs_cbni_202609",
+      "authority": "Hong Kong Customs and Excise Department",
+      "jurisdictions": [
+        "HK"
+      ],
+      "categories": [
+        "customs",
+        "cash_declaration",
+        "CBNI"
+      ],
+      "url": "https://www.customs.gov.hk/en/service-enforcement-information/passenger-clearance/currency-bearer-negotiable-instruments/index.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_hk_police_999_202609",
+      "authority": "Hong Kong Police Force",
+      "jurisdictions": [
+        "HK"
+      ],
+      "categories": [
+        "emergency",
+        "999"
+      ],
+      "url": "https://www.police.gov.hk/ppp_en/index.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_hk_visit_transit_202608",
+      "authority": "Hong Kong Immigration Department",
+      "jurisdictions": [
+        "HK"
+      ],
+      "categories": [
+        "visa",
+        "transit",
+        "entry"
+      ],
+      "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_icao_doc9303_catalog",
+      "authority": "International Civil Aviation Organization",
+      "jurisdictions": [
+        "GLOBAL"
+      ],
+      "categories": [
+        "passport",
+        "emergency_travel_document",
+        "biometric_passport",
+        "official_travel_document"
+      ],
+      "url": "https://store.icao.int/en/shop-by-areas/security-facilitation/mrtd-biometrics",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_icao_doc9303_part1",
+      "authority": "International Civil Aviation Organization",
+      "jurisdictions": [
+        "GLOBAL"
+      ],
+      "categories": [
+        "travel_document",
+        "passport",
+        "mrotd",
+        "mrtd",
+        "machine_readable_document"
+      ],
+      "url": "https://www.icao.int/publications/documents/9303_p1_cons_en.pdf",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_in_erss_112_202609",
+      "authority": "Ministry of Home Affairs, Government of India",
+      "jurisdictions": [
+        "IN"
+      ],
+      "categories": [
+        "emergency",
+        "112"
+      ],
+      "url": "https://www.mha.gov.in/en/commoncontent/emergency-response-support-system-erss",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_in_evisa_202609",
+      "authority": "Bureau of Immigration, Ministry of Home Affairs",
+      "jurisdictions": [
+        "IN"
+      ],
+      "categories": [
+        "visa",
+        "eVisa",
+        "transit",
+        "ports"
+      ],
+      "url": "https://www.indianvisaonline.gov.in/evisa/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_iq_aml_crossborder_declaration",
+      "authority": "Republic of Iraq - Official Gazette / Ministry of Justice",
+      "jurisdictions": [
+        "IQ"
+      ],
+      "categories": [
+        "customs",
+        "cash_declaration",
+        "bearer_instruments"
+      ],
+      "url": "https://moj.gov.iq/upload/pdf/anti.pdf",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_iq_evisa",
+      "authority": "Iraqi Ministry of Interior - Directorate of Residence Affairs",
+      "jurisdictions": [
+        "IQ"
+      ],
+      "categories": [
+        "visa",
+        "evisa",
+        "visa_instructions",
+        "residency"
+      ],
+      "url": "https://evisa.iq/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_iq_ina_abdali_reopen_20260726",
+      "authority": "Iraqi News Agency citing official Kuwaiti/Iraqi authorities",
+      "jurisdictions": [
+        "IQ",
+        "KW"
+      ],
+      "categories": [
+        "border_crossing",
+        "abdali",
+        "safwan",
+        "reopening"
+      ],
+      "url": "https://ina.iq/ar/local/269233-.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_iq_ina_arar_20260308",
+      "authority": "Iraqi Border Ports Authority via Iraqi News Agency",
+      "jurisdictions": [
+        "IQ",
+        "SA"
+      ],
+      "categories": [
+        "border_crossing",
+        "arar",
+        "passenger_movement",
+        "gcc_transit"
+      ],
+      "url": "https://ina.iq/ar/local/257258-.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_iq_ina_trebil_2026",
+      "authority": "Iraqi official authorities via Iraqi News Agency",
+      "jurisdictions": [
+        "IQ",
+        "JO"
+      ],
+      "categories": [
+        "border_crossing",
+        "trebil",
+        "operations"
+      ],
+      "url": "https://ina.iq/ar/local/261658-426.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_iq_mission_abudhabi_2024",
+      "authority": "Iraq Ministry of Foreign Affairs",
+      "jurisdictions": [
+        "IQ",
+        "AE"
+      ],
+      "categories": [
+        "embassy",
+        "mission_existence"
+      ],
+      "url": "https://mofa.gov.iq/abudhabi/",
+      "verificationStatus": "verified_mission_active_recently",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_iq_mission_doha",
+      "authority": "Iraq Ministry of Foreign Affairs",
+      "jurisdictions": [
+        "IQ",
+        "QA"
+      ],
+      "categories": [
+        "embassy",
+        "mission_existence"
+      ],
+      "url": "https://mofa.gov.iq/doha/",
+      "verificationStatus": "mission_site_verified_contact_refresh_required",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_iq_mission_kuwait_2025",
+      "authority": "Iraq Ministry of Foreign Affairs",
+      "jurisdictions": [
+        "IQ",
+        "KW"
+      ],
+      "categories": [
+        "embassy",
+        "mission_existence"
+      ],
+      "url": "https://mofa.gov.iq/kuwait/",
+      "verificationStatus": "verified_mission_active_recently",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_iq_mission_manama_202506",
+      "authority": "Iraq Ministry of Foreign Affairs",
+      "jurisdictions": [
+        "IQ",
+        "BH"
+      ],
+      "categories": [
+        "embassy",
+        "mission_existence"
+      ],
+      "url": "https://mofa.gov.iq/manama/",
+      "verificationStatus": "verified_mission_active_recently",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_iq_mission_muscat",
+      "authority": "Iraq Ministry of Foreign Affairs",
+      "jurisdictions": [
+        "IQ",
+        "OM"
+      ],
+      "categories": [
+        "embassy",
+        "mission_existence"
+      ],
+      "url": "https://mofa.gov.iq/muscat/",
+      "verificationStatus": "mission_site_verified_contact_refresh_required",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_iq_mission_riyadh",
+      "authority": "Iraq Ministry of Foreign Affairs",
+      "jurisdictions": [
+        "IQ",
+        "SA"
+      ],
+      "categories": [
+        "embassy",
+        "mission_existence"
+      ],
+      "url": "https://mofa.gov.iq/riyadh/",
+      "verificationStatus": "mission_site_verified_contact_refresh_required",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_iq_ur_911_2026",
+      "authority": "Republic of Iraq Unified Electronic Portal / Ministry of Interior",
+      "jurisdictions": [
+        "IQ"
+      ],
+      "categories": [
+        "emergency",
+        "police",
+        "fire",
+        "family_protection",
+        "security"
+      ],
+      "url": "https://ur.gov.iq/index/show-eservice/51437/20/org",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_jo_customs",
+      "authority": "Jordan Customs Department",
+      "jurisdictions": [
+        "JO"
+      ],
+      "categories": [
+        "customs",
+        "traveler",
+        "customs_centers",
+        "vehicle_customs"
+      ],
+      "url": "https://customs.gov.jo/default/en",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_jo_customs_durra_2026",
+      "authority": "Jordan Customs Department",
+      "jurisdictions": [
+        "JO",
+        "SA"
+      ],
+      "categories": [
+        "border_crossing",
+        "durra",
+        "passenger_vehicle_movement"
+      ],
+      "url": "https://www.customs.gov.jo/Ar/NewsDetails/%D9%85%D8%AF%D9%8A%D8%B1_%D8%B9%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B1%D9%83__%D9%85%D8%B1%D9%83%D8%B2_%D8%AC%D9%85%D8%B1%D9%83_%D8%A7%D9%84%D8%AF%D8%B1%D8%A9_%D8%AA%D8%B9%D8%A7%D9%85%D9%84_%D9%85%D8%B9_548_%D8%A3%D9%84%D9%81_%D9%85%D8%B3%D8%A7%D9%81%D8%B1_%D9%85%D9%86%D8%B0_%D9%85%D8%B7%D9%84%D8%B9_%D8%A7%D9%84%D8%B9%D8%A7%D9%85",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_jo_customs_karamah",
+      "authority": "Jordan Customs Department",
+      "jurisdictions": [
+        "JO",
+        "IQ"
+      ],
+      "categories": [
+        "border_crossing",
+        "karamah",
+        "iraq",
+        "temporary_vehicle_import",
+        "transit"
+      ],
+      "url": "https://jobs.customs.gov.jo/Jordan_Customs_WebPublished/CustomsCenters/Center_205.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_jo_customs_mudawwara",
+      "authority": "Jordan Customs Department",
+      "jurisdictions": [
+        "JO",
+        "SA"
+      ],
+      "categories": [
+        "border_crossing",
+        "mudawwara",
+        "temporary_vehicle_import",
+        "transit"
+      ],
+      "url": "https://jobs.customs.gov.jo/Jordan_Customs_WebPublished/CustomsCenters/Center_219.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_jo_customs_omari",
+      "authority": "Jordan Customs Department",
+      "jurisdictions": [
+        "JO",
+        "SA"
+      ],
+      "categories": [
+        "border_crossing",
+        "omari",
+        "temporary_vehicle_import",
+        "transit"
+      ],
+      "url": "https://jobs.customs.gov.jo/Jordan_Customs_WebPublished/CustomsCenters/Center_216.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_jo_customs_temp_vehicle_manual",
+      "authority": "Jordan Customs Department",
+      "jurisdictions": [
+        "JO"
+      ],
+      "categories": [
+        "vehicle",
+        "temporary_import",
+        "cpd",
+        "insurance",
+        "authorization"
+      ],
+      "url": "https://jobs.customs.gov.jo/Jordan_Customs_WebPublished/CustomsManual/section2_chapter19.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_jo_customs_temp_vehicle_services",
+      "authority": "Jordan Customs Department",
+      "jurisdictions": [
+        "JO"
+      ],
+      "categories": [
+        "vehicle",
+        "temporary_entry_permit",
+        "authorized_driver"
+      ],
+      "url": "https://www.customs.gov.jo/AR/List/%D8%AE%D8%AF%D9%85%D8%A7%D8%AA_%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9_%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B1%D9%83_%D8%A7%D9%84%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_jo_customs_traveler_gifts_20260811",
+      "authority": "Jordan Customs Department",
+      "jurisdictions": [
+        "JO"
+      ],
+      "categories": [
+        "customs",
+        "gifts",
+        "tobacco",
+        "personal_goods"
+      ],
+      "url": "https://www.customs.gov.jo/AR/ListDetails/%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84_%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84___%D8%A7%D9%84%D9%82%D8%B3%D9%85_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A/1277/18",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_jo_mfa_baghdad_contact_202609",
+      "authority": "Jordan Ministry of Foreign Affairs and Expatriates",
+      "jurisdictions": [
+        "JO",
+        "IQ"
+      ],
+      "categories": [
+        "embassy",
+        "contact",
+        "emergency_line"
+      ],
+      "url": "https://www.mfa.gov.jo/Baghdad/contents/contact-us",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_jo_mfa_resident_embassies_202609",
+      "authority": "Jordan Ministry of Foreign Affairs and Expatriates",
+      "jurisdictions": [
+        "JO"
+      ],
+      "categories": [
+        "embassy_directory",
+        "contact",
+        "foreign_missions"
+      ],
+      "url": "https://www.mfa.gov.jo/content/resident-embassies",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_jo_moi",
+      "authority": "Jordan Ministry of Interior",
+      "jurisdictions": [
+        "JO"
+      ],
+      "categories": [
+        "visa",
+        "residency",
+        "restricted_nationalities",
+        "entry"
+      ],
+      "url": "https://www.moi.gov.jo/EN/Pages/Ministry_services",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_jo_moi_evisa_2025",
+      "authority": "Jordan Ministry of Interior",
+      "jurisdictions": [
+        "JO"
+      ],
+      "categories": [
+        "visa",
+        "evisa",
+        "prior_approval",
+        "residency_exception",
+        "schengen_us_visa"
+      ],
+      "url": "https://www.moi.gov.jo/AR/Pages/%D8%A7%D9%84%D8%AA%D8%A3%D8%B4%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_jo_moi_restricted_nationalities_2025",
+      "authority": "Jordan Ministry of Interior",
+      "jurisdictions": [
+        "JO"
+      ],
+      "categories": [
+        "visa",
+        "prior_approval",
+        "restricted_nationalities"
+      ],
+      "url": "https://moi.gov.jo/En/Pages/Restricted_and_Non_Restricted_Countries_Nationalities",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_jo_psd_emergency_911_2026",
+      "authority": "Jordan Public Security Directorate",
+      "jurisdictions": [
+        "JO"
+      ],
+      "categories": [
+        "emergency",
+        "police",
+        "ambulance",
+        "fire",
+        "deaf_access"
+      ],
+      "url": "https://www.psd.gov.jo/ar-jo/%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D9%85%D8%B9%D9%86%D8%A7/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_jp_customs_payment_202609",
+      "authority": "Japan Customs",
+      "jurisdictions": [
+        "JP"
+      ],
+      "categories": [
+        "customs",
+        "cash_declaration",
+        "gold"
+      ],
+      "url": "https://www.customs.go.jp/english/summary/passenger.htm",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_jp_evisa_20260515",
+      "authority": "Ministry of Foreign Affairs of Japan",
+      "jurisdictions": [
+        "JP"
+      ],
+      "categories": [
+        "visa",
+        "eVisa"
+      ],
+      "url": "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_jp_visa_exemption_2025_current",
+      "authority": "Ministry of Foreign Affairs of Japan",
+      "jurisdictions": [
+        "JP"
+      ],
+      "categories": [
+        "visa",
+        "visa_waiver",
+        "passport_conditions"
+      ],
+      "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_jp_visitor_hotline_202609",
+      "authority": "Japan National Tourism Organization",
+      "jurisdictions": [
+        "JP"
+      ],
+      "categories": [
+        "emergency",
+        "110",
+        "119",
+        "visitor_hotline"
+      ],
+      "url": "https://www.japan.travel/en/plan/hotline/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_kfca_live_2026",
+      "authority": "King Fahd Causeway Authority",
+      "jurisdictions": [
+        "SA",
+        "BH"
+      ],
+      "categories": [
+        "border_crossing",
+        "live_status",
+        "vehicle_insurance",
+        "crossing_time"
+      ],
+      "url": "https://kfca.sa/ar",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_kfca_traveller_packages_2026",
+      "authority": "King Fahd Causeway Authority",
+      "jurisdictions": [
+        "SA",
+        "BH"
+      ],
+      "categories": [
+        "fees",
+        "causeway",
+        "discount_packages"
+      ],
+      "url": "https://kfca.sa/packages/tp",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_kfca_vehicle_insurance_eservices",
+      "authority": "King Fahd Causeway Authority",
+      "jurisdictions": [
+        "SA",
+        "BH"
+      ],
+      "categories": [
+        "vehicle_insurance",
+        "causeway",
+        "land_border"
+      ],
+      "url": "https://kfca.sa/ar/eservices",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_kr_customs_currency_202609",
+      "authority": "Korea Customs Service",
+      "jurisdictions": [
+        "KR"
+      ],
+      "categories": [
+        "customs",
+        "cash_declaration"
+      ],
+      "url": "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=5500&mi=10800",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_kr_keta_2026",
+      "authority": "Korea Immigration Service",
+      "jurisdictions": [
+        "KR"
+      ],
+      "categories": [
+        "K-ETA",
+        "fees",
+        "entry_authorization"
+      ],
+      "url": "https://www.k-eta.go.kr/portal/newapply/index.do?locale=EN",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_kr_visa_waiver_table_official",
+      "authority": "Ministry of Foreign Affairs, Republic of Korea",
+      "jurisdictions": [
+        "KR"
+      ],
+      "categories": [
+        "visa",
+        "visa_waiver"
+      ],
+      "url": "https://overseas.mofa.go.kr/at-en/wpge/m_8372/contents.do",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_kw_customs",
+      "authority": "Kuwait General Administration of Customs",
+      "jurisdictions": [
+        "KW"
+      ],
+      "categories": [
+        "customs",
+        "land_ports",
+        "goods",
+        "customs_notices",
+        "vehicle_customs"
+      ],
+      "url": "https://customs.gov.kw/Home/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_kw_customs_abdali_20260723",
+      "authority": "Kuwait General Administration of Customs",
+      "jurisdictions": [
+        "KW"
+      ],
+      "categories": [
+        "border_crossing",
+        "abdali",
+        "operational_continuity"
+      ],
+      "url": "https://customs.gov.kw/News/Index/1343",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_kw_customs_cash_20260102",
+      "authority": "Kuwait General Administration of Customs",
+      "jurisdictions": [
+        "KW"
+      ],
+      "categories": [
+        "customs",
+        "cash_declaration"
+      ],
+      "url": "https://customs.gov.kw/News/Index/1246",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_kw_customs_cpd_auth_20260519",
+      "authority": "Kuwait General Administration of Customs",
+      "jurisdictions": [
+        "KW"
+      ],
+      "categories": [
+        "vehicle",
+        "cpd",
+        "temporary_import",
+        "document_authenticity"
+      ],
+      "url": "https://www.customs.gov.kw/News/Index/1309",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_kw_customs_nuwaiseeb_2026",
+      "authority": "Kuwait General Administration of Customs",
+      "jurisdictions": [
+        "KW"
+      ],
+      "categories": [
+        "border_crossing",
+        "nuwaiseeb",
+        "passenger_vehicle_movement",
+        "customs_inspection"
+      ],
+      "url": "https://customs.gov.kw/News/Index/1270",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_kw_gov_absence_over6",
+      "authority": "Kuwait Government Online / Ministry of Interior",
+      "jurisdictions": [
+        "KW"
+      ],
+      "categories": [
+        "residency",
+        "absence_abroad",
+        "residence_preservation",
+        "return"
+      ],
+      "url": "https://e.gov.kw/sites/kgoArabic/Pages/Services/MOI/PermissionAbsenceOutsideCountrySixMonths.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_kw_mofa_consular_159",
+      "authority": "Kuwait Ministry of Foreign Affairs",
+      "jurisdictions": [
+        "KW"
+      ],
+      "categories": [
+        "consular_support",
+        "citizens_abroad",
+        "24_7",
+        "emergency"
+      ],
+      "url": "https://www.mofa.gov.kw/ar/news/2024-01-03-1/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_kw_moi_emergency_112_2026",
+      "authority": "Kuwait Ministry of Interior",
+      "jurisdictions": [
+        "KW"
+      ],
+      "categories": [
+        "emergency",
+        "police",
+        "ambulance",
+        "fire",
+        "civil_defence",
+        "residency",
+        "cybercrime"
+      ],
+      "url": "https://www.moi.gov.kw/main/News/Index/111919",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_kw_visa",
+      "authority": "Kuwait Ministry of Interior",
+      "jurisdictions": [
+        "KW"
+      ],
+      "categories": [
+        "visa",
+        "gcc_residency",
+        "passport_validity",
+        "entry",
+        "stay"
+      ],
+      "url": "https://kuwaitvisa.moi.gov.kw/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_my_customs_cash_2026",
+      "authority": "Royal Malaysian Customs Department",
+      "jurisdictions": [
+        "MY"
+      ],
+      "categories": [
+        "customs",
+        "cash_declaration"
+      ],
+      "url": "https://www.customs.gov.my/en/individu/pengembara/travelers-guide",
+      "verificationStatus": "verified_current_with_boundary_wording_conflict",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_my_visa_requirements_202609",
+      "authority": "Immigration Department of Malaysia",
+      "jurisdictions": [
+        "MY"
+      ],
+      "categories": [
+        "visa",
+        "entry"
+      ],
+      "url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_nz_customs_arrival_202609",
+      "authority": "New Zealand Customs Service",
+      "jurisdictions": [
+        "NZ"
+      ],
+      "categories": [
+        "customs",
+        "tobacco",
+        "alcohol",
+        "medicines",
+        "goods"
+      ],
+      "url": "https://www.customs.govt.nz/travel-to-and-from-new-zealand/travel-by-air/on-your-arrival",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_nz_customs_cash_202609",
+      "authority": "New Zealand Customs Service",
+      "jurisdictions": [
+        "NZ"
+      ],
+      "categories": [
+        "customs",
+        "cash_declaration"
+      ],
+      "url": "https://www.customs.govt.nz/travel-to-and-from-new-zealand/border-cash-report",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_nz_emergency_111_202609",
+      "authority": "New Zealand Police",
+      "jurisdictions": [
+        "NZ"
+      ],
+      "categories": [
+        "emergency",
+        "111"
+      ],
+      "url": "https://www.police.govt.nz/call-111",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_nz_nzeta_fee_202609",
+      "authority": "Immigration New Zealand",
+      "jurisdictions": [
+        "NZ"
+      ],
+      "categories": [
+        "fees",
+        "NZeTA",
+        "IVL"
+      ],
+      "url": "https://nzeta.immigration.govt.nz/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_nz_transit_202609",
+      "authority": "Immigration New Zealand",
+      "jurisdictions": [
+        "NZ"
+      ],
+      "categories": [
+        "transit",
+        "NZeTA",
+        "Auckland"
+      ],
+      "url": "https://www.immigration.govt.nz/visit/transiting-through-new-zealand/transit-visa-waiver-countries-and-territories/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_nz_visa_waiver_202609",
+      "authority": "Immigration New Zealand",
+      "jurisdictions": [
+        "NZ"
+      ],
+      "categories": [
+        "visa",
+        "NZeTA",
+        "visa_waiver"
+      ],
+      "url": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_om_customs_traveler_services",
+      "authority": "Royal Oman Police - Directorate General of Customs",
+      "jurisdictions": [
+        "OM"
+      ],
+      "categories": [
+        "customs",
+        "cash_declaration",
+        "gifts",
+        "tobacco",
+        "medicines"
+      ],
+      "url": "https://www.customs.gov.om/ar/traveller-services/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_om_gov_emergency_2026",
+      "authority": "Government of Oman",
+      "jurisdictions": [
+        "OM"
+      ],
+      "categories": [
+        "emergency",
+        "police",
+        "ambulance",
+        "civil_protection"
+      ],
+      "url": "https://gov.om/en/emergency-numbers",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_om_gov_gcc_companion_visa_fee_20250805",
+      "authority": "Royal Oman Police via Gov.om",
+      "jurisdictions": [
+        "OM"
+      ],
+      "categories": [
+        "fees",
+        "gcc_companion_visa"
+      ],
+      "url": "https://gov.om/en/w/get-gcc-citizens-companions-visa",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_om_rop_evisa_faq_2026",
+      "authority": "Royal Oman Police",
+      "jurisdictions": [
+        "OM"
+      ],
+      "categories": [
+        "visa",
+        "evisa",
+        "gcc_resident",
+        "land_border",
+        "29A",
+        "29B"
+      ],
+      "url": "https://evisa.rop.gov.om/en/frequently-asked-questions",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_om_rop_exit_penalty",
+      "authority": "Royal Oman Police",
+      "jurisdictions": [
+        "OM"
+      ],
+      "categories": [
+        "residency",
+        "exit",
+        "overstay",
+        "penalty"
+      ],
+      "url": "https://www.rop.gov.om/onlineservices/ExitPenaltyPayment/ar/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_qa_customs_cash_declaration",
+      "authority": "General Authority of Customs",
+      "jurisdictions": [
+        "QA"
+      ],
+      "categories": [
+        "customs",
+        "cash_declaration",
+        "precious_metals"
+      ],
+      "url": "https://www.customs.gov.qa/Arabic/PassengersIndividualsPortal/Pages/TravelersExemption.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_qa_customs_prohibited_restricted",
+      "authority": "General Authority of Customs",
+      "jurisdictions": [
+        "QA"
+      ],
+      "categories": [
+        "customs",
+        "restricted_goods",
+        "prohibited_goods"
+      ],
+      "url": "https://customs.gov.qa/English/PassengersIndividualsPortal/Pages/IndividualsImporting.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_qa_customs_traveler_exemption",
+      "authority": "General Authority of Customs",
+      "jurisdictions": [
+        "QA"
+      ],
+      "categories": [
+        "customs",
+        "gifts",
+        "tobacco",
+        "personal_luggage"
+      ],
+      "url": "https://www.customs.gov.qa/English/PassengersIndividualsPortal/Pages/TravelersDeclaration.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_qa_mofa_citizen_operations_20260228",
+      "authority": "Qatar Ministry of Foreign Affairs",
+      "jurisdictions": [
+        "QA"
+      ],
+      "categories": [
+        "consular_support",
+        "citizens_abroad",
+        "emergency"
+      ],
+      "url": "https://mofa.gov.qa/latest-articles/%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%A7%D8%AC%D8%AF%D9%8A%D9%86-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D9%85%D8%B9-%D8%A7%D9%84%D8%A8%D8%B9%D8%AB%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%D8%A9-%D8%B9%D9%86%D8%AF-%D8%A7%D9%84%D8%AD%D8%A7%D8%AC%D8%A9",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_qa_moi_gcc_resident_all_ports_2026",
+      "authority": "Qatar Ministry of Interior",
+      "jurisdictions": [
+        "QA"
+      ],
+      "categories": [
+        "visa",
+        "visa_on_arrival",
+        "gcc_resident",
+        "all_ports"
+      ],
+      "url": "https://portal.moi.gov.qa/wps/portal/MOIInternet/departmentcommittees/ganationalborderexpatriateaffairs/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_qa_moi_ncc_emergency_2026",
+      "authority": "Qatar Ministry of Interior",
+      "jurisdictions": [
+        "QA"
+      ],
+      "categories": [
+        "emergency",
+        "police",
+        "ambulance",
+        "civil_defence",
+        "traffic",
+        "coast_guard",
+        "deaf_emergency"
+      ],
+      "url": "https://portal.moi.gov.qa/NCC/services_systems.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_qa_moi_return_over6",
+      "authority": "Qatar Ministry of Interior",
+      "jurisdictions": [
+        "QA"
+      ],
+      "categories": [
+        "residency",
+        "return_visa",
+        "absence_abroad",
+        "six_months"
+      ],
+      "url": "https://portal.moi.gov.qa/wps/portal/!ut/p/z1/pZLLbsIwEEV_pSxYWp6kgcTLpFIbHqUPCBBvKicZkClxqOOG0q-vQd3QB1SqN_ZIc-foei7ldE65Eo1cCiMrJda2Tnn3acQgdNgdDMB3IwiZNxy6074Ltz6dHTcE96MAwvh6-ti7vXeAAeV_0ffCwIsdcAZBDFY_nvQn0d2VC-D8TQ-_nPAsf0rTiKZt4Kv3_OGrm-_t_DRsRvkx8If_ODScMnwOchoxdGhqXfi_ukg8OmskbmmiKl3aHY_3Eze5LGiasYXHcgEk67CceICXJBMdnwQdv8gcl2EXXRrDOUL3n4T-ua3ZWMrVywsPKc8rZfDN0Pk2L9cyI9KWWqEhqNpQC1LgRmhTojJ5VZbSGMQ2LFGhFmtRlFLJ2uhD3KuF-oy9NLus0gXqWqgC3zbCaCkMisVCSF3bsagbmaN9aTSvWl00sha22l_guD7dlEmSqB15fozfoxG5ucqC3TZstT4Aiq2NJQ!!/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_qa_visitqatar_transit_2026",
+      "authority": "Qatar Tourism",
+      "jurisdictions": [
+        "QA"
+      ],
+      "categories": [
+        "transit",
+        "qatar_airways",
+        "doha",
+        "transit_tour"
+      ],
+      "url": "https://visitqatar.com/intl-en/plan-your-trip/visas",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_absher_exit_reentry",
+      "authority": "Saudi Ministry of Interior - Absher",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "residency",
+        "exit_reentry",
+        "final_exit",
+        "return_deadline",
+        "gcc_resident_travel"
+      ],
+      "url": "https://www.absher.sa/wps/portal/individuals/static/guide/service-contents/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_absher_resident_visa_requests",
+      "authority": "Saudi Ministry of Interior - Absher",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "residency",
+        "exit_reentry",
+        "final_exit",
+        "resident_exit"
+      ],
+      "url": "https://www.absher.sa/wps/wcm/connect/individuals/contents/individuals%2BAR/eServices%2BUser%2BGuide/eServices/Passport-Services/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_absher_vehicle_authorization",
+      "authority": "Saudi Ministry of Interior - Absher",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "vehicle_authorization",
+        "driving",
+        "outside_saudi"
+      ],
+      "url": "https://www.absher.sa/wps/portal/individuals/static/guide/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_boe_travel_document_law",
+      "authority": "Bureau of Experts at the Council of Ministers",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "citizen_exit",
+        "travel_documents",
+        "travel_ban_framework",
+        "designated_ports"
+      ],
+      "url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e29f08fa-d53e-4944-b22b-a9a700f17fd9/1",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_flynas_stopover_2026",
+      "authority": "flynas in partnership with Saudi Ministry of Foreign Affairs",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "transit",
+        "stopover",
+        "96_hours",
+        "airline_application"
+      ],
+      "url": "https://cmsui.flynas.com/en/stopovervisa",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_kfca",
+      "authority": "King Fahd Causeway Authority",
+      "jurisdictions": [
+        "SA",
+        "BH"
+      ],
+      "categories": [
+        "border_crossing",
+        "causeway",
+        "vehicle_insurance",
+        "crossing_time",
+        "roadside_assistance"
+      ],
+      "url": "https://kfca.sa/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_ksavisa_tourism_2026",
+      "authority": "Saudi Ministry of Foreign Affairs - KSA Visa",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "visa",
+        "tourism",
+        "evisa",
+        "gcc_resident"
+      ],
+      "url": "https://ksavisa.sa/visa/tourism/details",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_ksavisa_transit_2026",
+      "authority": "Saudi Ministry of Foreign Affairs - KSA Visa",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "transit",
+        "land_transit",
+        "air_transit",
+        "sea_transit"
+      ],
+      "url": "https://ksavisa.sa/explore-visa-options/f07fc442-329a-4663-930b-b7757b9bc9bf",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_mofa_citizen_support_202608",
+      "authority": "Saudi Ministry of Foreign Affairs",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "consular_support",
+        "citizens_abroad",
+        "emergency_support"
+      ],
+      "url": "https://www.mofa.gov.sa/ar/Faqs/Pages/default.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_mofa_iraq_mission_2025",
+      "authority": "Saudi Ministry of Foreign Affairs",
+      "jurisdictions": [
+        "SA",
+        "IQ"
+      ],
+      "categories": [
+        "embassy",
+        "mission_directory"
+      ],
+      "url": "https://embassies.mofa.gov.sa/sites/iraq/AR/Pages/default.aspx",
+      "verificationStatus": "verified_current_mission_site",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_my_gov_emergency_2026",
+      "authority": "Government of Saudi Arabia",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "emergency",
+        "police",
+        "ambulance",
+        "civil_defence",
+        "traffic",
+        "roads",
+        "customs",
+        "passports"
+      ],
+      "url": "https://my.gov.sa/en/emergency-contact",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_spa_ebola_suspension_20260625",
+      "authority": "Saudi Government / Ministry of Health via Saudi Press Agency",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "citizen_travel_suspension",
+        "health_emergency",
+        "destination_restriction"
+      ],
+      "url": "https://www.spa.gov.sa/N2620925",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_tourist_evisa",
+      "authority": "Saudi Tourism Authority / Government of Saudi Arabia",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "visa",
+        "tourist_evisa",
+        "eligible_nationalities",
+        "entry"
+      ],
+      "url": "https://visa.visitsaudi.com/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_tourist_evisa_portal_2026",
+      "authority": "Saudi Ministry of Tourism",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "visa",
+        "tourism",
+        "evisa",
+        "eligible_nationalities",
+        "validity"
+      ],
+      "url": "https://visa.visitsaudi.com/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_tourist_evisa_terms_2026",
+      "authority": "Saudi Ministry of Tourism",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "visa",
+        "tourism",
+        "evisa",
+        "ports",
+        "passport_validity"
+      ],
+      "url": "https://visa.visitsaudi.com/Home/TermsConditions",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_zatca_gcc_vehicle_90d_20260821",
+      "authority": "Zakat, Tax and Customs Authority / General Department of Traffic",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "vehicle",
+        "gcc_registered_vehicle",
+        "temporary_stay",
+        "90_days"
+      ],
+      "url": "https://zatca.gov.sa/ar/MediaCenter/News/Pages/GCC-Registered-Vehicle.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_zatca_jadidat_arar_hajj_20260426",
+      "authority": "Zakat, Tax and Customs Authority",
+      "jurisdictions": [
+        "SA",
+        "IQ"
+      ],
+      "categories": [
+        "border_crossing",
+        "jadidat_arar",
+        "passenger_operations"
+      ],
+      "url": "https://zatca.gov.sa/ar/MediaCenter/News/Pages/Hajj-Arrivals.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_zatca_land_ports_transit_list",
+      "authority": "Zakat, Tax and Customs Authority",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "border_crossing",
+        "transit",
+        "land_ports"
+      ],
+      "url": "https://eservices.zatca.gov.sa/sites/sc/ar/Clearance/Pages/Page01.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_zatca_prohibited_goods_20260408",
+      "authority": "Zakat, Tax and Customs Authority",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "customs",
+        "prohibited_goods",
+        "restricted_goods"
+      ],
+      "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Pages/customs-individual/Prohibited-goods.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_zatca_report_2025_land_ports",
+      "authority": "Zakat, Tax and Customs Authority",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "border_crossing",
+        "land_ports",
+        "passenger_movement",
+        "cargo_movement"
+      ],
+      "url": "https://zatca.gov.sa/ar/HelpCenter/Documents/ZATCA%20report%202025.pdf",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_zatca_temp_foreign_vehicle",
+      "authority": "Zakat, Tax and Customs Authority",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "vehicle",
+        "temporary_import",
+        "cpd",
+        "insurance",
+        "authorization"
+      ],
+      "url": "https://eservices.zatca.gov.sa/sites/sc/ar/CustomsGuideNew/HQweb/Pages/newGuide1438/%D8%A7%D9%84%D8%A5%D8%AF%D8%AE%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%A4%D9%82%D8%AA-%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%D8%A9.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_zatca_tobacco_20260831",
+      "authority": "Zakat, Tax and Customs Authority",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "customs",
+        "tobacco",
+        "personal_allowance",
+        "commercial_import"
+      ],
+      "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Pages/customs-individual/Travel-pages/Quantity-Tobaacco.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_zatca_travel_guidance",
+      "authority": "Zakat, Tax and Customs Authority",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "customs",
+        "declaration",
+        "prohibited_goods",
+        "cash",
+        "vehicle_guidance"
+      ],
+      "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Pages/customs-individual/Travel-pages/disclosure-amounts.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_zatca_traveler_customs",
+      "authority": "Zakat, Tax and Customs Authority",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "customs",
+        "land_travel",
+        "vehicle",
+        "carnet",
+        "temporary_import",
+        "authorization",
+        "insurance"
+      ],
+      "url": "https://eservices.zatca.gov.sa/sites/sc/ar/Passengersguide/Procedures/Pages/Pages/LandingPage.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sa_zatca_traveler_disclosure_20260831",
+      "authority": "Zakat, Tax and Customs Authority",
+      "jurisdictions": [
+        "SA"
+      ],
+      "categories": [
+        "customs",
+        "cash_declaration",
+        "gifts",
+        "tobacco",
+        "restricted_goods",
+        "drones",
+        "medicines"
+      ],
+      "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Pages/customs-individual/Travel-pages/disclosure-amounts.aspx",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sg_cbni_202609",
+      "authority": "Immigration & Checkpoints Authority",
+      "jurisdictions": [
+        "SG"
+      ],
+      "categories": [
+        "customs",
+        "cash_declaration"
+      ],
+      "url": "https://www.ica.gov.sg/enter-transit-depart/at-our-checkpoints/for-travellers/CBNI",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sg_entry_202609",
+      "authority": "Immigration & Checkpoints Authority",
+      "jurisdictions": [
+        "SG"
+      ],
+      "categories": [
+        "entry",
+        "passport_validity",
+        "SGAC"
+      ],
+      "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sg_police_emergency_202609",
+      "authority": "Singapore Police Force",
+      "jurisdictions": [
+        "SG"
+      ],
+      "categories": [
+        "emergency",
+        "police",
+        "999",
+        "70999"
+      ],
+      "url": "https://www.police.gov.sg/contact-us",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sg_scdf_emergency_202609",
+      "authority": "Singapore Civil Defence Force",
+      "jurisdictions": [
+        "SG"
+      ],
+      "categories": [
+        "emergency",
+        "fire",
+        "ambulance",
+        "995"
+      ],
+      "url": "https://www.scdf.gov.sg/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sg_vftf_202609",
+      "authority": "Immigration & Checkpoints Authority",
+      "jurisdictions": [
+        "SG"
+      ],
+      "categories": [
+        "transit",
+        "VFTF"
+      ],
+      "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa-free-transit-facility",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_sg_visa_requirements_202609",
+      "authority": "Immigration & Checkpoints Authority",
+      "jurisdictions": [
+        "SG"
+      ],
+      "categories": [
+        "visa",
+        "entry",
+        "travel_documents"
+      ],
+      "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_th_customs_currency_202609",
+      "authority": "Thai Customs Department",
+      "jurisdictions": [
+        "TH"
+      ],
+      "categories": [
+        "customs",
+        "cash_declaration"
+      ],
+      "url": "https://icds.customs.go.th/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_th_visa_current_20260331",
+      "authority": "Department of Consular Affairs, Ministry of Foreign Affairs of Thailand",
+      "jurisdictions": [
+        "TH"
+      ],
+      "categories": [
+        "visa",
+        "visa_exemption",
+        "VOA"
+      ],
+      "url": "https://consular.mfa.go.th/th/publicservice/voa?menu=5ddcb3cdfdf21041a1150b88&page=5ddcb438f9e8f9352d566b0d",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_th_visa_revision_20260915",
+      "authority": "Department of Consular Affairs, Ministry of Foreign Affairs of Thailand",
+      "jurisdictions": [
+        "TH"
+      ],
+      "categories": [
+        "visa",
+        "effective_date",
+        "visa_exemption",
+        "VOA"
+      ],
+      "url": "https://consular.mfa.go.th/th/content/1-9-69-00",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_tr_evisa_eligibility_2026",
+      "authority": "Republic of Türkiye Ministry of Foreign Affairs",
+      "jurisdictions": [
+        "TR"
+      ],
+      "categories": [
+        "visa",
+        "evisa",
+        "eligibility"
+      ],
+      "url": "https://www.evisa.gov.tr/en/info/who-is-eligible-for-e-visa/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_tr_evisa_voa_exclusion_2026",
+      "authority": "Republic of Türkiye Ministry of Foreign Affairs",
+      "jurisdictions": [
+        "TR"
+      ],
+      "categories": [
+        "visa",
+        "visa_on_arrival",
+        "evisa"
+      ],
+      "url": "https://www.evisa.gov.tr/en/info/can-the-citizens-of-all-the-countries-eligible-for-e-visa-obtain-a-visa-on-arrival/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_tr_trade_passenger",
+      "authority": "Republic of Türkiye Ministry of Trade",
+      "jurisdictions": [
+        "TR"
+      ],
+      "categories": [
+        "customs",
+        "passenger",
+        "land_entry",
+        "rail",
+        "sea",
+        "air"
+      ],
+      "url": "https://www.trade.gov.tr/customs-formalities/frequently-asked-questions/passenger-transactions",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_tw_customs_currency_202609",
+      "authority": "Taiwan Customs Administration",
+      "jurisdictions": [
+        "TW"
+      ],
+      "categories": [
+        "customs",
+        "cash",
+        "gold",
+        "securities"
+      ],
+      "url": "https://web.customs.gov.tw/en/singlehtml/1865?cntId=cus16_87453_1865",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_tw_evisa_20260818",
+      "authority": "Bureau of Consular Affairs, Ministry of Foreign Affairs",
+      "jurisdictions": [
+        "TW"
+      ],
+      "categories": [
+        "visa",
+        "eVisa"
+      ],
+      "url": "https://www.boca.gov.tw/fp-181-8051-69fbd-2.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_tw_evisa_passport_20260818",
+      "authority": "Bureau of Consular Affairs, Ministry of Foreign Affairs",
+      "jurisdictions": [
+        "TW"
+      ],
+      "categories": [
+        "travel_documents",
+        "eVisa"
+      ],
+      "url": "https://www.boca.gov.tw/fp-181-8052-16e25-2.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_tw_police_110_202609",
+      "authority": "National Police Agency, Ministry of the Interior",
+      "jurisdictions": [
+        "TW"
+      ],
+      "categories": [
+        "emergency",
+        "police",
+        "110"
+      ],
+      "url": "https://www.npa.gov.tw/en/app/artwebsite/view?id=8018&module=artwebsite&serno=8de79b2b-17ff-4cfa-a9e1-7583d22b523f",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_tw_visa_exempt_20260717",
+      "authority": "Bureau of Consular Affairs, Ministry of Foreign Affairs",
+      "jurisdictions": [
+        "TW"
+      ],
+      "categories": [
+        "visa",
+        "visa_waiver"
+      ],
+      "url": "https://www.boca.gov.tw/fp-149-4486-7785a-1.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_uk_transit_carrier_20260803",
+      "authority": "UK Visas and Immigration / Home Office",
+      "jurisdictions": [
+        "GB"
+      ],
+      "categories": [
+        "transit",
+        "airside",
+        "landside",
+        "twov",
+        "visa_nationality"
+      ],
+      "url": "https://www.gov.uk/government/publications/uk-visa-requirements-list-for-carriers/uk-visa-requirements-for-international-carriers",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_uk_transit_public_2026",
+      "authority": "UK Government / Home Office",
+      "jurisdictions": [
+        "GB"
+      ],
+      "categories": [
+        "transit",
+        "direct_airside_transit_visa",
+        "visitor_in_transit"
+      ],
+      "url": "https://www.gov.uk/transit-visa",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_uk_visa_fees_20260408",
+      "authority": "UK Home Office",
+      "jurisdictions": [
+        "GB"
+      ],
+      "categories": [
+        "fees",
+        "transit_visa",
+        "visitor_visa"
+      ],
+      "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-april-2026",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_unhcr_refugee_travel_documents",
+      "authority": "United Nations High Commissioner for Refugees",
+      "jurisdictions": [
+        "GLOBAL"
+      ],
+      "categories": [
+        "refugee_travel_document",
+        "1951_convention_travel_document",
+        "non_national_travel_document"
+      ],
+      "url": "https://www.unhcr.org/complementary-pathways-guidance/7-travel-documents/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_us_911_202609",
+      "authority": "National 911 Program",
+      "jurisdictions": [
+        "US"
+      ],
+      "categories": [
+        "emergency",
+        "911"
+      ],
+      "url": "https://www.911.gov/calling-911/",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_us_cbp_currency_20260222",
+      "authority": "U.S. Customs and Border Protection",
+      "jurisdictions": [
+        "US"
+      ],
+      "categories": [
+        "customs",
+        "cash_declaration"
+      ],
+      "url": "https://www.help.cbp.gov/s/article/Article-1393?language=en_US",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_us_cbp_traveler_declarations_20260213",
+      "authority": "U.S. Customs and Border Protection",
+      "jurisdictions": [
+        "US"
+      ],
+      "categories": [
+        "customs",
+        "food",
+        "alcohol",
+        "tobacco",
+        "medicine",
+        "cash"
+      ],
+      "url": "https://www.help.cbp.gov/s/article/Article-1909?language=en_US",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_us_vwp_202609",
+      "authority": "U.S. Department of State",
+      "jurisdictions": [
+        "US"
+      ],
+      "categories": [
+        "visa",
+        "ESTA",
+        "visa_waiver"
+      ],
+      "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-09-12",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    },
+    {
+      "sourceId": "src_tr_trade_foreign_vehicle_faq_20261015",
+      "authority": "Republic of Türkiye Ministry of Trade",
+      "jurisdictions": [
+        "TR"
+      ],
+      "categories": [
+        "vehicle",
+        "customs",
+        "temporary_import"
+      ],
+      "url": "https://trade.gov.tr/customs-formalities/frequently-asked-questions/accompanied-vehicles",
+      "verificationStatus": "verified_current",
+      "lastVerified": "2026-10-15",
+      "retrievalMode": "official_web_or_service_page",
+      "publicApiEndpoint": null,
+      "ruleAr": "إذا لم يوجد API رسمي منشور، يعاد التحقق من الصفحة/الخدمة الرسمية نفسها ولا يُختلق endpoint."
+    }
+  ]
+}

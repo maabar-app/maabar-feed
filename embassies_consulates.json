@@ -1,0 +1,1815 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "1.0.0",
+  "datasetId": "mabar_embassies_consulates",
+  "generatedAt": "2026-09-12",
+  "sourceRegistryRequired": "1.11.0",
+  "app": {
+    "nameAr": "مَعبَر",
+    "taglineAr": "اعرف قبل أن تعبر"
+  },
+  "principleAr": "رقم قنصلي قديم أخطر من عدم عرض رقم؛ لا يظهر رقم طوارئ موثوق إلا إذا كان مصدره الرسمي حديثًا.",
+  "safetyPolicy": {
+    "neverGuessMissionPhone": true,
+    "missionExistenceDoesNotEqualCurrentContactVerification": true,
+    "stalePhoneNeverShownAsTrustedEmergencyContact": true,
+    "centralConsularFallbackAllowedWhenOfficialAndCurrent": true,
+    "honoraryConsulateNotAssumedToIssueEmergencyTravelDocuments": true,
+    "localEmergencyServicesComeBeforeConsulateInImmediateDanger": true
+  },
+  "resolver": {
+    "inputKeys": [
+      "travelerCitizenship",
+      "currentCountry",
+      "currentCityOptional",
+      "emergencyType"
+    ],
+    "algorithm": [
+      "1_match_verified_current resident embassy or consulate in currentCountry",
+      "2_if_multiple missions, rank full embassy/consulate general before honorary consulate unless location proximity materially matters",
+      "3_if no verified local contact, return official mission website plus central consular fallback of represented country",
+      "4_if only mission existence is verified, mark contactRefreshRequired=true and do not show stale phone as trusted",
+      "5_if no mission data exists, return needs_live_official_lookup rather than guessing"
+    ],
+    "trustOrder": [
+      "sending_state_current_mission_page",
+      "host_state_current_diplomatic_directory",
+      "sending_state_central_consular_service",
+      "official_mission_site_without_current_contact",
+      "nothing_else"
+    ]
+  },
+  "missions": [
+    {
+      "id": "mission_iq_jo_amman",
+      "representedCountry": "IQ",
+      "hostCountry": "JO",
+      "city": "Amman",
+      "missionType": "embassy",
+      "nameAr": "سفارة جمهورية العراق في عمّان",
+      "contactStatus": "verified_current",
+      "addressAr": "الدوار الأول، جبل عمان، ص.ب 2025، عمان، الأردن",
+      "phones": [
+        "+96264619171",
+        "+96264623175",
+        "+96264623178"
+      ],
+      "email": "ammemb@mofa.gov.iq",
+      "consularEmail": "ammancons@mofa.gov.iq",
+      "website": "https://mofa.gov.iq/amman/",
+      "emergencyPhone": null,
+      "emergencyResolution": "use_verified_mission_contact_then_live_mission_hotline_if_published",
+      "sourceIds": [
+        "src_jo_mfa_resident_embassies_202609"
+      ]
+    },
+    {
+      "id": "mission_jo_iq_baghdad",
+      "representedCountry": "JO",
+      "hostCountry": "IQ",
+      "city": "Baghdad",
+      "missionType": "embassy",
+      "nameAr": "سفارة المملكة الأردنية الهاشمية في بغداد",
+      "contactStatus": "verified_current",
+      "addressAr": "المنطقة الخضراء، مجمع دجلة، فيلا رقم 3، بغداد، العراق",
+      "phones": [
+        "+9647812777667"
+      ],
+      "emergencyPhone": "+9647822099993",
+      "email": "baghdad@fm.gov.jo",
+      "workingHours": "09:00-15:00 Sunday-Thursday",
+      "sourceIds": [
+        "src_jo_mfa_baghdad_contact_202609"
+      ]
+    },
+    {
+      "id": "mission_ae_iq_baghdad",
+      "representedCountry": "AE",
+      "hostCountry": "IQ",
+      "city": "Baghdad",
+      "missionType": "embassy",
+      "nameAr": "سفارة دولة الإمارات العربية المتحدة في بغداد",
+      "contactStatus": "verified_current",
+      "addressAr": "بغداد، المنطقة الدولية، مجمع دجلة، فيلا 1-2",
+      "phones": [
+        "+9647807144444"
+      ],
+      "email": "Baghdademb@mofa.gov.ae",
+      "citizensAffairsPhone": "+97180024",
+      "global24x7Inquiry": "+97180044444",
+      "workingHours": "08:00-15:00",
+      "weekend": [
+        "Friday",
+        "Saturday"
+      ],
+      "sourceIds": [
+        "src_ae_mofa_baghdad_contact_202609"
+      ]
+    },
+    {
+      "id": "mission_sa_iq_baghdad",
+      "representedCountry": "SA",
+      "hostCountry": "IQ",
+      "city": "Baghdad",
+      "missionType": "embassy",
+      "nameAr": "سفارة المملكة العربية السعودية في العراق",
+      "contactStatus": "mission_verified_local_contact_requires_live_refresh",
+      "website": "https://embassies.mofa.gov.sa/sites/iraq/AR/Pages/default.aspx",
+      "centralConsularFallback": "+966920011114",
+      "centralSupportPortal": "https://services.mofa.gov.sa/fanar",
+      "sourceIds": [
+        "src_sa_mofa_iraq_mission_2025",
+        "src_sa_mofa_citizen_support_202608"
+      ]
+    },
+    {
+      "id": "mission_iq_bh_manama",
+      "representedCountry": "IQ",
+      "hostCountry": "BH",
+      "city": "Manama",
+      "missionType": "embassy",
+      "nameAr": "سفارة جمهورية العراق في المنامة",
+      "contactStatus": "mission_exists_contact_refresh_required",
+      "website": "https://mofa.gov.iq/manama/",
+      "sourceIds": [
+        "src_iq_mission_manama_202506"
+      ]
+    },
+    {
+      "id": "mission_iq_sa_riyadh",
+      "representedCountry": "IQ",
+      "hostCountry": "SA",
+      "city": "Riyadh",
+      "missionType": "embassy",
+      "nameAr": "سفارة جمهورية العراق في الرياض",
+      "contactStatus": "mission_exists_contact_refresh_required",
+      "website": "https://mofa.gov.iq/riyadh/",
+      "sourceIds": [
+        "src_iq_mission_riyadh"
+      ]
+    },
+    {
+      "id": "mission_iq_kw_kuwait",
+      "representedCountry": "IQ",
+      "hostCountry": "KW",
+      "city": "Kuwait City",
+      "missionType": "embassy",
+      "nameAr": "سفارة جمهورية العراق في الكويت",
+      "contactStatus": "mission_exists_contact_refresh_required",
+      "website": "https://mofa.gov.iq/kuwait/",
+      "sourceIds": [
+        "src_iq_mission_kuwait_2025"
+      ]
+    },
+    {
+      "id": "mission_iq_ae_abudhabi",
+      "representedCountry": "IQ",
+      "hostCountry": "AE",
+      "city": "Abu Dhabi",
+      "missionType": "embassy",
+      "nameAr": "سفارة جمهورية العراق في أبوظبي",
+      "contactStatus": "mission_exists_contact_refresh_required",
+      "website": "https://mofa.gov.iq/abudhabi/",
+      "sourceIds": [
+        "src_iq_mission_abudhabi_2024"
+      ]
+    },
+    {
+      "id": "mission_iq_qa_doha",
+      "representedCountry": "IQ",
+      "hostCountry": "QA",
+      "city": "Doha",
+      "missionType": "embassy",
+      "nameAr": "سفارة جمهورية العراق في الدوحة",
+      "contactStatus": "mission_exists_contact_refresh_required",
+      "website": "https://mofa.gov.iq/doha/",
+      "sourceIds": [
+        "src_iq_mission_doha"
+      ]
+    },
+    {
+      "id": "mission_iq_om_muscat",
+      "representedCountry": "IQ",
+      "hostCountry": "OM",
+      "city": "Muscat",
+      "missionType": "embassy",
+      "nameAr": "سفارة جمهورية العراق في مسقط",
+      "contactStatus": "mission_exists_contact_refresh_required",
+      "website": "https://mofa.gov.iq/muscat/",
+      "sourceIds": [
+        "src_iq_mission_muscat"
+      ]
+    }
+  ],
+  "centralConsularFallbacks": [
+    {
+      "country": "SA",
+      "service": "citizen_support_abroad",
+      "numbers": [
+        "+966920011114"
+      ],
+      "availability": "24/7 support route",
+      "portal": "https://services.mofa.gov.sa/fanar",
+      "sourceIds": [
+        "src_sa_mofa_citizen_support_202608"
+      ]
+    },
+    {
+      "country": "KW",
+      "service": "consular_contact_center",
+      "numbers": [
+        "+965159",
+        "+96522225504"
+      ],
+      "availability": "24/7",
+      "notesAr": "159 داخل الكويت؛ +965159 من الخارج؛ الرقم الاحتياطي +96522225504.",
+      "sourceIds": [
+        "src_kw_mofa_consular_159"
+      ]
+    },
+    {
+      "country": "QA",
+      "service": "foreign_ministry_operations",
+      "numbers": [
+        "+97440111000",
+        "+97440111140",
+        "+97440111104"
+      ],
+      "availability": "emergency/consular support as published 2026-02-28",
+      "sourceIds": [
+        "src_qa_mofa_citizen_operations_20260228"
+      ]
+    },
+    {
+      "country": "AE",
+      "service": "citizens_affairs_global",
+      "numbers": [
+        "+97180024",
+        "+97180044444"
+      ],
+      "availability": "citizens affairs / 24x7 inquiry",
+      "sourceIds": [
+        "src_ae_mofa_baghdad_contact_202609"
+      ]
+    },
+    {
+      "country": "JO",
+      "service": "mission_emergency_in_iraq",
+      "hostCountry": "IQ",
+      "numbers": [
+        "+9647822099993"
+      ],
+      "availability": "mission emergency line",
+      "sourceIds": [
+        "src_jo_mfa_baghdad_contact_202609"
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "id": "cons_lost_passport",
+      "nameAr": "فقد أو سرقة جواز السفر",
+      "steps": [
+        "اعرض الشرطة المحلية أولًا إذا كانت السرقة أو البلاغ مطلوبًا.",
+        "حلّ أقرب بعثة رسمية لدولة الجنسية.",
+        "اطلب وثيقة سفر طارئة/بديلة وفق تعليمات البعثة.",
+        "أعد فحص التأشيرة والإقامة ومسار العودة لأن الوثيقة الجديدة قد لا ترث أهلية الجواز السابق."
+      ]
+    },
+    {
+      "id": "cons_detention",
+      "nameAr": "توقيف أو احتجاز",
+      "steps": [
+        "اعرض جهة الطوارئ المحلية إذا كان هناك خطر مباشر.",
+        "اعرض البعثة القنصلية الرسمية لدولة الجنسية.",
+        "لا يقدم التطبيق مشورة دفاع قانوني شخصية؛ يعرض الاتصال الرسمي فقط."
+      ]
+    },
+    {
+      "id": "cons_death_or_serious_injury",
+      "nameAr": "وفاة أو إصابة خطرة",
+      "steps": [
+        "خدمات الطوارئ المحلية أولًا.",
+        "السفارة/القنصلية لدولة الجنسية.",
+        "شركة التأمين إن وجدت بعد الاستجابة الطبية/الأمنية.",
+        "لا يبدأ التطبيق ترتيبات نقل أو وثائق دون تعليمات الجهة الرسمية."
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "representedCountry": "IS",
+      "representedCountryNameAr": "آيسلندا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "AZ",
+      "representedCountryNameAr": "أذربيجان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "AM",
+      "representedCountryNameAr": "أرمينيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "AW",
+      "representedCountryNameAr": "أروبا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "AU",
+      "representedCountryNameAr": "أستراليا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "AF",
+      "representedCountryNameAr": "أفغانستان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "AL",
+      "representedCountryNameAr": "ألبانيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "DE",
+      "representedCountryNameAr": "ألمانيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "AQ",
+      "representedCountryNameAr": "أنتاركتيكا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "AG",
+      "representedCountryNameAr": "أنتيغوا وبربودا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "AD",
+      "representedCountryNameAr": "أندورا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "AO",
+      "representedCountryNameAr": "أنغولا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "AI",
+      "representedCountryNameAr": "أنغويلا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "UY",
+      "representedCountryNameAr": "أورغواي",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "UZ",
+      "representedCountryNameAr": "أوزبكستان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "UG",
+      "representedCountryNameAr": "أوغندا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "UA",
+      "representedCountryNameAr": "أوكرانيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "IE",
+      "representedCountryNameAr": "أيرلندا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "ET",
+      "representedCountryNameAr": "إثيوبيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "ER",
+      "representedCountryNameAr": "إريتريا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "ES",
+      "representedCountryNameAr": "إسبانيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "EE",
+      "representedCountryNameAr": "إستونيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "IL",
+      "representedCountryNameAr": "إسرائيل",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SZ",
+      "representedCountryNameAr": "إسواتيني",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "ID",
+      "representedCountryNameAr": "إندونيسيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "IR",
+      "representedCountryNameAr": "إيران",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "IT",
+      "representedCountryNameAr": "إيطاليا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "AR",
+      "representedCountryNameAr": "الأرجنتين",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "JO",
+      "representedCountryNameAr": "الأردن",
+      "verifiedHostCountries": [
+        "IQ"
+      ],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "TF",
+      "representedCountryNameAr": "الأقاليم الجنوبية الفرنسية",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "IO",
+      "representedCountryNameAr": "الإقليم البريطاني في المحيط الهندي",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "EC",
+      "representedCountryNameAr": "الإكوادور",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "AE",
+      "representedCountryNameAr": "الإمارات العربية المتحدة",
+      "verifiedHostCountries": [
+        "IQ"
+      ],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BH",
+      "representedCountryNameAr": "البحرين",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BR",
+      "representedCountryNameAr": "البرازيل",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "PT",
+      "representedCountryNameAr": "البرتغال",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BA",
+      "representedCountryNameAr": "البوسنة والهرسك",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "CZ",
+      "representedCountryNameAr": "التشيك",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "ME",
+      "representedCountryNameAr": "الجبل الأسود",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "DZ",
+      "representedCountryNameAr": "الجزائر",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "DK",
+      "representedCountryNameAr": "الدانمرك",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "CV",
+      "representedCountryNameAr": "الرأس الأخضر",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SV",
+      "representedCountryNameAr": "السلفادور",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SN",
+      "representedCountryNameAr": "السنغال",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SD",
+      "representedCountryNameAr": "السودان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SE",
+      "representedCountryNameAr": "السويد",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "EH",
+      "representedCountryNameAr": "الصحراء الغربية",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SO",
+      "representedCountryNameAr": "الصومال",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "CN",
+      "representedCountryNameAr": "الصين",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "IQ",
+      "representedCountryNameAr": "العراق",
+      "verifiedHostCountries": [
+        "AE",
+        "BH",
+        "JO",
+        "KW",
+        "OM",
+        "QA",
+        "SA"
+      ],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "GA",
+      "representedCountryNameAr": "الغابون",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "VA",
+      "representedCountryNameAr": "الفاتيكان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "PH",
+      "representedCountryNameAr": "الفلبين",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "CM",
+      "representedCountryNameAr": "الكاميرون",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "KW",
+      "representedCountryNameAr": "الكويت",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MA",
+      "representedCountryNameAr": "المغرب",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MX",
+      "representedCountryNameAr": "المكسيك",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SA",
+      "representedCountryNameAr": "المملكة العربية السعودية",
+      "verifiedHostCountries": [
+        "IQ"
+      ],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "GB",
+      "representedCountryNameAr": "المملكة المتحدة",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "NO",
+      "representedCountryNameAr": "النرويج",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "AT",
+      "representedCountryNameAr": "النمسا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "NE",
+      "representedCountryNameAr": "النيجر",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "IN",
+      "representedCountryNameAr": "الهند",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "US",
+      "representedCountryNameAr": "الولايات المتحدة",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "JP",
+      "representedCountryNameAr": "اليابان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "YE",
+      "representedCountryNameAr": "اليمن",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "GR",
+      "representedCountryNameAr": "اليونان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "PG",
+      "representedCountryNameAr": "بابوا غينيا الجديدة",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "PY",
+      "representedCountryNameAr": "باراغواي",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "PK",
+      "representedCountryNameAr": "باكستان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "PW",
+      "representedCountryNameAr": "بالاو",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BB",
+      "representedCountryNameAr": "بربادوس",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BM",
+      "representedCountryNameAr": "برمودا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BN",
+      "representedCountryNameAr": "بروناي",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BE",
+      "representedCountryNameAr": "بلجيكا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BG",
+      "representedCountryNameAr": "بلغاريا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BZ",
+      "representedCountryNameAr": "بليز",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BD",
+      "representedCountryNameAr": "بنغلاديش",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "PA",
+      "representedCountryNameAr": "بنما",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BJ",
+      "representedCountryNameAr": "بنين",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BT",
+      "representedCountryNameAr": "بوتان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BW",
+      "representedCountryNameAr": "بوتسوانا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "PR",
+      "representedCountryNameAr": "بورتوريكو",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BF",
+      "representedCountryNameAr": "بوركينا فاسو",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BI",
+      "representedCountryNameAr": "بوروندي",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "PL",
+      "representedCountryNameAr": "بولندا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BO",
+      "representedCountryNameAr": "بوليفيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "PF",
+      "representedCountryNameAr": "بولينيزيا الفرنسية",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "PE",
+      "representedCountryNameAr": "بيرو",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BY",
+      "representedCountryNameAr": "بيلاروس",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "TH",
+      "representedCountryNameAr": "تايلاند",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "TW",
+      "representedCountryNameAr": "تايوان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "TM",
+      "representedCountryNameAr": "تركمانستان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "TR",
+      "representedCountryNameAr": "تركيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "TT",
+      "representedCountryNameAr": "ترينيداد وتوباغو",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "TD",
+      "representedCountryNameAr": "تشاد",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "CL",
+      "representedCountryNameAr": "تشيلي",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "TZ",
+      "representedCountryNameAr": "تنزانيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "TG",
+      "representedCountryNameAr": "توغو",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "TV",
+      "representedCountryNameAr": "توفالو",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "TK",
+      "representedCountryNameAr": "توكيلاو",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "TN",
+      "representedCountryNameAr": "تونس",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "TO",
+      "representedCountryNameAr": "تونغا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "TL",
+      "representedCountryNameAr": "تيمور الشرقية",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "JM",
+      "representedCountryNameAr": "جامايكا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "GI",
+      "representedCountryNameAr": "جبل طارق",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "AX",
+      "representedCountryNameAr": "جزر آلاند",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BS",
+      "representedCountryNameAr": "جزر البهاما",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "KM",
+      "representedCountryNameAr": "جزر القمر",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MQ",
+      "representedCountryNameAr": "جزر المارتينيك",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MV",
+      "representedCountryNameAr": "جزر المالديف",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "UM",
+      "representedCountryNameAr": "جزر الولايات المتحدة النائية",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "PN",
+      "representedCountryNameAr": "جزر بيتكيرن",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "TC",
+      "representedCountryNameAr": "جزر توركس وكايكوس",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SB",
+      "representedCountryNameAr": "جزر سليمان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "FO",
+      "representedCountryNameAr": "جزر فارو",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "FK",
+      "representedCountryNameAr": "جزر فوكلاند",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "VI",
+      "representedCountryNameAr": "جزر فيرجن الأمريكية",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "VG",
+      "representedCountryNameAr": "جزر فيرجن البريطانية",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "KY",
+      "representedCountryNameAr": "جزر كايمان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "CK",
+      "representedCountryNameAr": "جزر كوك",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "CC",
+      "representedCountryNameAr": "جزر كوكوس (كيلينغ)",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MH",
+      "representedCountryNameAr": "جزر مارشال",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MP",
+      "representedCountryNameAr": "جزر ماريانا الشمالية",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "WF",
+      "representedCountryNameAr": "جزر والس وفوتونا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BV",
+      "representedCountryNameAr": "جزيرة بوفيه",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "CX",
+      "representedCountryNameAr": "جزيرة كريسماس",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "IM",
+      "representedCountryNameAr": "جزيرة مان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "NF",
+      "representedCountryNameAr": "جزيرة نورفولك",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "HM",
+      "representedCountryNameAr": "جزيرة هيرد وجزر ماكدونالد",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "CF",
+      "representedCountryNameAr": "جمهورية أفريقيا الوسطى",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "DO",
+      "representedCountryNameAr": "جمهورية الدومينيكان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "CG",
+      "representedCountryNameAr": "جمهورية الكونغو",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "CD",
+      "representedCountryNameAr": "جمهورية الكونغو الديمقراطية",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "ZA",
+      "representedCountryNameAr": "جنوب أفريقيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SS",
+      "representedCountryNameAr": "جنوب السودان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "GE",
+      "representedCountryNameAr": "جورجيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "GS",
+      "representedCountryNameAr": "جورجيا الجنوبية وجزر ساندويتش الجنوبية",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "DJ",
+      "representedCountryNameAr": "جيبوتي",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "JE",
+      "representedCountryNameAr": "جيرسي",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "DM",
+      "representedCountryNameAr": "دومينيكا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "RW",
+      "representedCountryNameAr": "رواندا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "RU",
+      "representedCountryNameAr": "روسيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "RO",
+      "representedCountryNameAr": "رومانيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "RE",
+      "representedCountryNameAr": "روينيون",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "ZM",
+      "representedCountryNameAr": "زامبيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "ZW",
+      "representedCountryNameAr": "زيمبابوي",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "CI",
+      "representedCountryNameAr": "ساحل العاج",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "WS",
+      "representedCountryNameAr": "ساموا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "AS",
+      "representedCountryNameAr": "ساموا الأمريكية",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BL",
+      "representedCountryNameAr": "سان بارتليمي",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "PM",
+      "representedCountryNameAr": "سان بيير ومكويلون",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MF",
+      "representedCountryNameAr": "سان مارتن",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SM",
+      "representedCountryNameAr": "سان مارينو",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "VC",
+      "representedCountryNameAr": "سانت فنسنت وجزر غرينادين",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "KN",
+      "representedCountryNameAr": "سانت كيتس ونيفيس",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "LC",
+      "representedCountryNameAr": "سانت لوسيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SX",
+      "representedCountryNameAr": "سانت مارتن",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SH",
+      "representedCountryNameAr": "سانت هيلينا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "ST",
+      "representedCountryNameAr": "ساو تومي وبرينسيبي",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "LK",
+      "representedCountryNameAr": "سريلانكا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SJ",
+      "representedCountryNameAr": "سفالبارد وجان ماين",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SK",
+      "representedCountryNameAr": "سلوفاكيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SI",
+      "representedCountryNameAr": "سلوفينيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SG",
+      "representedCountryNameAr": "سنغافورة",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SY",
+      "representedCountryNameAr": "سوريا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SR",
+      "representedCountryNameAr": "سورينام",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "CH",
+      "representedCountryNameAr": "سويسرا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SL",
+      "representedCountryNameAr": "سيراليون",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "SC",
+      "representedCountryNameAr": "سيشل",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "RS",
+      "representedCountryNameAr": "صربيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "TJ",
+      "representedCountryNameAr": "طاجيكستان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "OM",
+      "representedCountryNameAr": "عُمان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "GM",
+      "representedCountryNameAr": "غامبيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "GH",
+      "representedCountryNameAr": "غانا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "GD",
+      "representedCountryNameAr": "غرينادا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "GL",
+      "representedCountryNameAr": "غرينلاند",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "GT",
+      "representedCountryNameAr": "غواتيمالا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "GP",
+      "representedCountryNameAr": "غوادلوب",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "GU",
+      "representedCountryNameAr": "غوام",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "GF",
+      "representedCountryNameAr": "غويانا الفرنسية",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "GY",
+      "representedCountryNameAr": "غيانا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "GG",
+      "representedCountryNameAr": "غيرنزي",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "GN",
+      "representedCountryNameAr": "غينيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "GQ",
+      "representedCountryNameAr": "غينيا الاستوائية",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "GW",
+      "representedCountryNameAr": "غينيا بيساو",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "VU",
+      "representedCountryNameAr": "فانواتو",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "FR",
+      "representedCountryNameAr": "فرنسا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "PS",
+      "representedCountryNameAr": "فلسطين",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "VE",
+      "representedCountryNameAr": "فنزويلا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "FI",
+      "representedCountryNameAr": "فنلندا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "VN",
+      "representedCountryNameAr": "فيتنام",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "FJ",
+      "representedCountryNameAr": "فيجي",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "CY",
+      "representedCountryNameAr": "قبرص",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "QA",
+      "representedCountryNameAr": "قطر",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "KG",
+      "representedCountryNameAr": "قيرغيزستان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "KZ",
+      "representedCountryNameAr": "كازاخستان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "NC",
+      "representedCountryNameAr": "كاليدونيا الجديدة",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "HR",
+      "representedCountryNameAr": "كرواتيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "KH",
+      "representedCountryNameAr": "كمبوديا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "CA",
+      "representedCountryNameAr": "كندا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "CU",
+      "representedCountryNameAr": "كوبا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "CW",
+      "representedCountryNameAr": "كوراساو",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "KR",
+      "representedCountryNameAr": "كوريا الجنوبية",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "KP",
+      "representedCountryNameAr": "كوريا الشمالية",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "CR",
+      "representedCountryNameAr": "كوستاريكا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "XK",
+      "representedCountryNameAr": "كوسوفو",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "CO",
+      "representedCountryNameAr": "كولومبيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "KI",
+      "representedCountryNameAr": "كيريباتي",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "KE",
+      "representedCountryNameAr": "كينيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "LV",
+      "representedCountryNameAr": "لاتفيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "LA",
+      "representedCountryNameAr": "لاوس",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "LB",
+      "representedCountryNameAr": "لبنان",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "LU",
+      "representedCountryNameAr": "لوكسمبورغ",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "LY",
+      "representedCountryNameAr": "ليبيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "LR",
+      "representedCountryNameAr": "ليبيريا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "LT",
+      "representedCountryNameAr": "ليتوانيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "LI",
+      "representedCountryNameAr": "ليختنشتاين",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "LS",
+      "representedCountryNameAr": "ليسوتو",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MT",
+      "representedCountryNameAr": "مالطا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "ML",
+      "representedCountryNameAr": "مالي",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MY",
+      "representedCountryNameAr": "ماليزيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "YT",
+      "representedCountryNameAr": "مايوت",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MG",
+      "representedCountryNameAr": "مدغشقر",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "EG",
+      "representedCountryNameAr": "مصر",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MK",
+      "representedCountryNameAr": "مقدونيا الشمالية",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MW",
+      "representedCountryNameAr": "ملاوي",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MO",
+      "representedCountryNameAr": "منطقة ماكاو الإدارية الخاصة",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MN",
+      "representedCountryNameAr": "منغوليا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MR",
+      "representedCountryNameAr": "موريتانيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MU",
+      "representedCountryNameAr": "موريشيوس",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MZ",
+      "representedCountryNameAr": "موزمبيق",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MD",
+      "representedCountryNameAr": "مولدوفا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MC",
+      "representedCountryNameAr": "موناكو",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MS",
+      "representedCountryNameAr": "مونتسرات",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "MM",
+      "representedCountryNameAr": "ميانمار",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "FM",
+      "representedCountryNameAr": "ميكرونيزيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "NA",
+      "representedCountryNameAr": "ناميبيا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "NR",
+      "representedCountryNameAr": "ناورو",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "NP",
+      "representedCountryNameAr": "نيبال",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "NG",
+      "representedCountryNameAr": "نيجيريا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "NI",
+      "representedCountryNameAr": "نيكاراغوا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "NZ",
+      "representedCountryNameAr": "نيوزيلندا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "NU",
+      "representedCountryNameAr": "نيوي",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "HT",
+      "representedCountryNameAr": "هايتي",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "HN",
+      "representedCountryNameAr": "هندوراس",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "HU",
+      "representedCountryNameAr": "هنغاريا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "NL",
+      "representedCountryNameAr": "هولندا",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "BQ",
+      "representedCountryNameAr": "هولندا الكاريبية",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    },
+    {
+      "representedCountry": "HK",
+      "representedCountryNameAr": "هونغ كونغ الصينية (منطقة إدارية خاصة)",
+      "verifiedHostCountries": [],
+      "defaultForOtherHosts": "needs_live_official_lookup"
+    }
+  ]
+}

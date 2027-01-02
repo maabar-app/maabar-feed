@@ -1,0 +1,2363 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2.0.0",
+  "datasetId": "mabar_emergency_contacts",
+  "generatedAt": "2026-09-12",
+  "sourceRegistryRequired": "2.0.0",
+  "requiresDatasets": {
+    "embassiesConsulates": "embassies_consulates.json (to be created)",
+    "legalRoutes": "legal_routes.json",
+    "residencyRules": "residency_exit_return_rules.json",
+    "travelDocuments": "travel_documents.json",
+    "feesCosts": "fees_costs.json"
+  },
+  "app": {
+    "nameAr": "مَعبَر",
+    "taglineAr": "اعرف قبل أن تعبر"
+  },
+  "purposeAr": "توفير أرقام الطوارئ الرسمية وسير عمل إرشادي سريع للمسافر وفق الدولة والمشكلة، مع فصل الطوارئ الفورية عن المشكلات القنصلية والقانونية.",
+  "safetyPolicy": {
+    "immediateDangerShowsEmergencyNumberFirst": true,
+    "neverGuessEmergencyNumber": true,
+    "neverReplaceEmergencyServicesWithConsulate": true,
+    "consulateResolverUsesSeparateEmbassyDataset": true,
+    "noDocumentImageUpload": true,
+    "staleContactBlocksTrustBadge": true,
+    "liveRefreshRecommendedForEmergencyPage": true
+  },
+  "countryCoverage": [
+    {
+      "countryCode": "IS",
+      "nameAr": "آيسلندا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "AZ",
+      "nameAr": "أذربيجان",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "AM",
+      "nameAr": "أرمينيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "AW",
+      "nameAr": "أروبا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "AU",
+      "nameAr": "أستراليا",
+      "status": "verified_national_emergency_contacts",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "AF",
+      "nameAr": "أفغانستان",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "AL",
+      "nameAr": "ألبانيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "DE",
+      "nameAr": "ألمانيا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "AQ",
+      "nameAr": "أنتاركتيكا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "AG",
+      "nameAr": "أنتيغوا وبربودا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "AD",
+      "nameAr": "أندورا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "AO",
+      "nameAr": "أنغولا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "AI",
+      "nameAr": "أنغويلا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "UY",
+      "nameAr": "أورغواي",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "UZ",
+      "nameAr": "أوزبكستان",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "UG",
+      "nameAr": "أوغندا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "UA",
+      "nameAr": "أوكرانيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "IE",
+      "nameAr": "أيرلندا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "ET",
+      "nameAr": "إثيوبيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "ER",
+      "nameAr": "إريتريا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "ES",
+      "nameAr": "إسبانيا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "EE",
+      "nameAr": "إستونيا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "IL",
+      "nameAr": "إسرائيل",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SZ",
+      "nameAr": "إسواتيني",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "ID",
+      "nameAr": "إندونيسيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "IR",
+      "nameAr": "إيران",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "IT",
+      "nameAr": "إيطاليا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "AR",
+      "nameAr": "الأرجنتين",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "JO",
+      "nameAr": "الأردن",
+      "status": "verified_national_emergency_contacts",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "TF",
+      "nameAr": "الأقاليم الجنوبية الفرنسية",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "IO",
+      "nameAr": "الإقليم البريطاني في المحيط الهندي",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "EC",
+      "nameAr": "الإكوادور",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "AE",
+      "nameAr": "الإمارات العربية المتحدة",
+      "status": "verified_national_emergency_contacts",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BH",
+      "nameAr": "البحرين",
+      "status": "verified_national_emergency_contacts",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BR",
+      "nameAr": "البرازيل",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "PT",
+      "nameAr": "البرتغال",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BA",
+      "nameAr": "البوسنة والهرسك",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "CZ",
+      "nameAr": "التشيك",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "ME",
+      "nameAr": "الجبل الأسود",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "DZ",
+      "nameAr": "الجزائر",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "DK",
+      "nameAr": "الدانمرك",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "CV",
+      "nameAr": "الرأس الأخضر",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SV",
+      "nameAr": "السلفادور",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SN",
+      "nameAr": "السنغال",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SD",
+      "nameAr": "السودان",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SE",
+      "nameAr": "السويد",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "EH",
+      "nameAr": "الصحراء الغربية",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SO",
+      "nameAr": "الصومال",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "CN",
+      "nameAr": "الصين",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "IQ",
+      "nameAr": "العراق",
+      "status": "verified_national_emergency_contacts",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "GA",
+      "nameAr": "الغابون",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "VA",
+      "nameAr": "الفاتيكان",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "PH",
+      "nameAr": "الفلبين",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "CM",
+      "nameAr": "الكاميرون",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "KW",
+      "nameAr": "الكويت",
+      "status": "verified_national_emergency_contacts",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MA",
+      "nameAr": "المغرب",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MX",
+      "nameAr": "المكسيك",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SA",
+      "nameAr": "المملكة العربية السعودية",
+      "status": "verified_national_emergency_contacts",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "GB",
+      "nameAr": "المملكة المتحدة",
+      "status": "verified_national_emergency_contacts",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "NO",
+      "nameAr": "النرويج",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "AT",
+      "nameAr": "النمسا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "NE",
+      "nameAr": "النيجر",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "IN",
+      "nameAr": "الهند",
+      "status": "verified_national_emergency_contacts",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "US",
+      "nameAr": "الولايات المتحدة",
+      "status": "verified_national_emergency_contacts",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "JP",
+      "nameAr": "اليابان",
+      "status": "verified_national_emergency_contacts",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "YE",
+      "nameAr": "اليمن",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "GR",
+      "nameAr": "اليونان",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "PG",
+      "nameAr": "بابوا غينيا الجديدة",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "PY",
+      "nameAr": "باراغواي",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "PK",
+      "nameAr": "باكستان",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "PW",
+      "nameAr": "بالاو",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BB",
+      "nameAr": "بربادوس",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BM",
+      "nameAr": "برمودا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BN",
+      "nameAr": "بروناي",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BE",
+      "nameAr": "بلجيكا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BG",
+      "nameAr": "بلغاريا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BZ",
+      "nameAr": "بليز",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BD",
+      "nameAr": "بنغلاديش",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "PA",
+      "nameAr": "بنما",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BJ",
+      "nameAr": "بنين",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BT",
+      "nameAr": "بوتان",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BW",
+      "nameAr": "بوتسوانا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "PR",
+      "nameAr": "بورتوريكو",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BF",
+      "nameAr": "بوركينا فاسو",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BI",
+      "nameAr": "بوروندي",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "PL",
+      "nameAr": "بولندا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BO",
+      "nameAr": "بوليفيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "PF",
+      "nameAr": "بولينيزيا الفرنسية",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "PE",
+      "nameAr": "بيرو",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BY",
+      "nameAr": "بيلاروس",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "TH",
+      "nameAr": "تايلاند",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "TW",
+      "nameAr": "تايوان",
+      "status": "partial_verified_national_emergency_contacts",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "TM",
+      "nameAr": "تركمانستان",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "TR",
+      "nameAr": "تركيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "TT",
+      "nameAr": "ترينيداد وتوباغو",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "TD",
+      "nameAr": "تشاد",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "CL",
+      "nameAr": "تشيلي",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "TZ",
+      "nameAr": "تنزانيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "TG",
+      "nameAr": "توغو",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "TV",
+      "nameAr": "توفالو",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "TK",
+      "nameAr": "توكيلاو",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "TN",
+      "nameAr": "تونس",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "TO",
+      "nameAr": "تونغا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "TL",
+      "nameAr": "تيمور الشرقية",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "JM",
+      "nameAr": "جامايكا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "GI",
+      "nameAr": "جبل طارق",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "AX",
+      "nameAr": "جزر آلاند",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BS",
+      "nameAr": "جزر البهاما",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "KM",
+      "nameAr": "جزر القمر",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MQ",
+      "nameAr": "جزر المارتينيك",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MV",
+      "nameAr": "جزر المالديف",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "UM",
+      "nameAr": "جزر الولايات المتحدة النائية",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "PN",
+      "nameAr": "جزر بيتكيرن",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "TC",
+      "nameAr": "جزر توركس وكايكوس",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SB",
+      "nameAr": "جزر سليمان",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "FO",
+      "nameAr": "جزر فارو",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "FK",
+      "nameAr": "جزر فوكلاند",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "VI",
+      "nameAr": "جزر فيرجن الأمريكية",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "VG",
+      "nameAr": "جزر فيرجن البريطانية",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "KY",
+      "nameAr": "جزر كايمان",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "CK",
+      "nameAr": "جزر كوك",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "CC",
+      "nameAr": "جزر كوكوس (كيلينغ)",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MH",
+      "nameAr": "جزر مارشال",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MP",
+      "nameAr": "جزر ماريانا الشمالية",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "WF",
+      "nameAr": "جزر والس وفوتونا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BV",
+      "nameAr": "جزيرة بوفيه",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "CX",
+      "nameAr": "جزيرة كريسماس",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "IM",
+      "nameAr": "جزيرة مان",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "NF",
+      "nameAr": "جزيرة نورفولك",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "HM",
+      "nameAr": "جزيرة هيرد وجزر ماكدونالد",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "CF",
+      "nameAr": "جمهورية أفريقيا الوسطى",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "DO",
+      "nameAr": "جمهورية الدومينيكان",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "CG",
+      "nameAr": "جمهورية الكونغو",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "CD",
+      "nameAr": "جمهورية الكونغو الديمقراطية",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "ZA",
+      "nameAr": "جنوب أفريقيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SS",
+      "nameAr": "جنوب السودان",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "GE",
+      "nameAr": "جورجيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "GS",
+      "nameAr": "جورجيا الجنوبية وجزر ساندويتش الجنوبية",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "DJ",
+      "nameAr": "جيبوتي",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "JE",
+      "nameAr": "جيرسي",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "DM",
+      "nameAr": "دومينيكا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "RW",
+      "nameAr": "رواندا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "RU",
+      "nameAr": "روسيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "RO",
+      "nameAr": "رومانيا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "RE",
+      "nameAr": "روينيون",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "ZM",
+      "nameAr": "زامبيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "ZW",
+      "nameAr": "زيمبابوي",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "CI",
+      "nameAr": "ساحل العاج",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "WS",
+      "nameAr": "ساموا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "AS",
+      "nameAr": "ساموا الأمريكية",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BL",
+      "nameAr": "سان بارتليمي",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "PM",
+      "nameAr": "سان بيير ومكويلون",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MF",
+      "nameAr": "سان مارتن",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SM",
+      "nameAr": "سان مارينو",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "VC",
+      "nameAr": "سانت فنسنت وجزر غرينادين",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "KN",
+      "nameAr": "سانت كيتس ونيفيس",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "LC",
+      "nameAr": "سانت لوسيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SX",
+      "nameAr": "سانت مارتن",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SH",
+      "nameAr": "سانت هيلينا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "ST",
+      "nameAr": "ساو تومي وبرينسيبي",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "LK",
+      "nameAr": "سريلانكا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SJ",
+      "nameAr": "سفالبارد وجان ماين",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SK",
+      "nameAr": "سلوفاكيا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SI",
+      "nameAr": "سلوفينيا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SG",
+      "nameAr": "سنغافورة",
+      "status": "verified_national_emergency_contacts",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SY",
+      "nameAr": "سوريا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SR",
+      "nameAr": "سورينام",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "CH",
+      "nameAr": "سويسرا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SL",
+      "nameAr": "سيراليون",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "SC",
+      "nameAr": "سيشل",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "RS",
+      "nameAr": "صربيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "TJ",
+      "nameAr": "طاجيكستان",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "OM",
+      "nameAr": "عُمان",
+      "status": "verified_national_emergency_contacts",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "GM",
+      "nameAr": "غامبيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "GH",
+      "nameAr": "غانا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "GD",
+      "nameAr": "غرينادا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "GL",
+      "nameAr": "غرينلاند",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "GT",
+      "nameAr": "غواتيمالا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "GP",
+      "nameAr": "غوادلوب",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "GU",
+      "nameAr": "غوام",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "GF",
+      "nameAr": "غويانا الفرنسية",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "GY",
+      "nameAr": "غيانا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "GG",
+      "nameAr": "غيرنزي",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "GN",
+      "nameAr": "غينيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "GQ",
+      "nameAr": "غينيا الاستوائية",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "GW",
+      "nameAr": "غينيا بيساو",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "VU",
+      "nameAr": "فانواتو",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "FR",
+      "nameAr": "فرنسا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "PS",
+      "nameAr": "فلسطين",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "VE",
+      "nameAr": "فنزويلا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "FI",
+      "nameAr": "فنلندا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "VN",
+      "nameAr": "فيتنام",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "FJ",
+      "nameAr": "فيجي",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "CY",
+      "nameAr": "قبرص",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "QA",
+      "nameAr": "قطر",
+      "status": "verified_national_emergency_contacts",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "KG",
+      "nameAr": "قيرغيزستان",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "KZ",
+      "nameAr": "كازاخستان",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "NC",
+      "nameAr": "كاليدونيا الجديدة",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "HR",
+      "nameAr": "كرواتيا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "KH",
+      "nameAr": "كمبوديا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "CA",
+      "nameAr": "كندا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "CU",
+      "nameAr": "كوبا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "CW",
+      "nameAr": "كوراساو",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "KR",
+      "nameAr": "كوريا الجنوبية",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "KP",
+      "nameAr": "كوريا الشمالية",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "CR",
+      "nameAr": "كوستاريكا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "XK",
+      "nameAr": "كوسوفو",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "CO",
+      "nameAr": "كولومبيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "KI",
+      "nameAr": "كيريباتي",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "KE",
+      "nameAr": "كينيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "LV",
+      "nameAr": "لاتفيا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "LA",
+      "nameAr": "لاوس",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "LB",
+      "nameAr": "لبنان",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "LU",
+      "nameAr": "لوكسمبورغ",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "LY",
+      "nameAr": "ليبيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "LR",
+      "nameAr": "ليبيريا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "LT",
+      "nameAr": "ليتوانيا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "LI",
+      "nameAr": "ليختنشتاين",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "LS",
+      "nameAr": "ليسوتو",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MT",
+      "nameAr": "مالطا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "ML",
+      "nameAr": "مالي",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MY",
+      "nameAr": "ماليزيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "YT",
+      "nameAr": "مايوت",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MG",
+      "nameAr": "مدغشقر",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "EG",
+      "nameAr": "مصر",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MK",
+      "nameAr": "مقدونيا الشمالية",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MW",
+      "nameAr": "ملاوي",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MO",
+      "nameAr": "منطقة ماكاو الإدارية الخاصة",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MN",
+      "nameAr": "منغوليا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MR",
+      "nameAr": "موريتانيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MU",
+      "nameAr": "موريشيوس",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MZ",
+      "nameAr": "موزمبيق",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MD",
+      "nameAr": "مولدوفا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MC",
+      "nameAr": "موناكو",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MS",
+      "nameAr": "مونتسرات",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "MM",
+      "nameAr": "ميانمار",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "FM",
+      "nameAr": "ميكرونيزيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "NA",
+      "nameAr": "ناميبيا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "NR",
+      "nameAr": "ناورو",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "NP",
+      "nameAr": "نيبال",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "NG",
+      "nameAr": "نيجيريا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "NI",
+      "nameAr": "نيكاراغوا",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "NZ",
+      "nameAr": "نيوزيلندا",
+      "status": "verified_national_emergency_contacts",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "NU",
+      "nameAr": "نيوي",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "HT",
+      "nameAr": "هايتي",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "HN",
+      "nameAr": "هندوراس",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "HU",
+      "nameAr": "هنغاريا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "NL",
+      "nameAr": "هولندا",
+      "status": "verified_eu_112_regional_emergency_number_national_specialised_numbers_pending",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "BQ",
+      "nameAr": "هولندا الكاريبية",
+      "status": "safe_fallback_no_verified_national_emergency_numbers_yet",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    },
+    {
+      "countryCode": "HK",
+      "nameAr": "هونغ كونغ الصينية (منطقة إدارية خاصة)",
+      "status": "verified_national_emergency_contacts",
+      "defaultWhenEmergencyNumberUnknown": "do_not_guess_use_verified_live_lookup"
+    }
+  ],
+  "countryContacts": [
+    {
+      "country": "SA",
+      "primaryEmergency": [
+        {
+          "service": "unified_emergency",
+          "number": "911",
+          "availability": "regional/unified service",
+          "priority": 1
+        },
+        {
+          "service": "police",
+          "number": "999",
+          "priority": 2
+        },
+        {
+          "service": "ambulance",
+          "number": "997",
+          "priority": 2
+        },
+        {
+          "service": "civil_defence_fire",
+          "number": "998",
+          "priority": 2
+        }
+      ],
+      "specialized": [
+        {
+          "service": "traffic_accidents",
+          "number": "993"
+        },
+        {
+          "service": "highway_security",
+          "number": "996"
+        },
+        {
+          "service": "passports",
+          "number": "992"
+        },
+        {
+          "service": "customs",
+          "number": "1918"
+        },
+        {
+          "service": "insured_vehicle_accidents_najm",
+          "number": "920000560"
+        },
+        {
+          "service": "health_ministry",
+          "number": "937"
+        },
+        {
+          "service": "border_guard_coast_guard",
+          "number": "994"
+        },
+        {
+          "service": "emergency_without_sim",
+          "number": "112"
+        }
+      ],
+      "sourceIds": [
+        "src_sa_my_gov_emergency_2026"
+      ]
+    },
+    {
+      "country": "BH",
+      "primaryEmergency": [
+        {
+          "service": "unified_police_ambulance_fire",
+          "number": "999",
+          "free": true,
+          "priority": 1
+        }
+      ],
+      "specialized": [
+        {
+          "service": "police_hotline",
+          "number": "80008008"
+        },
+        {
+          "service": "criminal_information_and_economic_electronic_security",
+          "number": "992"
+        }
+      ],
+      "sourceIds": [
+        "src_bh_emergency_999_2025"
+      ]
+    },
+    {
+      "country": "KW",
+      "primaryEmergency": [
+        {
+          "service": "unified_police_ambulance_fire",
+          "number": "112",
+          "priority": 1
+        }
+      ],
+      "specialized": [
+        {
+          "service": "civil_defence",
+          "number": "1804000"
+        },
+        {
+          "service": "cybercrime",
+          "number": "97283939"
+        },
+        {
+          "service": "coast_guard",
+          "number": "1880888"
+        },
+        {
+          "service": "residency_affairs",
+          "numbers": [
+            "25582960",
+            "25582961",
+            "97288200",
+            "97288211"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "src_kw_moi_emergency_112_2026"
+      ]
+    },
+    {
+      "country": "QA",
+      "primaryEmergency": [
+        {
+          "service": "unified_police_ambulance_civil_defence",
+          "number": "999",
+          "hours": "24/7",
+          "priority": 1
+        }
+      ],
+      "specialized": [
+        {
+          "service": "deaf_emergency",
+          "number": "992"
+        }
+      ],
+      "languagesNotedByOfficialSource": [
+        "Arabic",
+        "English",
+        "French",
+        "Chinese",
+        "Filipino",
+        "Urdu",
+        "Persian",
+        "Pakistani/Pashto-related operator coverage as listed",
+        "Bengali"
+      ],
+      "sourceIds": [
+        "src_qa_moi_ncc_emergency_2026"
+      ]
+    },
+    {
+      "country": "AE",
+      "primaryEmergency": [
+        {
+          "service": "police",
+          "number": "999",
+          "priority": 1
+        },
+        {
+          "service": "ambulance",
+          "number": "998",
+          "priority": 1
+        },
+        {
+          "service": "civil_defence_fire",
+          "number": "997",
+          "priority": 1
+        }
+      ],
+      "sourceIds": [
+        "src_ae_official_emergency_2026"
+      ]
+    },
+    {
+      "country": "OM",
+      "primaryEmergency": [
+        {
+          "service": "unified_emergency",
+          "number": "9999",
+          "priority": 1
+        }
+      ],
+      "sourceIds": [
+        "src_om_gov_emergency_2026"
+      ]
+    },
+    {
+      "country": "IQ",
+      "primaryEmergency": [
+        {
+          "service": "unified_emergency_response",
+          "number": "911",
+          "hours": "24/7",
+          "priority": 1
+        }
+      ],
+      "legacyNumbersIntegratedInto911": [
+        {
+          "service": "police_rescue",
+          "number": "104"
+        },
+        {
+          "service": "fire",
+          "number": "115"
+        },
+        {
+          "service": "joint_operations",
+          "number": "130"
+        },
+        {
+          "service": "family_child_protection",
+          "number": "139"
+        },
+        {
+          "service": "federal_intelligence",
+          "number": "144"
+        }
+      ],
+      "engineBehavior": {
+        "preferUnified911": true
+      },
+      "sourceIds": [
+        "src_iq_ur_911_2026"
+      ]
+    },
+    {
+      "country": "JO",
+      "primaryEmergency": [
+        {
+          "service": "unified_emergency",
+          "number": "911",
+          "priority": 1
+        }
+      ],
+      "specialized": [
+        {
+          "service": "deaf_hard_of_hearing",
+          "number": "114"
+        }
+      ],
+      "sourceIds": [
+        "src_jo_psd_emergency_911_2026"
+      ]
+    },
+    {
+      "country": "GB",
+      "primaryEmergency": [
+        {
+          "service": "unified_emergency",
+          "number": "999",
+          "free": true,
+          "priority": 1
+        },
+        {
+          "service": "unified_emergency_alternative",
+          "number": "112",
+          "free": true,
+          "priority": 1
+        }
+      ],
+      "specialized": [
+        {
+          "service": "police_non_emergency",
+          "number": "101",
+          "free": true
+        }
+      ],
+      "sourceIds": [
+        "src_gb_999_112_20250401"
+      ]
+    },
+    {
+      "country": "US",
+      "primaryEmergency": [
+        {
+          "service": "unified_police_fire_ambulance",
+          "number": "911",
+          "priority": 1
+        }
+      ],
+      "sourceIds": [
+        "src_us_911_202609"
+      ]
+    },
+    {
+      "country": "AU",
+      "primaryEmergency": [
+        {
+          "service": "unified_police_fire_ambulance",
+          "number": "000",
+          "priority": 1
+        },
+        {
+          "service": "mobile_emergency_alternative",
+          "number": "112",
+          "priority": 2,
+          "notesAr": "يعمل من الهواتف المحمولة كرقم طوارئ بديل."
+        }
+      ],
+      "specialized": [
+        {
+          "service": "text_telephone_emergency",
+          "number": "106",
+          "accessibility": "TTY"
+        }
+      ],
+      "sourceIds": [
+        "src_au_emergency_202609"
+      ]
+    },
+    {
+      "country": "NZ",
+      "primaryEmergency": [
+        {
+          "service": "unified_police_fire_ambulance",
+          "number": "111",
+          "priority": 1,
+          "free": true
+        }
+      ],
+      "specialized": [
+        {
+          "service": "police_non_emergency",
+          "number": "105"
+        }
+      ],
+      "sourceIds": [
+        "src_nz_emergency_111_202609"
+      ]
+    },
+    {
+      "country": "JP",
+      "primaryEmergency": [
+        {
+          "service": "police",
+          "number": "110",
+          "priority": 1
+        },
+        {
+          "service": "fire_ambulance",
+          "number": "119",
+          "priority": 1
+        }
+      ],
+      "specialized": [
+        {
+          "service": "japan_visitor_hotline_domestic",
+          "number": "050-3816-2787",
+          "hours": "24/7"
+        },
+        {
+          "service": "japan_visitor_hotline_from_overseas",
+          "number": "+81-50-3816-2787",
+          "hours": "24/7",
+          "languages": [
+            "English",
+            "Chinese",
+            "Korean"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "src_jp_visitor_hotline_202609"
+      ]
+    },
+    {
+      "country": "SG",
+      "primaryEmergency": [
+        {
+          "service": "police",
+          "number": "999",
+          "priority": 1
+        },
+        {
+          "service": "fire_rescue_emergency_ambulance",
+          "number": "995",
+          "priority": 1
+        }
+      ],
+      "specialized": [
+        {
+          "service": "police_emergency_sms_when_unsafe_or_unable_to_speak",
+          "number": "70999"
+        },
+        {
+          "service": "scdf_emergency_sms_for_deaf_hard_of_hearing_speech_impaired",
+          "number": "70995"
+        }
+      ],
+      "sourceIds": [
+        "src_sg_police_emergency_202609",
+        "src_sg_scdf_emergency_202609"
+      ]
+    },
+    {
+      "country": "IN",
+      "primaryEmergency": [
+        {
+          "service": "national_unified_emergency_response",
+          "number": "112",
+          "priority": 1
+        }
+      ],
+      "sourceIds": [
+        "src_in_erss_112_202609"
+      ]
+    },
+    {
+      "country": "HK",
+      "primaryEmergency": [
+        {
+          "service": "emergency",
+          "number": "999",
+          "priority": 1
+        }
+      ],
+      "sourceIds": [
+        "src_hk_police_999_202609"
+      ]
+    },
+    {
+      "country": "TW",
+      "primaryEmergency": [
+        {
+          "service": "police_emergency",
+          "number": "110",
+          "priority": 1
+        }
+      ],
+      "contactCompleteness": "partial_verified_police_only",
+      "sourceIds": [
+        "src_tw_police_110_202609"
+      ]
+    }
+  ],
+  "regionalContacts": [
+    {
+      "scope": "EU",
+      "memberCountries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SI",
+        "SK"
+      ],
+      "primaryEmergency": [
+        {
+          "service": "eu_single_emergency",
+          "number": "112",
+          "free": true,
+          "priority": 1
+        }
+      ],
+      "covers": [
+        "police",
+        "ambulance",
+        "fire"
+      ],
+      "sourceIds": [
+        "src_eu_112_20260623"
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "id": "emw_immediate_danger",
+      "nameAr": "خطر مباشر على الحياة أو السلامة",
+      "severity": "red",
+      "steps": [
+        {
+          "order": 1,
+          "action": "call_primary_emergency_number",
+          "messageAr": "اتصل فورًا برقم الطوارئ الرسمي للدولة."
+        },
+        {
+          "order": 2,
+          "action": "share_location",
+          "messageAr": "اذكر موقعك بدقة وأقرب معلم وعدد المصابين أو طبيعة الخطر."
+        },
+        {
+          "order": 3,
+          "action": "follow_dispatcher",
+          "messageAr": "اتبع تعليمات موظف الطوارئ ولا تغلق المكالمة حتى يطلب منك ذلك."
+        }
+      ]
+    },
+    {
+      "id": "emw_medical_emergency",
+      "nameAr": "حالة طبية طارئة",
+      "severity": "red",
+      "steps": [
+        {
+          "order": 1,
+          "action": "call_ambulance_or_unified_emergency"
+        },
+        {
+          "order": 2,
+          "action": "do_not_move_injured_unless_unsafe",
+          "messageAr": "لا تحرك المصاب إلا إذا كان بقاؤه في المكان يشكل خطرًا مباشرًا."
+        },
+        {
+          "order": 3,
+          "action": "prepare_basic_medical_info",
+          "messageAr": "إن أمكن، جهز العمر والحالة والأدوية والحساسيات دون تأخير طلب المساعدة."
+        }
+      ]
+    },
+    {
+      "id": "emw_fire",
+      "nameAr": "حريق أو دخان",
+      "severity": "red",
+      "steps": [
+        {
+          "order": 1,
+          "action": "evacuate_if_safe"
+        },
+        {
+          "order": 2,
+          "action": "call_fire_or_unified_emergency"
+        },
+        {
+          "order": 3,
+          "action": "do_not_reenter",
+          "messageAr": "لا تعد إلى الموقع حتى تسمح الجهات المختصة بذلك."
+        }
+      ]
+    },
+    {
+      "id": "emw_road_accident",
+      "nameAr": "حادث مركبة",
+      "severity": "red_or_orange",
+      "steps": [
+        {
+          "order": 1,
+          "action": "life_safety_first",
+          "messageAr": "إذا وجدت إصابات أو خطر مباشر فاتصل بالطوارئ أولًا."
+        },
+        {
+          "order": 2,
+          "action": "use_country_specific_traffic_or_insurance_contact_if_applicable"
+        },
+        {
+          "order": 3,
+          "action": "preserve_documents",
+          "messageAr": "احتفظ ببيانات المركبة والتأمين وموقع الحادث، ولا تعتمد على إجراء تأميني خاص بدولة أخرى."
+        },
+        {
+          "order": 4,
+          "action": "vehicle_route_reassessment",
+          "messageAr": "إذا أصبحت المركبة غير صالحة للسفر يعاد حساب مسار العودة وخيارات النقل."
+        }
+      ]
+    },
+    {
+      "id": "emw_lost_or_stolen_passport",
+      "nameAr": "فقد أو سرقة جواز السفر",
+      "severity": "orange",
+      "steps": [
+        {
+          "order": 1,
+          "action": "report_to_local_police_when_required_or_if_stolen",
+          "messageAr": "عند السرقة أو عندما تطلب الجهة القنصلية ذلك، احصل على بلاغ رسمي من الشرطة المحلية."
+        },
+        {
+          "order": 2,
+          "action": "resolve_consulate",
+          "messageAr": "اعرض أقرب سفارة/قنصلية لدولة جنسية المسافر من embassies_consulates.json."
+        },
+        {
+          "order": 3,
+          "action": "request_emergency_or_replacement_travel_document",
+          "messageAr": "اتبع تعليمات بعثتك لإصدار وثيقة طوارئ أو جواز بديل."
+        },
+        {
+          "order": 4,
+          "action": "recheck_visa_residence_links",
+          "messageAr": "أعد فحص التأشيرة والإقامة وحجوزات العبور لأنها قد تكون مرتبطة بالجواز المفقود."
+        },
+        {
+          "order": 5,
+          "action": "rerun_return_eligibility",
+          "messageAr": "لا تعتبر وثيقة الطوارئ مكافئة للجواز العادي؛ شغّل فحص الاعتراف بكل دولة عبور والعودة."
+        }
+      ]
+    },
+    {
+      "id": "emw_lost_residence_card",
+      "nameAr": "فقد بطاقة الإقامة",
+      "severity": "orange",
+      "steps": [
+        {
+          "order": 1,
+          "action": "contact_residence_authority"
+        },
+        {
+          "order": 2,
+          "action": "police_report_if_required"
+        },
+        {
+          "order": 3,
+          "action": "do_not_assume_digital_copy_is_travel_document",
+          "messageAr": "الصورة أو النسخة الرقمية لا تعني تلقائيًا إمكانية عبور الحدود."
+        },
+        {
+          "order": 4,
+          "action": "rerun_residency_return_engine"
+        }
+      ]
+    },
+    {
+      "id": "emw_detention_police_stop",
+      "nameAr": "توقيف أو احتجاز",
+      "severity": "orange",
+      "steps": [
+        {
+          "order": 1,
+          "action": "comply_with_immediate_lawful_safety_instructions",
+          "messageAr": "التزم بتعليمات السلامة الفورية للجهة المختصة ولا تقدم معلومات مزيفة."
+        },
+        {
+          "order": 2,
+          "action": "request_consular_contact_when_appropriate",
+          "messageAr": "اطلب التواصل مع سفارة/قنصلية دولتك عندما يكون ذلك متاحًا ومناسبًا."
+        },
+        {
+          "order": 3,
+          "action": "resolve_consulate_from_embassy_dataset"
+        },
+        {
+          "order": 4,
+          "action": "legal_help_not_auto_generated",
+          "messageAr": "لا يقدم مَعبَر دفاعًا قانونيًا شخصيًا؛ يعرض الجهات الرسمية والقنصلية وبيانات المساعدة القانونية الموثقة إن توفرت."
+        }
+      ]
+    },
+    {
+      "id": "emw_border_problem",
+      "nameAr": "مشكلة عند المنفذ الحدودي",
+      "severity": "orange",
+      "steps": [
+        {
+          "order": 1,
+          "action": "do_not_attempt_alternative_unofficial_crossing"
+        },
+        {
+          "order": 2,
+          "action": "ask_border_authority_for_reason"
+        },
+        {
+          "order": 3,
+          "action": "capture_rule_reference_not_personal_document",
+          "messageAr": "سجل اسم الجهة وسبب الرفض إن أمكن، دون رفع صور وثائقك إلى مَعبَر."
+        },
+        {
+          "order": 4,
+          "action": "rerun_legal_routes",
+          "messageAr": "أعد حساب المسار باستخدام الحالة الجديدة للمنفذ أو شرط التأشيرة/المركبة."
+        }
+      ]
+    },
+    {
+      "id": "emw_lost_vehicle_documents",
+      "nameAr": "فقد وثائق المركبة",
+      "severity": "orange",
+      "steps": [
+        {
+          "order": 1,
+          "action": "report_loss_if_required"
+        },
+        {
+          "order": 2,
+          "action": "contact_registration_or_insurance_authority"
+        },
+        {
+          "order": 3,
+          "action": "block_cross_border_vehicle_green_status",
+          "messageAr": "لا يسمح المحرك بإبقاء المركبة خضراء إذا كانت الوثائق الأصلية أو البدائل الرسمية المطلوبة غير متوفرة."
+        },
+        {
+          "order": 4,
+          "action": "calculate_non_vehicle_return_option_if_needed"
+        }
+      ]
+    },
+    {
+      "id": "emw_overstay_or_status_problem",
+      "nameAr": "تجاوز مدة التأشيرة أو مشكلة وضع قانوني",
+      "severity": "orange",
+      "steps": [
+        {
+          "order": 1,
+          "action": "contact_immigration_authority"
+        },
+        {
+          "order": 2,
+          "action": "show_verified_penalty_or_regularisation_rules_only",
+          "messageAr": "اعرض فقط الغرامات أو مسارات التصحيح التي ثبتت رسميًا، ولا تخمن مخرجًا قانونيًا."
+        },
+        {
+          "order": 3,
+          "action": "contact_consulate_if_travel_document_or_detention_risk_exists"
+        },
+        {
+          "order": 4,
+          "action": "recalculate_exit_and_return"
+        }
+      ]
+    }
+  ],
+  "effectiveCoverage": {
+    "nationalVerifiedCountries": [
+      "AE",
+      "AU",
+      "BH",
+      "GB",
+      "HK",
+      "IN",
+      "IQ",
+      "JO",
+      "JP",
+      "KW",
+      "NZ",
+      "OM",
+      "QA",
+      "SA",
+      "SG",
+      "TW",
+      "US"
+    ],
+    "regionalCoveredCountries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+    ],
+    "effectiveVerifiedCountries": [
+      "AE",
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "BH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HK",
+      "HR",
+      "HU",
+      "IE",
+      "IN",
+      "IQ",
+      "IT",
+      "JO",
+      "JP",
+      "KW",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NZ",
+      "OM",
+      "PL",
+      "PT",
+      "QA",
+      "RO",
+      "SA",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "TW",
+      "US"
+    ],
+    "effectiveVerifiedCountryCount": 44
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "1.1.0",
+  "datasetId": "mabar_app_data_contract",
+  "generatedAt": "2026-09-12",
+  "readinessStatuses": [
+    {
+      "id": "ready",
+      "ui": "✅",
+      "nameAr": "جاهزة"
+    },
+    {
+      "id": "conditional",
+      "ui": "🟠",
+      "nameAr": "ممكنة بشروط"
+    },
+    {
+      "id": "blocked",
+      "ui": "🔴",
+      "nameAr": "غير متاحة"
+    },
+    {
+      "id": "needs_official_confirmation",
+      "ui": "⚠️",
+      "nameAr": "تحتاج إلى تحقق رسمي حديث"
+    }
+  ],
+  "mandatoryTripInputMinimum": [
+    "citizenships",
+    "travelDocumentType",
+    "originCountry",
+    "destinationCountry",
+    "outboundDate",
+    "transportMode"
+  ],
+  "askOnlyWhenOutcomeChanges": [
+    "residenceCountry",
+    "residenceType",
+    "residenceExpiry",
+    "passportExpiry",
+    "age_or_dateOfBirth",
+    "travelPermission",
+    "returnDate",
+    "vehicleOwnership",
+    "vehicleRegistrationCountry",
+    "vehicleRegistrationExpiry",
+    "driverLicenceExpiry",
+    "rentalCrossBorderPermission",
+    "financierPermission",
+    "companions"
+  ],
+  "evaluationOrder": [
+    "citizen_travel_rules",
+    "travel_documents",
+    "residency_exit_return_rules",
+    "visa_entry_rules",
+    "transit_rules",
+    "border_or_port_eligibility",
+    "vehicle_rules",
+    "customs_rules",
+    "companions",
+    "return_route",
+    "freshness"
+  ],
+  "requiredOutputKeys": [
+    "eligibility",
+    "firstBlockingPoint",
+    "routeOptions",
+    "visaRequirements",
+    "borderRequirements",
+    "vehicleRequirements",
+    "customsRules",
+    "culture",
+    "dailyLife",
+    "emergency",
+    "costs",
+    "returnRequirements",
+    "legalSources",
+    "verificationStatus"
+  ],
+  "privacy": {
+    "doNotStore": [
+      "real_name",
+      "passport_number",
+      "national_id_number",
+      "residence_number",
+      "document_scans",
+      "biometrics"
+    ],
+    "localOnlyTripMetadata": true,
+    "anonymousCompanionLabels": true
+  },
+  "failClosedRules": [
+    "unknown_is_not_allowed",
+    "open_border_is_not_entry_permission",
+    "visa_existence_is_not_port_eligibility",
+    "country_eligibility_is_not_specific_port_eligibility",
+    "traveler_eligibility_is_not_vehicle_eligibility",
+    "outbound_success_is_not_return_success"
+  ],
+  "transportNodeDatasets": {
+    "air": "airports_registry.json",
+    "sea": "seaports_registry.json",
+    "land": "border_crossings.json"
+  }
+}
